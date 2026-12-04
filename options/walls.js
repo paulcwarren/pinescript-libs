@@ -1,33 +1,33 @@
 const wallsData = {
   "SPY": {
-    "spot": 738.86,
-    "net_gex_bn": -0.0858,
+    "spot": 729.67,
+    "net_gex_bn": -0.2148,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 750.0,
-      "put": 720.0
+      "put": 700.0
     },
     "anchor": {
       "call": 750.0,
-      "put": 685.0
+      "put": 730.0
     }
   },
   "QQQ": {
-    "spot": 666.26,
-    "net_gex_bn": -0.4487,
+    "spot": 657.62,
+    "net_gex_bn": -0.4154,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 670.0,
-      "put": 650.0
+      "put": 635.0
     },
     "anchor": {
       "call": 670.0,
-      "put": 610.0
+      "put": 585.0
     }
   },
   "IWM": {
-    "spot": 276.97,
-    "net_gex_bn": -0.0747,
+    "spot": 276.11,
+    "net_gex_bn": -0.1075,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 280.0,
@@ -39,11 +39,11 @@ const wallsData = {
     }
   },
   "DIA": {
-    "spot": 512.61,
-    "net_gex_bn": -0.0197,
+    "spot": 508.8,
+    "net_gex_bn": -0.0207,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 516.0,
+      "call": 518.0,
       "put": 510.0
     },
     "anchor": {
@@ -52,12 +52,12 @@ const wallsData = {
     }
   },
   "NVDA": {
-    "spot": 151.72,
-    "net_gex_bn": 0.6806,
+    "spot": 139.49,
+    "net_gex_bn": 0.7371,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 152.5,
-      "put": 150.0
+      "call": 145.0,
+      "put": 140.0
     },
     "anchor": {
       "call": 170.0,
@@ -65,11 +65,11 @@ const wallsData = {
     }
   },
   "AAPL": {
-    "spot": 350.95,
-    "net_gex_bn": -0.0659,
+    "spot": 345.98,
+    "net_gex_bn": -0.0369,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 367.5,
+      "call": 360.0,
       "put": 340.0
     },
     "anchor": {
@@ -78,11 +78,11 @@ const wallsData = {
     }
   },
   "GOOGL": {
-    "spot": 291.63,
-    "net_gex_bn": 0.2616,
+    "spot": 286.0,
+    "net_gex_bn": 0.282,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 305.0,
+      "call": 300.0,
       "put": 280.0
     },
     "anchor": {
@@ -91,37 +91,37 @@ const wallsData = {
     }
   },
   "GOOG": {
-    "spot": 288.49,
-    "net_gex_bn": 0.1934,
+    "spot": 281.97,
+    "net_gex_bn": 0.1984,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 300.0,
-      "put": 290.0
+      "call": 290.0,
+      "put": 280.0
     },
     "anchor": {
       "call": 310.0,
-      "put": 275.0
+      "put": 280.0
     }
   },
   "MSFT": {
-    "spot": 476.54,
-    "net_gex_bn": 0.5117,
+    "spot": 450.8,
+    "net_gex_bn": 0.5317,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 500.0,
-      "put": 475.0
+      "call": 470.0,
+      "put": 430.0
     },
     "anchor": {
-      "call": 575.0,
+      "call": 525.0,
       "put": 475.0
     }
   },
   "AMZN": {
-    "spot": 262.47,
-    "net_gex_bn": 0.1997,
+    "spot": 255.09,
+    "net_gex_bn": 0.2225,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 270.0,
+      "call": 265.0,
       "put": 250.0
     },
     "anchor": {
@@ -130,8 +130,8 @@ const wallsData = {
     }
   },
   "TSM": {
-    "spot": 370.61,
-    "net_gex_bn": -0.024,
+    "spot": 360.79,
+    "net_gex_bn": -0.0157,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 370.0,
@@ -143,12 +143,12 @@ const wallsData = {
     }
   },
   "AVGO": {
-    "spot": 340.36,
-    "net_gex_bn": 0.0188,
+    "spot": 318.69,
+    "net_gex_bn": 0.0242,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 350.0,
-      "put": 345.0
+      "call": 330.0,
+      "put": 315.0
     },
     "anchor": {
       "call": 360.0,
@@ -156,12 +156,12 @@ const wallsData = {
     }
   },
   "SPCX": {
-    "spot": 139.87,
-    "net_gex_bn": 0.165,
+    "spot": 131.84,
+    "net_gex_bn": 0.1422,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 140.0,
-      "put": 140.0
+      "call": 137.0,
+      "put": 130.0
     },
     "anchor": {
       "call": 150.0,
@@ -169,12 +169,12 @@ const wallsData = {
     }
   },
   "META": {
-    "spot": 646.3,
-    "net_gex_bn": 0.2395,
+    "spot": 627.87,
+    "net_gex_bn": 0.2506,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 670.0,
-      "put": 615.0
+      "call": 650.0,
+      "put": 600.0
     },
     "anchor": {
       "call": 700.0,
@@ -182,12 +182,12 @@ const wallsData = {
     }
   },
   "TSLA": {
-    "spot": 424.59,
-    "net_gex_bn": -0.0436,
+    "spot": 412.36,
+    "net_gex_bn": -0.0555,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 430.0,
-      "put": 410.0
+      "put": 400.0
     },
     "anchor": {
       "call": 450.0,
@@ -195,24 +195,24 @@ const wallsData = {
     }
   },
   "LLY": {
-    "spot": 1410.55,
-    "net_gex_bn": -0.0224,
+    "spot": 1417.88,
+    "net_gex_bn": -0.0226,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 1450.0,
       "put": 1360.0
     },
     "anchor": {
-      "call": 1560.0,
+      "call": 1500.0,
       "put": 1300.0
     }
   },
   "SKHY": {
-    "spot": 131.38,
-    "net_gex_bn": 0.035,
+    "spot": 134.73,
+    "net_gex_bn": 0.0359,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 135.0,
+      "call": 140.0,
       "put": 130.0
     },
     "anchor": {
@@ -221,12 +221,12 @@ const wallsData = {
     }
   },
   "MU": {
-    "spot": 719.51,
-    "net_gex_bn": 0.0175,
+    "spot": 740.97,
+    "net_gex_bn": 0.0056,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 750.0,
-      "put": 700.0
+      "put": 750.0
     },
     "anchor": {
       "call": 800.0,
@@ -234,21 +234,21 @@ const wallsData = {
     }
   },
   "JPM": {
-    "spot": 325.1,
-    "net_gex_bn": 0.0035,
+    "spot": 318.98,
+    "net_gex_bn": 0.0056,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 340.0,
-      "put": 310.0
+      "call": 330.0,
+      "put": 320.0
     },
     "anchor": {
       "call": 340.0,
-      "put": 300.0
+      "put": 320.0
     }
   },
   "WMT": {
-    "spot": 126.64,
-    "net_gex_bn": -0.0203,
+    "spot": 126.66,
+    "net_gex_bn": -0.0149,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 130.0,
@@ -260,38 +260,38 @@ const wallsData = {
     }
   },
   "AMD": {
-    "spot": 457.75,
-    "net_gex_bn": 0.0803,
+    "spot": 454.93,
+    "net_gex_bn": 0.0771,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 480.0,
+      "call": 475.0,
       "put": 460.0
     },
     "anchor": {
-      "call": 500.0,
+      "call": 490.0,
       "put": 400.0
     }
   },
   "ASML": {
-    "spot": 1311.45,
-    "net_gex_bn": -0.0027,
+    "spot": 1337.82,
+    "net_gex_bn": -0.0036,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 1345.0,
+      "call": 1400.0,
       "put": 1300.0
     },
     "anchor": {
-      "call": 1460.0,
+      "call": 1600.0,
       "put": 1180.0
     }
   },
   "XOM": {
-    "spot": 163.06,
-    "net_gex_bn": 0.0417,
+    "spot": 162.1,
+    "net_gex_bn": 0.0511,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 170.0,
-      "put": 155.0
+      "call": 167.5,
+      "put": 160.0
     },
     "anchor": {
       "call": 190.0,
@@ -299,12 +299,12 @@ const wallsData = {
     }
   },
   "V": {
-    "spot": 433.11,
-    "net_gex_bn": 0.0115,
+    "spot": 431.16,
+    "net_gex_bn": 0.0105,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 445.0,
-      "put": 425.0
+      "call": 435.0,
+      "put": 420.0
     },
     "anchor": {
       "call": 470.0,
@@ -312,12 +312,12 @@ const wallsData = {
     }
   },
   "JNJ": {
-    "spot": 267.53,
-    "net_gex_bn": -0.0065,
+    "spot": 267.25,
+    "net_gex_bn": -0.0032,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 280.0,
-      "put": 262.5
+      "put": 260.0
     },
     "anchor": {
       "call": 300.0,
@@ -325,8 +325,8 @@ const wallsData = {
     }
   },
   "INTC": {
-    "spot": 60.5,
-    "net_gex_bn": 0.3775,
+    "spot": 60.06,
+    "net_gex_bn": 0.3795,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
@@ -338,38 +338,38 @@ const wallsData = {
     }
   },
   "MA": {
-    "spot": 672.19,
-    "net_gex_bn": -0.0027,
+    "spot": 666.72,
+    "net_gex_bn": -0.0023,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 700.0,
+      "call": 685.0,
       "put": 645.0
     },
     "anchor": {
       "call": 700.0,
-      "put": 630.0
+      "put": 540.0
     }
   },
   "CSCO": {
-    "spot": 101.44,
-    "net_gex_bn": -0.0036,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "spot": 108.83,
+    "net_gex_bn": 0.0012,
+    "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 105.0,
-      "put": 100.0
+      "call": 110.0,
+      "put": 105.0
     },
     "anchor": {
-      "call": 120.0,
+      "call": 135.0,
       "put": 90.0
     }
   },
   "BAC": {
-    "spot": 48.5,
-    "net_gex_bn": 0.0556,
+    "spot": 46.64,
+    "net_gex_bn": 0.0575,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 49.5,
-      "put": 49.0
+      "call": 48.5,
+      "put": 45.0
     },
     "anchor": {
       "call": 55.0,
@@ -377,8 +377,8 @@ const wallsData = {
     }
   },
   "ABBV": {
-    "spot": 286.2,
-    "net_gex_bn": -0.0031,
+    "spot": 287.96,
+    "net_gex_bn": -0.0008,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 300.0,
@@ -390,11 +390,11 @@ const wallsData = {
     }
   },
   "PLTR": {
-    "spot": 183.84,
-    "net_gex_bn": 0.0496,
+    "spot": 179.48,
+    "net_gex_bn": 0.0552,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 190.0,
+      "call": 185.0,
       "put": 180.0
     },
     "anchor": {
@@ -403,12 +403,12 @@ const wallsData = {
     }
   },
   "ORCL": {
-    "spot": 107.19,
-    "net_gex_bn": 0.2274,
+    "spot": 98.33,
+    "net_gex_bn": 0.2337,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 110.0,
-      "put": 105.0
+      "call": 100.0,
+      "put": 100.0
     },
     "anchor": {
       "call": 120.0,
@@ -416,24 +416,24 @@ const wallsData = {
     }
   },
   "COST": {
-    "spot": 1090.29,
-    "net_gex_bn": -0.058,
+    "spot": 1102.81,
+    "net_gex_bn": -0.0605,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 1090.0,
-      "put": 1070.0
+      "call": 1130.0,
+      "put": 1090.0
     },
     "anchor": {
       "call": 1170.0,
-      "put": 970.0
+      "put": 1070.0
     }
   },
   "AMAT": {
-    "spot": 331.23,
-    "net_gex_bn": 0.0026,
+    "spot": 327.54,
+    "net_gex_bn": 0.0035,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
+      "call": 340.0,
       "put": 330.0
     },
     "anchor": {
@@ -442,12 +442,12 @@ const wallsData = {
     }
   },
   "LRCX": {
-    "spot": 199.11,
-    "net_gex_bn": -0.0046,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "spot": 200.43,
+    "net_gex_bn": 0.0004,
+    "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 200.0,
-      "put": 190.0
+      "call": 210.0,
+      "put": 195.0
     },
     "anchor": {
       "call": 210.0,
@@ -455,8 +455,8 @@ const wallsData = {
     }
   },
   "CVX": {
-    "spot": 215.67,
-    "net_gex_bn": 0.0349,
+    "spot": 212.41,
+    "net_gex_bn": 0.0352,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 215.0,
@@ -468,12 +468,12 @@ const wallsData = {
     }
   },
   "CAT": {
-    "spot": 586.16,
-    "net_gex_bn": 0.0013,
+    "spot": 592.89,
+    "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 600.0,
-      "put": 572.5
+      "put": 580.0
     },
     "anchor": {
       "call": 600.0,
@@ -481,8 +481,8 @@ const wallsData = {
     }
   },
   "GE": {
-    "spot": 338.16,
-    "net_gex_bn": 0.0857,
+    "spot": 337.32,
+    "net_gex_bn": 0.0947,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 350.0,
@@ -494,8 +494,8 @@ const wallsData = {
     }
   },
   "KO": {
-    "spot": 94.58,
-    "net_gex_bn": 0.0004,
+    "spot": 95.08,
+    "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 99.0,
@@ -507,8 +507,8 @@ const wallsData = {
     }
   },
   "HSBC": {
-    "spot": 83.96,
-    "net_gex_bn": -0.0052,
+    "spot": 83.01,
+    "net_gex_bn": -0.0047,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 85.0,
@@ -520,7 +520,7 @@ const wallsData = {
     }
   },
   "HD": {
-    "spot": 356.33,
+    "spot": 357.47,
     "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -533,12 +533,12 @@ const wallsData = {
     }
   },
   "MS": {
-    "spot": 174.79,
-    "net_gex_bn": 0.0028,
+    "spot": 170.99,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 180.0,
-      "put": 170.0
+      "call": 172.5,
+      "put": 172.5
     },
     "anchor": {
       "call": 200.0,
@@ -546,24 +546,24 @@ const wallsData = {
     }
   },
   "PG": {
-    "spot": 174.32,
-    "net_gex_bn": 0.0268,
+    "spot": 175.91,
+    "net_gex_bn": 0.0254,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
       "put": 170.0
     },
     "anchor": {
-      "call": 170.0,
+      "call": 165.0,
       "put": 160.0
     }
   },
   "MRK": {
-    "spot": 142.72,
-    "net_gex_bn": 0.04,
+    "spot": 144.82,
+    "net_gex_bn": 0.0402,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 145.0,
+      "call": 150.0,
       "put": 140.0
     },
     "anchor": {
@@ -572,25 +572,25 @@ const wallsData = {
     }
   },
   "PANW": {
-    "spot": 404.58,
-    "net_gex_bn": 0.0018,
+    "spot": 464.58,
+    "net_gex_bn": 0.0053,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 410.0,
-      "put": 385.0
+      "call": 480.0,
+      "put": 470.0
     },
     "anchor": {
-      "call": 380.0,
-      "put": 310.0
+      "call": 500.0,
+      "put": 400.0
     }
   },
   "RTX": {
-    "spot": 203.76,
-    "net_gex_bn": 0.0035,
+    "spot": 206.26,
+    "net_gex_bn": 0.0036,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 210.0,
-      "put": 195.0
+      "put": 197.5
     },
     "anchor": {
       "call": 210.0,
@@ -598,20 +598,20 @@ const wallsData = {
     }
   },
   "GS": {
-    "spot": 846.95,
-    "net_gex_bn": 0.0033,
+    "spot": 824.57,
+    "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 870.0,
-      "put": 830.0
+      "call": 860.0,
+      "put": 800.0
     },
     "anchor": {
-      "call": 870.0,
+      "call": 850.0,
       "put": 750.0
     }
   },
   "TM": {
-    "spot": 212.03,
+    "spot": 216.93,
     "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -624,11 +624,11 @@ const wallsData = {
     }
   },
   "BABA": {
-    "spot": 88.24,
-    "net_gex_bn": 0.1402,
+    "spot": 85.47,
+    "net_gex_bn": 0.1453,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 90.0,
+      "call": 87.0,
       "put": 85.0
     },
     "anchor": {
@@ -637,8 +637,8 @@ const wallsData = {
     }
   },
   "NVS": {
-    "spot": 153.46,
-    "net_gex_bn": -0.0373,
+    "spot": 155.85,
+    "net_gex_bn": -0.0371,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 155.0,
@@ -650,8 +650,8 @@ const wallsData = {
     }
   },
   "RY": {
-    "spot": 188.4,
-    "net_gex_bn": 0.0086,
+    "spot": 189.18,
+    "net_gex_bn": 0.0085,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
@@ -659,12 +659,12 @@ const wallsData = {
     },
     "anchor": {
       "call": 220.0,
-      "put": 200.0
+      "put": 175.0
     }
   },
   "PM": {
-    "spot": 185.55,
-    "net_gex_bn": 0.0022,
+    "spot": 189.56,
+    "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
@@ -676,21 +676,21 @@ const wallsData = {
     }
   },
   "ARM": {
-    "spot": 173.82,
-    "net_gex_bn": -0.0073,
+    "spot": 163.55,
+    "net_gex_bn": -0.0137,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 180.0,
-      "put": 170.0
+      "call": 170.0,
+      "put": 160.0
     },
     "anchor": {
-      "call": 180.0,
+      "call": 200.0,
       "put": 170.0
     }
   },
   "DELL": {
-    "spot": 357.15,
-    "net_gex_bn": -0.0019,
+    "spot": 361.25,
+    "net_gex_bn": -0.0049,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 360.0,
@@ -702,8 +702,8 @@ const wallsData = {
     }
   },
   "GEV": {
-    "spot": 819.28,
-    "net_gex_bn": 0.0134,
+    "spot": 793.0,
+    "net_gex_bn": 0.0145,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 820.0,
@@ -715,11 +715,11 @@ const wallsData = {
     }
   },
   "WFC": {
-    "spot": 81.86,
-    "net_gex_bn": -0.0569,
+    "spot": 80.82,
+    "net_gex_bn": -0.0558,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 83.0,
       "put": 80.0
     },
     "anchor": {
@@ -728,7 +728,7 @@ const wallsData = {
     }
   },
   "MUFG": {
-    "spot": 20.57,
+    "spot": 20.47,
     "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -741,21 +741,21 @@ const wallsData = {
     }
   },
   "KLAC": {
-    "spot": 146.96,
-    "net_gex_bn": 0.0104,
+    "spot": 147.78,
+    "net_gex_bn": 0.0121,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 148.0,
-      "put": 140.0
+      "call": 155.0,
+      "put": 145.0
     },
     "anchor": {
-      "call": 146.0,
+      "call": 160.0,
       "put": 125.0
     }
   },
   "SAP": {
-    "spot": 205.44,
-    "net_gex_bn": -0.0011,
+    "spot": 204.67,
+    "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 212.5,
@@ -767,8 +767,8 @@ const wallsData = {
     }
   },
   "SHEL": {
-    "spot": 99.02,
-    "net_gex_bn": -0.0061,
+    "spot": 97.82,
+    "net_gex_bn": -0.0058,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 98.0,
@@ -780,21 +780,21 @@ const wallsData = {
     }
   },
   "TXN": {
-    "spot": 284.85,
-    "net_gex_bn": 0.0085,
+    "spot": 286.38,
+    "net_gex_bn": 0.0104,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 280.0,
+      "call": 300.0,
       "put": 285.0
     },
     "anchor": {
-      "call": 300.0,
+      "call": 310.0,
       "put": 285.0
     }
   },
   "ANET": {
-    "spot": 198.88,
-    "net_gex_bn": 0.0089,
+    "spot": 194.97,
+    "net_gex_bn": 0.01,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 200.0,
@@ -802,11 +802,11 @@ const wallsData = {
     },
     "anchor": {
       "call": 200.0,
-      "put": 170.0
+      "put": 160.0
     }
   },
   "AZN": {
-    "spot": 186.41,
+    "spot": 188.84,
     "net_gex_bn": 0.0325,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -819,12 +819,12 @@ const wallsData = {
     }
   },
   "AXP": {
-    "spot": 320.43,
-    "net_gex_bn": 0.0017,
+    "spot": 310.18,
+    "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 317.5,
-      "put": 310.0
+      "put": 300.0
     },
     "anchor": {
       "call": 320.0,
@@ -832,12 +832,12 @@ const wallsData = {
     }
   },
   "BHP": {
-    "spot": 74.55,
-    "net_gex_bn": -0.0289,
+    "spot": 76.32,
+    "net_gex_bn": -0.0288,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 75.0,
-      "put": 72.5
+      "call": 80.0,
+      "put": 77.5
     },
     "anchor": {
       "call": 80.0,
@@ -845,12 +845,12 @@ const wallsData = {
     }
   },
   "C": {
-    "spot": 119.17,
-    "net_gex_bn": -0.0959,
+    "spot": 116.51,
+    "net_gex_bn": -0.0929,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 120.0,
-      "put": 120.0
+      "put": 115.0
     },
     "anchor": {
       "call": 130.0,
@@ -858,8 +858,8 @@ const wallsData = {
     }
   },
   "LIN": {
-    "spot": 523.16,
-    "net_gex_bn": -0.0082,
+    "spot": 528.48,
+    "net_gex_bn": -0.0072,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 540.0,
@@ -871,12 +871,12 @@ const wallsData = {
     }
   },
   "CRWD": {
-    "spot": 239.25,
-    "net_gex_bn": 0.0097,
+    "spot": 266.43,
+    "net_gex_bn": 0.0092,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 250.0,
-      "put": 230.0
+      "call": 270.0,
+      "put": 260.0
     },
     "anchor": {
       "call": 250.0,
@@ -884,34 +884,34 @@ const wallsData = {
     }
   },
   "IBM": {
-    "spot": 252.66,
-    "net_gex_bn": 0.0315,
+    "spot": 272.5,
+    "net_gex_bn": 0.049,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 260.0,
-      "put": 245.0
+      "call": 280.0,
+      "put": 260.0
     },
     "anchor": {
-      "call": 270.0,
+      "call": 300.0,
       "put": 220.0
     }
   },
   "AMGN": {
-    "spot": 482.4,
-    "net_gex_bn": 0.0026,
+    "spot": 483.96,
+    "net_gex_bn": 0.0025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 480.0,
       "put": 465.0
     },
     "anchor": {
-      "call": 480.0,
+      "call": 500.0,
       "put": 420.0
     }
   },
   "TMO": {
-    "spot": 702.5,
-    "net_gex_bn": -0.0028,
+    "spot": 703.65,
+    "net_gex_bn": -0.0029,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 720.0,
@@ -923,24 +923,24 @@ const wallsData = {
     }
   },
   "SAN": {
-    "spot": 11.87,
-    "net_gex_bn": 0.0134,
+    "spot": 11.45,
+    "net_gex_bn": 0.0136,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.0,
-      "put": 12.0
+      "put": 11.0
     },
     "anchor": {
       "call": 13.0,
-      "put": 13.0
+      "put": 12.0
     }
   },
   "NVO": {
-    "spot": 41.21,
-    "net_gex_bn": 0.0446,
+    "spot": 41.22,
+    "net_gex_bn": 0.0372,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 41.0,
+      "call": 42.5,
       "put": 40.0
     },
     "anchor": {
@@ -949,12 +949,12 @@ const wallsData = {
     }
   },
   "APH": {
-    "spot": 81.86,
-    "net_gex_bn": 0.0349,
+    "spot": 79.97,
+    "net_gex_bn": 0.0373,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 82.5,
-      "put": 80.0
+      "call": 80.0,
+      "put": 77.5
     },
     "anchor": {
       "call": 80.0,
@@ -962,12 +962,12 @@ const wallsData = {
     }
   },
   "TD": {
-    "spot": 117.31,
-    "net_gex_bn": -0.0016,
+    "spot": 112.44,
+    "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 120.0,
-      "put": 115.0
+      "call": 115.0,
+      "put": 110.0
     },
     "anchor": {
       "call": 125.0,
@@ -975,8 +975,8 @@ const wallsData = {
     }
   },
   "SHOP": {
-    "spot": 142.56,
-    "net_gex_bn": 0.0044,
+    "spot": 141.46,
+    "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 145.0,
@@ -988,12 +988,12 @@ const wallsData = {
     }
   },
   "VZ": {
-    "spot": 47.82,
-    "net_gex_bn": 0.0121,
+    "spot": 48.4,
+    "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 48.0,
-      "put": 46.0
+      "put": 47.0
     },
     "anchor": {
       "call": 50.0,
@@ -1001,12 +1001,12 @@ const wallsData = {
     }
   },
   "MCD": {
-    "spot": 278.6,
-    "net_gex_bn": 0.0077,
+    "spot": 283.65,
+    "net_gex_bn": 0.0093,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 285.0,
-      "put": 270.0
+      "put": 275.0
     },
     "anchor": {
       "call": 285.0,
@@ -1014,8 +1014,8 @@ const wallsData = {
     }
   },
   "TTE": {
-    "spot": 89.17,
-    "net_gex_bn": 0.0004,
+    "spot": 87.07,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 90.0,
@@ -1027,8 +1027,8 @@ const wallsData = {
     }
   },
   "TMUS": {
-    "spot": 173.62,
-    "net_gex_bn": 0.009,
+    "spot": 168.35,
+    "net_gex_bn": 0.0092,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 175.0,
@@ -1040,12 +1040,12 @@ const wallsData = {
     }
   },
   "ABT": {
-    "spot": 106.08,
-    "net_gex_bn": 0.0237,
+    "spot": 103.3,
+    "net_gex_bn": 0.0259,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 110.0,
-      "put": 105.0
+      "call": 105.0,
+      "put": 100.0
     },
     "anchor": {
       "call": 115.0,
@@ -1053,8 +1053,8 @@ const wallsData = {
     }
   },
   "PEP": {
-    "spot": 141.37,
-    "net_gex_bn": 0.0284,
+    "spot": 137.82,
+    "net_gex_bn": 0.024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 140.0,
@@ -1062,29 +1062,29 @@ const wallsData = {
     },
     "anchor": {
       "call": 140.0,
-      "put": 140.0
+      "put": 130.0
     }
   },
   "SNDK": {
-    "spot": 90.07,
-    "net_gex_bn": 0.2774,
+    "spot": 106.35,
+    "net_gex_bn": 0.267,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 90.0,
-      "put": 87.5
+      "call": 110.0,
+      "put": 102.5
     },
     "anchor": {
-      "call": 100.0,
-      "put": 75.0
+      "call": 110.0,
+      "put": 87.5
     }
   },
   "ADI": {
-    "spot": 351.77,
-    "net_gex_bn": 0.0303,
+    "spot": 357.91,
+    "net_gex_bn": 0.0302,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 360.0,
-      "put": 350.0
+      "call": 372.5,
+      "put": 360.0
     },
     "anchor": {
       "call": 420.0,
@@ -1092,11 +1092,11 @@ const wallsData = {
     }
   },
   "SCHW": {
-    "spot": 92.36,
-    "net_gex_bn": 0.0317,
+    "spot": 90.17,
+    "net_gex_bn": 0.0307,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
+      "call": 92.0,
       "put": 90.0
     },
     "anchor": {
@@ -1105,34 +1105,34 @@ const wallsData = {
     }
   },
   "STX": {
-    "spot": 577.38,
-    "net_gex_bn": 0.0032,
+    "spot": 549.38,
+    "net_gex_bn": 0.0054,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 600.0,
-      "put": 560.0
+      "call": 550.0,
+      "put": 540.0
     },
     "anchor": {
-      "call": 700.0,
+      "call": 650.0,
       "put": 450.0
     }
   },
   "MRVL": {
-    "spot": 153.92,
-    "net_gex_bn": 0.059,
+    "spot": 154.9,
+    "net_gex_bn": 0.0508,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 160.0,
       "put": 150.0
     },
     "anchor": {
-      "call": 170.0,
+      "call": 180.0,
       "put": 140.0
     }
   },
   "BA": {
-    "spot": 172.9,
-    "net_gex_bn": 0.0853,
+    "spot": 170.85,
+    "net_gex_bn": 0.083,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 175.0,
@@ -1144,8 +1144,8 @@ const wallsData = {
     }
   },
   "NEE": {
-    "spot": 87.47,
-    "net_gex_bn": 0.0204,
+    "spot": 87.45,
+    "net_gex_bn": 0.0217,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 87.0,
@@ -1157,8 +1157,8 @@ const wallsData = {
     }
   },
   "DIS": {
-    "spot": 131.35,
-    "net_gex_bn": 0.0256,
+    "spot": 129.68,
+    "net_gex_bn": 0.0229,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 130.0,
@@ -1170,8 +1170,8 @@ const wallsData = {
     }
   },
   "ETN": {
-    "spot": 352.11,
-    "net_gex_bn": -0.0016,
+    "spot": 344.57,
+    "net_gex_bn": -0.0018,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 360.0,
@@ -1183,7 +1183,7 @@ const wallsData = {
     }
   },
   "BLK": {
-    "spot": 1167.61,
+    "spot": 1147.17,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -1196,8 +1196,8 @@ const wallsData = {
     }
   },
   "UNP": {
-    "spot": 303.54,
-    "net_gex_bn": 0.017,
+    "spot": 302.38,
+    "net_gex_bn": 0.0158,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 305.0,
@@ -1209,21 +1209,21 @@ const wallsData = {
     }
   },
   "TJX": {
-    "spot": 136.62,
-    "net_gex_bn": -0.0226,
+    "spot": 138.97,
+    "net_gex_bn": -0.0215,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 140.0,
-      "put": 132.0
+      "put": 140.0
     },
     "anchor": {
       "call": 140.0,
-      "put": 140.0
+      "put": 127.0
     }
   },
   "QCOM": {
-    "spot": 166.6,
-    "net_gex_bn": 0.0505,
+    "spot": 166.17,
+    "net_gex_bn": 0.0541,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 170.0,
@@ -1235,8 +1235,8 @@ const wallsData = {
     }
   },
   "GILD": {
-    "spot": 174.21,
-    "net_gex_bn": -0.009,
+    "spot": 174.23,
+    "net_gex_bn": -0.0081,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 180.0,
@@ -1248,8 +1248,8 @@ const wallsData = {
     }
   },
   "T": {
-    "spot": 23.05,
-    "net_gex_bn": 0.0927,
+    "spot": 22.99,
+    "net_gex_bn": 0.0889,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 23.0,
@@ -1261,12 +1261,12 @@ const wallsData = {
     }
   },
   "DE": {
-    "spot": 645.51,
-    "net_gex_bn": -0.003,
+    "spot": 668.53,
+    "net_gex_bn": -0.0031,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 670.0,
-      "put": 620.0
+      "call": 700.0,
+      "put": 650.0
     },
     "anchor": {
       "call": 700.0,
@@ -1274,11 +1274,11 @@ const wallsData = {
     }
   },
   "UBS": {
-    "spot": 45.33,
-    "net_gex_bn": -0.0179,
+    "spot": 44.32,
+    "net_gex_bn": -0.0181,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 47.5,
+      "call": 45.0,
       "put": 45.0
     },
     "anchor": {
@@ -1287,12 +1287,12 @@ const wallsData = {
     }
   },
   "WELL": {
-    "spot": 245.24,
-    "net_gex_bn": -0.0051,
+    "spot": 253.44,
+    "net_gex_bn": -0.005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 250.0,
-      "put": 240.0
+      "put": 250.0
     },
     "anchor": {
       "call": 250.0,
@@ -1300,25 +1300,25 @@ const wallsData = {
     }
   },
   "BBVA": {
-    "spot": 24.24,
+    "spot": 23.51,
     "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 25.0,
-      "put": null
+      "call": null,
+      "put": 22.5
     },
     "anchor": {
-      "call": 30.0,
+      "call": 25.0,
       "put": 20.0
     }
   },
   "SCCO": {
-    "spot": 150.63,
-    "net_gex_bn": -0.0017,
+    "spot": 153.3,
+    "net_gex_bn": -0.0016,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 152.5,
-      "put": 145.0
+      "put": 155.0
     },
     "anchor": {
       "call": 152.5,
@@ -1326,21 +1326,21 @@ const wallsData = {
     }
   },
   "CRM": {
-    "spot": 192.37,
-    "net_gex_bn": 0.0155,
+    "spot": 181.56,
+    "net_gex_bn": 0.034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 200.0,
-      "put": 192.5
+      "call": 180.0,
+      "put": 180.0
     },
     "anchor": {
-      "call": 220.0,
+      "call": 200.0,
       "put": 170.0
     }
   },
   "UBER": {
-    "spot": 66.13,
-    "net_gex_bn": 0.078,
+    "spot": 64.71,
+    "net_gex_bn": 0.0917,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 67.0,
@@ -1352,8 +1352,8 @@ const wallsData = {
     }
   },
   "BKNG": {
-    "spot": 151.4,
-    "net_gex_bn": 0.0212,
+    "spot": 150.64,
+    "net_gex_bn": 0.0215,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 150.0,
@@ -1365,8 +1365,8 @@ const wallsData = {
     }
   },
   "BUD": {
-    "spot": 78.94,
-    "net_gex_bn": -0.0029,
+    "spot": 77.99,
+    "net_gex_bn": -0.0026,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 80.0,
@@ -1378,24 +1378,24 @@ const wallsData = {
     }
   },
   "PFE": {
-    "spot": 28.61,
-    "net_gex_bn": 0.0974,
+    "spot": 28.77,
+    "net_gex_bn": 0.1067,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 30.0,
+      "call": 29.0,
       "put": 28.0
     },
     "anchor": {
-      "call": 30.0,
+      "call": 29.0,
       "put": 28.0
     }
   },
   "COP": {
-    "spot": 140.68,
-    "net_gex_bn": -0.0011,
+    "spot": 137.4,
+    "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 145.0,
+      "call": 135.0,
       "put": 135.0
     },
     "anchor": {
@@ -1404,11 +1404,11 @@ const wallsData = {
     }
   },
   "WDC": {
-    "spot": 323.2,
-    "net_gex_bn": 0.0153,
+    "spot": 321.52,
+    "net_gex_bn": 0.0123,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
+      "call": 335.0,
       "put": 320.0
     },
     "anchor": {
@@ -1417,7 +1417,7 @@ const wallsData = {
     }
   },
   "DHR": {
-    "spot": 228.68,
+    "spot": 231.56,
     "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -1430,12 +1430,12 @@ const wallsData = {
     }
   },
   "ISRG": {
-    "spot": 420.49,
-    "net_gex_bn": 0.0062,
+    "spot": 422.7,
+    "net_gex_bn": 0.006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 430.0,
-      "put": 420.0
+      "call": 425.0,
+      "put": 410.0
     },
     "anchor": {
       "call": 480.0,
@@ -1443,12 +1443,12 @@ const wallsData = {
     }
   },
   "SONY": {
-    "spot": 27.09,
-    "net_gex_bn": 0.0332,
+    "spot": 26.28,
+    "net_gex_bn": 0.0338,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 27.5,
-      "put": 27.0
+      "put": 26.5
     },
     "anchor": {
       "call": 25.0,
@@ -1456,12 +1456,12 @@ const wallsData = {
     }
   },
   "LMT": {
-    "spot": 606.65,
+    "spot": 623.98,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 630.0,
-      "put": 580.0
+      "put": 600.0
     },
     "anchor": {
       "call": 630.0,
@@ -1469,11 +1469,11 @@ const wallsData = {
     }
   },
   "GLW": {
-    "spot": 115.73,
-    "net_gex_bn": -0.0041,
+    "spot": 113.94,
+    "net_gex_bn": -0.0076,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 120.0,
+      "call": 115.0,
       "put": 110.0
     },
     "anchor": {
@@ -1482,12 +1482,12 @@ const wallsData = {
     }
   },
   "UL": {
-    "spot": 65.69,
-    "net_gex_bn": -0.0014,
+    "spot": 66.53,
+    "net_gex_bn": -0.0012,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 67.5,
-      "put": 62.5
+      "put": 65.0
     },
     "anchor": {
       "call": 70.0,
@@ -1495,11 +1495,11 @@ const wallsData = {
     }
   },
   "COF": {
-    "spot": 182.88,
-    "net_gex_bn": -0.0008,
+    "spot": 177.21,
+    "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 190.0,
+      "call": 185.0,
       "put": 180.0
     },
     "anchor": {
@@ -1508,7 +1508,7 @@ const wallsData = {
     }
   },
   "VRTX": {
-    "spot": 539.87,
+    "spot": 543.05,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -1521,8 +1521,8 @@ const wallsData = {
     }
   },
   "CB": {
-    "spot": 376.83,
-    "net_gex_bn": 0.0039,
+    "spot": 375.78,
+    "net_gex_bn": 0.0038,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 385.0,
@@ -1530,15 +1530,15 @@ const wallsData = {
     },
     "anchor": {
       "call": 385.0,
-      "put": 360.0
+      "put": 350.0
     }
   },
   "PH": {
-    "spot": 955.17,
-    "net_gex_bn": -0.0002,
+    "spot": 947.7,
+    "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 950.0,
+      "call": 930.0,
       "put": 920.0
     },
     "anchor": {
@@ -1547,11 +1547,11 @@ const wallsData = {
     }
   },
   "SYK": {
-    "spot": 315.97,
-    "net_gex_bn": 0.0077,
+    "spot": 314.17,
+    "net_gex_bn": 0.0076,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
+      "call": 320.0,
       "put": 310.0
     },
     "anchor": {
@@ -1560,25 +1560,25 @@ const wallsData = {
     }
   },
   "PLD": {
-    "spot": 127.99,
-    "net_gex_bn": 0.0053,
+    "spot": 128.4,
+    "net_gex_bn": 0.006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 130.0,
       "put": 125.0
     },
     "anchor": {
-      "call": 135.0,
+      "call": 140.0,
       "put": 120.0
     }
   },
   "NOW": {
-    "spot": 90.04,
-    "net_gex_bn": 0.0689,
+    "spot": 85.46,
+    "net_gex_bn": 0.0758,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 90.0,
-      "put": 90.0
+      "call": 89.0,
+      "put": 85.0
     },
     "anchor": {
       "call": 100.0,
@@ -1586,38 +1586,38 @@ const wallsData = {
     }
   },
   "MFG": {
-    "spot": 10.21,
+    "spot": 9.99,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 10.0,
       "put": 10.0
     },
     "anchor": {
-      "call": 12.5,
-      "put": 10.0
+      "call": 10.0,
+      "put": 7.5
     }
   },
   "BMY": {
-    "spot": 63.08,
-    "net_gex_bn": -0.0805,
+    "spot": 64.23,
+    "net_gex_bn": -0.0864,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 65.0,
-      "put": 60.0
+      "put": 62.5
     },
     "anchor": {
-      "call": 65.0,
+      "call": 80.0,
       "put": 60.0
     }
   },
   "PDD": {
-    "spot": 86.88,
-    "net_gex_bn": 0.0209,
+    "spot": 83.87,
+    "net_gex_bn": 0.0218,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 90.0,
-      "put": 85.0
+      "call": 85.0,
+      "put": 80.0
     },
     "anchor": {
       "call": 90.0,
@@ -1625,11 +1625,11 @@ const wallsData = {
     }
   },
   "BMO": {
-    "spot": 162.81,
-    "net_gex_bn": 0.0001,
+    "spot": 160.32,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 170.0,
+      "call": 165.0,
       "put": 160.0
     },
     "anchor": {
@@ -1638,12 +1638,12 @@ const wallsData = {
     }
   },
   "RIO": {
-    "spot": 78.62,
-    "net_gex_bn": 0.0227,
+    "spot": 80.43,
+    "net_gex_bn": 0.0226,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 80.0,
-      "put": 75.0
+      "put": 80.0
     },
     "anchor": {
       "call": 85.0,
@@ -1651,11 +1651,11 @@ const wallsData = {
     }
   },
   "LOW": {
-    "spot": 236.47,
-    "net_gex_bn": -0.0053,
+    "spot": 239.98,
+    "net_gex_bn": -0.0048,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 240.0,
+      "call": 245.0,
       "put": 230.0
     },
     "anchor": {
@@ -1664,21 +1664,21 @@ const wallsData = {
     }
   },
   "NEM": {
-    "spot": 108.26,
-    "net_gex_bn": -0.0079,
+    "spot": 114.58,
+    "net_gex_bn": -0.0085,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 110.0,
-      "put": 105.0
+      "call": 115.0,
+      "put": 110.0
     },
     "anchor": {
-      "call": 125.0,
+      "call": 140.0,
       "put": 100.0
     }
   },
   "PGR": {
-    "spot": 229.37,
-    "net_gex_bn": -0.0014,
+    "spot": 228.79,
+    "net_gex_bn": -0.0013,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 240.0,
@@ -1690,8 +1690,8 @@ const wallsData = {
     }
   },
   "BTI": {
-    "spot": 60.6,
-    "net_gex_bn": 0.0134,
+    "spot": 60.46,
+    "net_gex_bn": 0.0132,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
@@ -1703,8 +1703,8 @@ const wallsData = {
     }
   },
   "SBUX": {
-    "spot": 110.01,
-    "net_gex_bn": 0.0001,
+    "spot": 109.65,
+    "net_gex_bn": 0.0035,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
@@ -1716,7 +1716,7 @@ const wallsData = {
     }
   },
   "SPGI": {
-    "spot": 468.0,
+    "spot": 468.36,
     "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -1729,25 +1729,25 @@ const wallsData = {
     }
   },
   "ACN": {
-    "spot": 235.43,
-    "net_gex_bn": 0.0071,
+    "spot": 257.97,
+    "net_gex_bn": 0.0092,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 232.5,
-      "put": 240.0
+      "call": 255.0,
+      "put": 260.0
     },
     "anchor": {
-      "call": 260.0,
+      "call": 255.0,
       "put": 210.0
     }
   },
   "CVS": {
-    "spot": 84.2,
-    "net_gex_bn": -0.0003,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "spot": 85.84,
+    "net_gex_bn": 0.004,
+    "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 86.0,
-      "put": 80.0
+      "put": 83.0
     },
     "anchor": {
       "call": 86.0,
@@ -1755,8 +1755,8 @@ const wallsData = {
     }
   },
   "HDB": {
-    "spot": 28.48,
-    "net_gex_bn": 0.0109,
+    "spot": 28.51,
+    "net_gex_bn": 0.0108,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
@@ -1768,24 +1768,24 @@ const wallsData = {
     }
   },
   "FTNT": {
-    "spot": 147.84,
-    "net_gex_bn": 0.005,
+    "spot": 176.75,
+    "net_gex_bn": 0.0083,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
-      "put": 145.0
+      "call": 180.0,
+      "put": 170.0
     },
     "anchor": {
-      "call": 150.0,
-      "put": 120.0
+      "call": 175.0,
+      "put": 160.0
     }
   },
   "MDT": {
-    "spot": 94.56,
-    "net_gex_bn": 0.0401,
+    "spot": 94.24,
+    "net_gex_bn": 0.0392,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 99.0,
+      "call": 97.5,
       "put": 90.0
     },
     "anchor": {
@@ -1794,12 +1794,12 @@ const wallsData = {
     }
   },
   "SNOW": {
-    "spot": 298.75,
-    "net_gex_bn": 0.0099,
+    "spot": 292.11,
+    "net_gex_bn": 0.0192,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 300.0,
-      "put": 300.0
+      "put": 280.0
     },
     "anchor": {
       "call": 340.0,
@@ -1807,8 +1807,8 @@ const wallsData = {
     }
   },
   "PBR": {
-    "spot": 16.8,
-    "net_gex_bn": -0.0162,
+    "spot": 16.43,
+    "net_gex_bn": -0.0095,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 17.0,
@@ -1820,12 +1820,12 @@ const wallsData = {
     }
   },
   "SMFG": {
-    "spot": 23.78,
+    "spot": 23.45,
     "net_gex_bn": -0.0014,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": null,
-      "put": null
+      "put": 22.5
     },
     "anchor": {
       "call": 25.0,
@@ -1833,8 +1833,8 @@ const wallsData = {
     }
   },
   "BP": {
-    "spot": 44.96,
-    "net_gex_bn": 0.0367,
+    "spot": 44.2,
+    "net_gex_bn": 0.0369,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 45.0,
@@ -1846,8 +1846,8 @@ const wallsData = {
     }
   },
   "ENB": {
-    "spot": 48.71,
-    "net_gex_bn": 0.0255,
+    "spot": 48.54,
+    "net_gex_bn": 0.0257,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
@@ -1859,8 +1859,8 @@ const wallsData = {
     }
   },
   "HWM": {
-    "spot": 227.93,
-    "net_gex_bn": 0.0005,
+    "spot": 228.36,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 230.0,
@@ -1872,11 +1872,11 @@ const wallsData = {
     }
   },
   "ABNB": {
-    "spot": 184.32,
-    "net_gex_bn": -0.0012,
+    "spot": 180.76,
+    "net_gex_bn": -0.0013,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 190.0,
+      "call": 185.0,
       "put": 182.5
     },
     "anchor": {
@@ -1885,8 +1885,8 @@ const wallsData = {
     }
   },
   "BX": {
-    "spot": 122.49,
-    "net_gex_bn": 0.0037,
+    "spot": 122.3,
+    "net_gex_bn": 0.0038,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 125.0,
@@ -1898,12 +1898,12 @@ const wallsData = {
     }
   },
   "BN": {
-    "spot": 43.04,
+    "spot": 43.17,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 44.0,
-      "put": 41.0
+      "put": 42.0
     },
     "anchor": {
       "call": 44.0,
@@ -1911,21 +1911,21 @@ const wallsData = {
     }
   },
   "NET": {
-    "spot": 329.98,
-    "net_gex_bn": 0.0044,
+    "spot": 372.64,
+    "net_gex_bn": 0.0055,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
-      "put": 320.0
+      "call": 385.0,
+      "put": 365.0
     },
     "anchor": {
-      "call": 330.0,
+      "call": 400.0,
       "put": 300.0
     }
   },
   "BNS": {
-    "spot": 84.16,
-    "net_gex_bn": 0.0005,
+    "spot": 83.67,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 87.5,
@@ -1937,11 +1937,11 @@ const wallsData = {
     }
   },
   "CM": {
-    "spot": 105.29,
-    "net_gex_bn": 0.0071,
+    "spot": 109.82,
+    "net_gex_bn": 0.0068,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 105.0,
+      "call": 115.0,
       "put": 105.0
     },
     "anchor": {
@@ -1950,12 +1950,12 @@ const wallsData = {
     }
   },
   "BNY": {
-    "spot": 150.37,
-    "net_gex_bn": -0.0366,
+    "spot": 146.27,
+    "net_gex_bn": -0.0369,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 155.0,
-      "put": 150.0
+      "call": 150.0,
+      "put": 140.0
     },
     "anchor": {
       "call": 160.0,
@@ -1963,8 +1963,8 @@ const wallsData = {
     }
   },
   "MO": {
-    "spot": 77.34,
-    "net_gex_bn": 0.0345,
+    "spot": 78.82,
+    "net_gex_bn": 0.0349,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 79.0,
@@ -1976,12 +1976,12 @@ const wallsData = {
     }
   },
   "VRT": {
-    "spot": 202.97,
-    "net_gex_bn": -0.0152,
+    "spot": 191.4,
+    "net_gex_bn": -0.0161,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 200.0,
-      "put": 200.0
+      "put": 185.0
     },
     "anchor": {
       "call": 200.0,
@@ -1989,7 +1989,7 @@ const wallsData = {
     }
   },
   "ADP": {
-    "spot": 317.16,
+    "spot": 318.51,
     "net_gex_bn": 0.0016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -2002,8 +2002,8 @@ const wallsData = {
     }
   },
   "IBN": {
-    "spot": 37.34,
-    "net_gex_bn": 0.0165,
+    "spot": 37.28,
+    "net_gex_bn": 0.0163,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.0,
@@ -2015,20 +2015,20 @@ const wallsData = {
     }
   },
   "APP": {
-    "spot": 422.37,
-    "net_gex_bn": -0.0032,
+    "spot": 387.31,
+    "net_gex_bn": -0.0028,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 440.0,
-      "put": 420.0
+      "call": 390.0,
+      "put": 390.0
     },
     "anchor": {
       "call": 450.0,
-      "put": 325.0
+      "put": 300.0
     }
   },
   "TT": {
-    "spot": 428.31,
+    "spot": 422.7,
     "net_gex_bn": -0.0025,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -2041,12 +2041,12 @@ const wallsData = {
     }
   },
   "SNY": {
-    "spot": 54.65,
-    "net_gex_bn": 0.0092,
+    "spot": 53.82,
+    "net_gex_bn": 0.0073,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
-      "put": 55.0
+      "put": 52.5
     },
     "anchor": {
       "call": 60.0,
@@ -2054,20 +2054,20 @@ const wallsData = {
     }
   },
   "GD": {
-    "spot": 371.48,
+    "spot": 377.07,
     "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 380.0,
-      "put": 357.5
+      "put": 360.0
     },
     "anchor": {
-      "call": 450.0,
+      "call": 380.0,
       "put": 360.0
     }
   },
   "SO": {
-    "spot": 95.89,
+    "spot": 95.75,
     "net_gex_bn": 0.013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -2080,8 +2080,8 @@ const wallsData = {
     }
   },
   "MCK": {
-    "spot": 1055.26,
-    "net_gex_bn": 0.003,
+    "spot": 1070.28,
+    "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 1100.0,
@@ -2093,8 +2093,8 @@ const wallsData = {
     }
   },
   "ADBE": {
-    "spot": 222.81,
-    "net_gex_bn": 0.0464,
+    "spot": 219.22,
+    "net_gex_bn": 0.0506,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 230.0,
@@ -2102,12 +2102,12 @@ const wallsData = {
     },
     "anchor": {
       "call": 250.0,
-      "put": 210.0
+      "put": 220.0
     }
   },
   "SPOT": {
-    "spot": 634.8,
-    "net_gex_bn": 0.0022,
+    "spot": 635.66,
+    "net_gex_bn": 0.0023,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 650.0,
@@ -2119,12 +2119,12 @@ const wallsData = {
     }
   },
   "GSK": {
-    "spot": 50.6,
-    "net_gex_bn": 0.0033,
+    "spot": 51.71,
+    "net_gex_bn": 0.0035,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 50.0,
-      "put": 49.0
+      "call": 53.0,
+      "put": 50.0
     },
     "anchor": {
       "call": 50.0,
@@ -2132,12 +2132,12 @@ const wallsData = {
     }
   },
   "ING": {
-    "spot": 30.48,
+    "spot": 29.73,
     "net_gex_bn": 0.0051,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 31.0,
-      "put": 31.0
+      "put": 30.0
     },
     "anchor": {
       "call": 35.0,
@@ -2145,21 +2145,21 @@ const wallsData = {
     }
   },
   "EQNR": {
-    "spot": 40.72,
-    "net_gex_bn": 0.0163,
+    "spot": 39.53,
+    "net_gex_bn": 0.0124,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 40.0,
-      "put": 41.0
+      "put": 38.0
     },
     "anchor": {
-      "call": 50.0,
-      "put": 40.0
+      "call": 45.0,
+      "put": 38.0
     }
   },
   "EQIX": {
-    "spot": 1010.13,
-    "net_gex_bn": -0.0048,
+    "spot": 1009.08,
+    "net_gex_bn": -0.0049,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 1010.0,
@@ -2171,11 +2171,11 @@ const wallsData = {
     }
   },
   "PNC": {
-    "spot": 219.56,
-    "net_gex_bn": -0.002,
+    "spot": 213.01,
+    "net_gex_bn": -0.0022,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 230.0,
+      "call": 220.0,
       "put": 210.0
     },
     "anchor": {
@@ -2184,12 +2184,12 @@ const wallsData = {
     }
   },
   "USB": {
-    "spot": 58.49,
-    "net_gex_bn": 0.0202,
+    "spot": 56.69,
+    "net_gex_bn": 0.0186,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 60.0,
-      "put": 57.0
+      "call": 56.0,
+      "put": 56.0
     },
     "anchor": {
       "call": 67.5,
@@ -2197,8 +2197,8 @@ const wallsData = {
     }
   },
   "KKR": {
-    "spot": 96.16,
-    "net_gex_bn": -0.0664,
+    "spot": 95.32,
+    "net_gex_bn": -0.066,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 100.0,
@@ -2210,12 +2210,12 @@ const wallsData = {
     }
   },
   "FCX": {
-    "spot": 53.09,
-    "net_gex_bn": 0.0542,
+    "spot": 54.54,
+    "net_gex_bn": 0.0548,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
-      "put": 52.0
+      "put": 55.0
     },
     "anchor": {
       "call": 60.0,
@@ -2223,12 +2223,12 @@ const wallsData = {
     }
   },
   "PWR": {
-    "spot": 679.75,
-    "net_gex_bn": -0.0095,
+    "spot": 660.09,
+    "net_gex_bn": -0.0093,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 700.0,
-      "put": 660.0
+      "call": 650.0,
+      "put": 640.0
     },
     "anchor": {
       "call": 700.0,
@@ -2236,25 +2236,25 @@ const wallsData = {
     }
   },
   "CEG": {
-    "spot": 261.14,
-    "net_gex_bn": -0.0006,
+    "spot": 252.44,
+    "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 270.0,
+      "call": 252.5,
       "put": 250.0
     },
     "anchor": {
-      "call": 300.0,
+      "call": 290.0,
       "put": 200.0
     }
   },
   "CNQ": {
-    "spot": 47.76,
+    "spot": 46.98,
     "net_gex_bn": 0.0128,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 50.0,
-      "put": 47.5
+      "call": 47.5,
+      "put": 45.0
     },
     "anchor": {
       "call": 55.0,
@@ -2262,11 +2262,11 @@ const wallsData = {
     }
   },
   "MELI": {
-    "spot": 1524.04,
-    "net_gex_bn": 0.0034,
+    "spot": 1474.46,
+    "net_gex_bn": 0.0036,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 1600.0,
+      "call": 1530.0,
       "put": 1500.0
     },
     "anchor": {
@@ -2275,12 +2275,12 @@ const wallsData = {
     }
   },
   "BCS": {
-    "spot": 21.62,
-    "net_gex_bn": 0.0153,
+    "spot": 21.45,
+    "net_gex_bn": 0.0154,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 22.0,
-      "put": 22.0
+      "put": 21.0
     },
     "anchor": {
       "call": 25.0,
@@ -2288,12 +2288,12 @@ const wallsData = {
     }
   },
   "DUK": {
-    "spot": 131.31,
-    "net_gex_bn": 0.0438,
+    "spot": 131.88,
+    "net_gex_bn": 0.0437,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 135.0,
-      "put": 125.0
+      "put": 130.0
     },
     "anchor": {
       "call": 135.0,
@@ -2301,7 +2301,7 @@ const wallsData = {
     }
   },
   "RACE": {
-    "spot": 402.09,
+    "spot": 404.07,
     "net_gex_bn": -0.0017,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -2314,8 +2314,8 @@ const wallsData = {
     }
   },
   "MPC": {
-    "spot": 378.74,
-    "net_gex_bn": -0.0032,
+    "spot": 373.82,
+    "net_gex_bn": -0.0034,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 390.0,
@@ -2327,8 +2327,8 @@ const wallsData = {
     }
   },
   "MMM": {
-    "spot": 191.92,
-    "net_gex_bn": 0.0087,
+    "spot": 192.17,
+    "net_gex_bn": 0.0091,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 200.0,
@@ -2340,8 +2340,8 @@ const wallsData = {
     }
   },
   "JCI": {
-    "spot": 143.73,
-    "net_gex_bn": 0.0105,
+    "spot": 144.1,
+    "net_gex_bn": 0.011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 150.0,
@@ -2353,34 +2353,34 @@ const wallsData = {
     }
   },
   "VLO": {
-    "spot": 356.72,
-    "net_gex_bn": -0.0018,
+    "spot": 354.52,
+    "net_gex_bn": -0.0021,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 360.0,
-      "put": 340.0
+      "put": 350.0
     },
     "anchor": {
-      "call": 390.0,
+      "call": 320.0,
       "put": 320.0
     }
   },
   "CME": {
-    "spot": 323.63,
-    "net_gex_bn": -0.0018,
+    "spot": 317.75,
+    "net_gex_bn": -0.0019,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 325.0,
       "put": 315.0
     },
     "anchor": {
-      "call": 330.0,
-      "put": 310.0
+      "call": 320.0,
+      "put": 300.0
     }
   },
   "CSX": {
-    "spot": 52.58,
-    "net_gex_bn": 0.0113,
+    "spot": 52.5,
+    "net_gex_bn": 0.0112,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 53.0,
@@ -2392,12 +2392,12 @@ const wallsData = {
     }
   },
   "AEM": {
-    "spot": 174.39,
-    "net_gex_bn": 0.0014,
+    "spot": 183.55,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 180.0,
-      "put": 170.0
+      "call": 190.0,
+      "put": 180.0
     },
     "anchor": {
       "call": 190.0,
@@ -2405,8 +2405,8 @@ const wallsData = {
     }
   },
   "INTU": {
-    "spot": 276.53,
-    "net_gex_bn": 0.0069,
+    "spot": 278.84,
+    "net_gex_bn": 0.008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 280.0,
@@ -2418,12 +2418,12 @@ const wallsData = {
     }
   },
   "DASH": {
-    "spot": 175.69,
-    "net_gex_bn": 0.0019,
+    "spot": 172.32,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
-      "put": 175.0
+      "put": 165.0
     },
     "anchor": {
       "call": 185.0,
@@ -2431,21 +2431,21 @@ const wallsData = {
     }
   },
   "EMR": {
-    "spot": 167.8,
-    "net_gex_bn": 0.0061,
+    "spot": 167.3,
+    "net_gex_bn": 0.0065,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 170.0,
-      "put": 160.0
+      "put": 170.0
     },
     "anchor": {
       "call": 170.0,
-      "put": 145.0
+      "put": 140.0
     }
   },
   "MRSH": {
-    "spot": 214.41,
-    "net_gex_bn": 0.0019,
+    "spot": 215.47,
+    "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 220.0,
@@ -2457,8 +2457,8 @@ const wallsData = {
     }
   },
   "MAR": {
-    "spot": 427.16,
-    "net_gex_bn": 0.0026,
+    "spot": 424.29,
+    "net_gex_bn": 0.0025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 445.0,
@@ -2470,11 +2470,11 @@ const wallsData = {
     }
   },
   "CMCSA": {
-    "spot": 25.29,
-    "net_gex_bn": 0.0468,
+    "spot": 24.55,
+    "net_gex_bn": 0.045,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 26.0,
+      "call": 25.0,
       "put": 25.0
     },
     "anchor": {
@@ -2483,12 +2483,12 @@ const wallsData = {
     }
   },
   "BAM": {
-    "spot": 55.26,
-    "net_gex_bn": -0.0042,
+    "spot": 54.53,
+    "net_gex_bn": -0.0055,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 55.0,
-      "put": 55.0
+      "put": 52.5
     },
     "anchor": {
       "call": 55.0,
@@ -2496,8 +2496,8 @@ const wallsData = {
     }
   },
   "WM": {
-    "spot": 244.45,
-    "net_gex_bn": 0.0067,
+    "spot": 243.55,
+    "net_gex_bn": 0.0083,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 250.0,
@@ -2509,12 +2509,12 @@ const wallsData = {
     }
   },
   "LYG": {
-    "spot": 4.93,
-    "net_gex_bn": -0.0017,
+    "spot": 4.89,
+    "net_gex_bn": -0.0016,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 5.0,
-      "put": 5.0
+      "put": null
     },
     "anchor": {
       "call": 6.0,
@@ -2522,12 +2522,12 @@ const wallsData = {
     }
   },
   "CDNS": {
-    "spot": 307.1,
-    "net_gex_bn": -0.0006,
+    "spot": 295.71,
+    "net_gex_bn": -0.0004,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 320.0,
-      "put": 305.0
+      "call": 300.0,
+      "put": 300.0
     },
     "anchor": {
       "call": 360.0,
@@ -2535,12 +2535,12 @@ const wallsData = {
     }
   },
   "PSX": {
-    "spot": 252.79,
-    "net_gex_bn": 0.0008,
+    "spot": 250.33,
+    "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 260.0,
-      "put": 250.0
+      "put": 240.0
     },
     "anchor": {
       "call": 280.0,
@@ -2548,11 +2548,11 @@ const wallsData = {
     }
   },
   "HCA": {
-    "spot": 456.92,
-    "net_gex_bn": 0.001,
+    "spot": 468.26,
+    "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 450.0,
+      "call": 465.0,
       "put": 450.0
     },
     "anchor": {
@@ -2561,8 +2561,8 @@ const wallsData = {
     }
   },
   "DDOG": {
-    "spot": 188.0,
-    "net_gex_bn": 0.0035,
+    "spot": 183.35,
+    "net_gex_bn": 0.0053,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 185.0,
@@ -2574,11 +2574,11 @@ const wallsData = {
     }
   },
   "SHW": {
-    "spot": 358.43,
-    "net_gex_bn": 0.0027,
+    "spot": 362.53,
+    "net_gex_bn": 0.0026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 370.0,
+      "call": 380.0,
       "put": 350.0
     },
     "anchor": {
@@ -2587,8 +2587,8 @@ const wallsData = {
     }
   },
   "WMB": {
-    "spot": 72.29,
-    "net_gex_bn": 0.0029,
+    "spot": 72.83,
+    "net_gex_bn": 0.0026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 75.0,
@@ -2600,12 +2600,12 @@ const wallsData = {
     }
   },
   "E": {
-    "spot": 54.79,
+    "spot": 53.92,
     "net_gex_bn": -0.0058,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 55.0,
-      "put": 55.0
+      "put": 52.5
     },
     "anchor": {
       "call": 62.5,
@@ -2613,7 +2613,7 @@ const wallsData = {
     }
   },
   "CMI": {
-    "spot": 449.22,
+    "spot": 446.33,
     "net_gex_bn": 0.0039,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -2626,24 +2626,24 @@ const wallsData = {
     }
   },
   "ASX": {
-    "spot": 33.96,
-    "net_gex_bn": 0.0274,
+    "spot": 34.63,
+    "net_gex_bn": 0.0282,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
-      "put": 32.5
+      "put": 35.0
     },
     "anchor": {
-      "call": 37.5,
-      "put": 35.0
+      "call": 42.5,
+      "put": 30.0
     }
   },
   "ICE": {
-    "spot": 179.86,
-    "net_gex_bn": 0.0008,
+    "spot": 175.66,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 185.0,
+      "call": 175.0,
       "put": 175.0
     },
     "anchor": {
@@ -2652,21 +2652,21 @@ const wallsData = {
     }
   },
   "HOOD": {
-    "spot": 75.42,
-    "net_gex_bn": 0.1509,
+    "spot": 70.07,
+    "net_gex_bn": 0.1594,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 78.0,
-      "put": 75.0
+      "call": 72.0,
+      "put": 70.0
     },
     "anchor": {
-      "call": 80.0,
+      "call": 75.0,
       "put": 70.0
     }
   },
   "ELV": {
-    "spot": 384.12,
-    "net_gex_bn": 0.0007,
+    "spot": 388.35,
+    "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 390.0,
@@ -2678,11 +2678,11 @@ const wallsData = {
     }
   },
   "ITW": {
-    "spot": 284.52,
-    "net_gex_bn": -0.0009,
+    "spot": 288.91,
+    "net_gex_bn": -0.0008,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 280.0,
+      "call": 300.0,
       "put": 280.0
     },
     "anchor": {
@@ -2691,8 +2691,8 @@ const wallsData = {
     }
   },
   "MCO": {
-    "spot": 487.92,
-    "net_gex_bn": 0.0001,
+    "spot": 489.83,
+    "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 490.0,
@@ -2704,8 +2704,8 @@ const wallsData = {
     }
   },
   "RCL": {
-    "spot": 330.65,
-    "net_gex_bn": -0.0043,
+    "spot": 330.22,
+    "net_gex_bn": -0.0041,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 340.0,
@@ -2717,8 +2717,8 @@ const wallsData = {
     }
   },
   "CTAS": {
-    "spot": 223.65,
-    "net_gex_bn": 0.0045,
+    "spot": 221.84,
+    "net_gex_bn": 0.0046,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 230.0,
@@ -2730,8 +2730,8 @@ const wallsData = {
     }
   },
   "REGN": {
-    "spot": 998.61,
-    "net_gex_bn": 0.0027,
+    "spot": 1014.6,
+    "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 1000.0,
@@ -2743,8 +2743,8 @@ const wallsData = {
     }
   },
   "CP": {
-    "spot": 96.01,
-    "net_gex_bn": 0.0098,
+    "spot": 96.22,
+    "net_gex_bn": 0.0095,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
@@ -2756,21 +2756,21 @@ const wallsData = {
     }
   },
   "NOC": {
-    "spot": 565.61,
-    "net_gex_bn": 0.0001,
-    "outlook": "STABLE / GRIND (Long Gamma)",
+    "spot": 585.96,
+    "net_gex_bn": -0.0,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 570.0,
-      "put": 550.0
+      "call": 600.0,
+      "put": 580.0
     },
     "anchor": {
-      "call": 700.0,
+      "call": 600.0,
       "put": 530.0
     }
   },
   "EPD": {
-    "spot": 37.8,
-    "net_gex_bn": 0.0209,
+    "spot": 36.94,
+    "net_gex_bn": 0.0214,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 38.0,
@@ -2782,11 +2782,11 @@ const wallsData = {
     }
   },
   "NTES": {
-    "spot": 105.03,
-    "net_gex_bn": 0.0002,
+    "spot": 104.3,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 110.0,
+      "call": 105.0,
       "put": 100.0
     },
     "anchor": {
@@ -2795,8 +2795,8 @@ const wallsData = {
     }
   },
   "APO": {
-    "spot": 122.79,
-    "net_gex_bn": -0.0272,
+    "spot": 122.23,
+    "net_gex_bn": -0.0274,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 125.0,
@@ -2808,8 +2808,8 @@ const wallsData = {
     }
   },
   "ROST": {
-    "spot": 207.62,
-    "net_gex_bn": -0.0122,
+    "spot": 204.1,
+    "net_gex_bn": -0.0121,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 210.0,
@@ -2821,12 +2821,12 @@ const wallsData = {
     }
   },
   "SE": {
-    "spot": 69.92,
-    "net_gex_bn": 0.0242,
+    "spot": 69.09,
+    "net_gex_bn": 0.0245,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 72.5,
-      "put": 70.0
+      "put": 66.0
     },
     "anchor": {
       "call": 80.0,
@@ -2834,8 +2834,8 @@ const wallsData = {
     }
   },
   "ECL": {
-    "spot": 310.43,
-    "net_gex_bn": 0.0034,
+    "spot": 313.31,
+    "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 310.0,
@@ -2847,8 +2847,8 @@ const wallsData = {
     }
   },
   "SLB": {
-    "spot": 49.91,
-    "net_gex_bn": 0.0159,
+    "spot": 48.6,
+    "net_gex_bn": 0.0153,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
@@ -2860,8 +2860,8 @@ const wallsData = {
     }
   },
   "NGG": {
-    "spot": 82.21,
-    "net_gex_bn": 0.0027,
+    "spot": 83.33,
+    "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -2873,12 +2873,12 @@ const wallsData = {
     }
   },
   "CVNA": {
-    "spot": 72.65,
-    "net_gex_bn": -0.0047,
+    "spot": 72.33,
+    "net_gex_bn": -0.009,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 72.0,
-      "put": 70.0
+      "put": 69.0
     },
     "anchor": {
       "call": 70.0,
@@ -2886,12 +2886,12 @@ const wallsData = {
     }
   },
   "AMT": {
-    "spot": 182.89,
+    "spot": 186.73,
     "net_gex_bn": 0.0169,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
-      "put": 175.0
+      "put": 190.0
     },
     "anchor": {
       "call": 190.0,
@@ -2899,11 +2899,11 @@ const wallsData = {
     }
   },
   "MDLZ": {
-    "spot": 66.96,
+    "spot": 66.46,
     "net_gex_bn": 0.011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
+      "call": 67.5,
       "put": 65.0
     },
     "anchor": {
@@ -2912,22 +2912,22 @@ const wallsData = {
     }
   },
   "SNPS": {
-    "spot": 427.35,
-    "net_gex_bn": 0.0018,
+    "spot": 411.72,
+    "net_gex_bn": 0.0023,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 430.0,
-      "put": 410.0
+      "call": 415.0,
+      "put": 400.0
     },
     "anchor": {
-      "call": 480.0,
+      "call": 380.0,
       "put": 400.0
     }
   },
   "GM": {
-    "spot": 81.86,
-    "net_gex_bn": 0.0054,
-    "outlook": "STABLE / GRIND (Long Gamma)",
+    "spot": 83.93,
+    "net_gex_bn": -0.0032,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 82.5,
       "put": 80.0
@@ -2938,11 +2938,11 @@ const wallsData = {
     }
   },
   "NWG": {
-    "spot": 15.43,
+    "spot": 15.15,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 15.0,
       "put": 15.0
     },
     "anchor": {
@@ -2951,8 +2951,8 @@ const wallsData = {
     }
   },
   "TRV": {
-    "spot": 408.04,
-    "net_gex_bn": 0.0014,
+    "spot": 407.5,
+    "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 420.0,
@@ -2964,7 +2964,7 @@ const wallsData = {
     }
   },
   "MSI": {
-    "spot": 560.12,
+    "spot": 570.23,
     "net_gex_bn": 0.0057,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -2977,7 +2977,7 @@ const wallsData = {
     }
   },
   "CNI": {
-    "spot": 129.31,
+    "spot": 128.8,
     "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -2990,11 +2990,11 @@ const wallsData = {
     }
   },
   "FDX": {
-    "spot": 323.99,
-    "net_gex_bn": 0.003,
+    "spot": 324.32,
+    "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 340.0,
+      "call": 330.0,
       "put": 310.0
     },
     "anchor": {
@@ -3003,12 +3003,12 @@ const wallsData = {
     }
   },
   "AON": {
-    "spot": 340.03,
-    "net_gex_bn": 0.0014,
+    "spot": 333.79,
+    "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 350.0,
-      "put": 330.0
+      "put": 320.0
     },
     "anchor": {
       "call": 350.0,
@@ -3016,21 +3016,21 @@ const wallsData = {
     }
   },
   "EOG": {
-    "spot": 153.42,
-    "net_gex_bn": 0.0056,
+    "spot": 149.76,
+    "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 155.0,
       "put": 150.0
     },
     "anchor": {
-      "call": 155.0,
+      "call": 160.0,
       "put": 140.0
     }
   },
   "NSC": {
-    "spot": 338.26,
-    "net_gex_bn": -0.0025,
+    "spot": 337.52,
+    "net_gex_bn": -0.0022,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 350.0,
@@ -3042,8 +3042,8 @@ const wallsData = {
     }
   },
   "ORLY": {
-    "spot": 93.08,
-    "net_gex_bn": 0.0144,
+    "spot": 90.79,
+    "net_gex_bn": 0.0146,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 95.0,
@@ -3055,8 +3055,8 @@ const wallsData = {
     }
   },
   "BSX": {
-    "spot": 44.09,
-    "net_gex_bn": -0.0154,
+    "spot": 44.73,
+    "net_gex_bn": -0.015,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 45.0,
@@ -3068,8 +3068,8 @@ const wallsData = {
     }
   },
   "SU": {
-    "spot": 68.08,
-    "net_gex_bn": 0.006,
+    "spot": 67.83,
+    "net_gex_bn": 0.0063,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
@@ -3081,8 +3081,8 @@ const wallsData = {
     }
   },
   "CL": {
-    "spot": 98.58,
-    "net_gex_bn": -0.0013,
+    "spot": 98.48,
+    "net_gex_bn": -0.0012,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 100.0,
@@ -3094,8 +3094,8 @@ const wallsData = {
     }
   },
   "MFC": {
-    "spot": 42.51,
-    "net_gex_bn": 0.0015,
+    "spot": 42.2,
+    "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 44.0,
@@ -3107,12 +3107,12 @@ const wallsData = {
     }
   },
   "HON": {
-    "spot": 236.28,
+    "spot": 235.13,
     "net_gex_bn": 0.0047,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 240.0,
-      "put": 225.0
+      "put": 235.0
     },
     "anchor": {
       "call": 240.0,
@@ -3120,24 +3120,24 @@ const wallsData = {
     }
   },
   "CI": {
-    "spot": 269.59,
-    "net_gex_bn": -0.0048,
+    "spot": 272.89,
+    "net_gex_bn": -0.0043,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 270.0,
+      "call": 280.0,
       "put": 260.0
     },
     "anchor": {
-      "call": 270.0,
+      "call": 280.0,
       "put": 260.0
     }
   },
   "HPE": {
-    "spot": 46.13,
-    "net_gex_bn": 0.0459,
+    "spot": 46.39,
+    "net_gex_bn": 0.0509,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 45.5,
+      "call": 47.5,
       "put": 47.0
     },
     "anchor": {
@@ -3146,11 +3146,11 @@ const wallsData = {
     }
   },
   "DB": {
-    "spot": 33.99,
-    "net_gex_bn": 0.0221,
+    "spot": 32.5,
+    "net_gex_bn": 0.022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 35.0,
+      "call": 32.0,
       "put": 33.0
     },
     "anchor": {
@@ -3159,12 +3159,12 @@ const wallsData = {
     }
   },
   "SPG": {
-    "spot": 230.68,
-    "net_gex_bn": -0.0104,
+    "spot": 231.86,
+    "net_gex_bn": -0.0107,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 240.0,
-      "put": 220.0
+      "put": 230.0
     },
     "anchor": {
       "call": 240.0,
@@ -3172,12 +3172,12 @@ const wallsData = {
     }
   },
   "HLT": {
-    "spot": 373.59,
-    "net_gex_bn": 0.0002,
+    "spot": 369.06,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 370.0,
-      "put": 380.0
+      "put": 370.0
     },
     "anchor": {
       "call": 380.0,
@@ -3185,8 +3185,8 @@ const wallsData = {
     }
   },
   "KMI": {
-    "spot": 33.5,
-    "net_gex_bn": 0.0386,
+    "spot": 32.94,
+    "net_gex_bn": 0.0389,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 33.0,
@@ -3198,12 +3198,12 @@ const wallsData = {
     }
   },
   "PCAR": {
-    "spot": 109.18,
-    "net_gex_bn": 0.004,
+    "spot": 114.39,
+    "net_gex_bn": 0.0043,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 113.6,
-      "put": 105.0
+      "put": 110.0
     },
     "anchor": {
       "call": 110.0,
@@ -3211,12 +3211,12 @@ const wallsData = {
     }
   },
   "TGT": {
-    "spot": 176.26,
-    "net_gex_bn": -0.0131,
+    "spot": 176.8,
+    "net_gex_bn": -0.0142,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 175.0,
-      "put": 170.0
+      "put": 172.5
     },
     "anchor": {
       "call": 180.0,
@@ -3224,8 +3224,8 @@ const wallsData = {
     }
   },
   "MPWR": {
-    "spot": 1371.6,
-    "net_gex_bn": 0.0013,
+    "spot": 1366.09,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 1380.0,
@@ -3233,11 +3233,11 @@ const wallsData = {
     },
     "anchor": {
       "call": 1660.0,
-      "put": 1100.0
+      "put": 1300.0
     }
   },
   "APD": {
-    "spot": 320.99,
+    "spot": 318.95,
     "net_gex_bn": 0.0103,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3250,7 +3250,7 @@ const wallsData = {
     }
   },
   "TDG": {
-    "spot": 1203.28,
+    "spot": 1215.25,
     "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3263,11 +3263,11 @@ const wallsData = {
     }
   },
   "CRH": {
-    "spot": 93.86,
-    "net_gex_bn": 0.0025,
+    "spot": 96.2,
+    "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
+      "call": 100.0,
       "put": 95.0
     },
     "anchor": {
@@ -3276,25 +3276,25 @@ const wallsData = {
     }
   },
   "AEP": {
-    "spot": 130.29,
-    "net_gex_bn": 0.0023,
+    "spot": 129.78,
+    "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 135.0,
       "put": 125.0
     },
     "anchor": {
-      "call": 135.0,
+      "call": 140.0,
       "put": 120.0
     }
   },
   "B": {
-    "spot": 36.31,
-    "net_gex_bn": 0.0831,
+    "spot": 38.09,
+    "net_gex_bn": 0.0829,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 38.0,
-      "put": 35.0
+      "put": 37.0
     },
     "anchor": {
       "call": 35.0,
@@ -3302,7 +3302,7 @@ const wallsData = {
     }
   },
   "ALL": {
-    "spot": 265.93,
+    "spot": 265.23,
     "net_gex_bn": -0.0054,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -3310,26 +3310,26 @@ const wallsData = {
       "put": 260.0
     },
     "anchor": {
-      "call": 270.0,
+      "call": 290.0,
       "put": 220.0
     }
   },
   "NU": {
-    "spot": 12.5,
-    "net_gex_bn": 0.2656,
+    "spot": 11.99,
+    "net_gex_bn": 0.4091,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 13.0,
+      "call": 12.0,
       "put": 12.0
     },
     "anchor": {
-      "call": 13.0,
+      "call": 13.5,
       "put": 12.0
     }
   },
   "RSG": {
-    "spot": 248.78,
-    "net_gex_bn": 0.0022,
+    "spot": 249.73,
+    "net_gex_bn": 0.0027,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 260.0,
@@ -3341,8 +3341,8 @@ const wallsData = {
     }
   },
   "AJG": {
-    "spot": 288.19,
-    "net_gex_bn": 0.0053,
+    "spot": 290.27,
+    "net_gex_bn": 0.0054,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 300.0,
@@ -3354,7 +3354,7 @@ const wallsData = {
     }
   },
   "RELX": {
-    "spot": 40.85,
+    "spot": 41.82,
     "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3367,12 +3367,12 @@ const wallsData = {
     }
   },
   "BKR": {
-    "spot": 49.2,
-    "net_gex_bn": 0.0219,
+    "spot": 48.95,
+    "net_gex_bn": 0.0218,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
-      "put": 50.0
+      "put": 47.0
     },
     "anchor": {
       "call": 60.0,
@@ -3380,11 +3380,11 @@ const wallsData = {
     }
   },
   "COHR": {
-    "spot": 260.64,
-    "net_gex_bn": 0.002,
+    "spot": 250.91,
+    "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 270.0,
+      "call": 250.0,
       "put": 250.0
     },
     "anchor": {
@@ -3393,8 +3393,8 @@ const wallsData = {
     }
   },
   "TFC": {
-    "spot": 47.28,
-    "net_gex_bn": 0.021,
+    "spot": 46.03,
+    "net_gex_bn": 0.0205,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 47.5,
@@ -3406,12 +3406,12 @@ const wallsData = {
     }
   },
   "LITE": {
-    "spot": 587.32,
-    "net_gex_bn": 0.0221,
+    "spot": 589.03,
+    "net_gex_bn": 0.0239,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 600.0,
-      "put": 580.0
+      "put": 600.0
     },
     "anchor": {
       "call": 600.0,
@@ -3419,8 +3419,8 @@ const wallsData = {
     }
   },
   "COR": {
-    "spot": 348.89,
-    "net_gex_bn": 0.0003,
+    "spot": 357.12,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 360.0,
@@ -3432,7 +3432,7 @@ const wallsData = {
     }
   },
   "TRP": {
-    "spot": 67.2,
+    "spot": 66.98,
     "net_gex_bn": 0.004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3445,8 +3445,8 @@ const wallsData = {
     }
   },
   "TEL": {
-    "spot": 212.98,
-    "net_gex_bn": 0.0073,
+    "spot": 217.56,
+    "net_gex_bn": 0.0074,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 220.0,
@@ -3458,11 +3458,11 @@ const wallsData = {
     }
   },
   "IMO": {
-    "spot": 125.43,
+    "spot": 122.48,
     "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 130.0,
+      "call": 125.0,
       "put": 120.0
     },
     "anchor": {
@@ -3471,12 +3471,12 @@ const wallsData = {
     }
   },
   "BE": {
-    "spot": 225.79,
-    "net_gex_bn": -0.0059,
+    "spot": 217.63,
+    "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 230.0,
-      "put": 220.0
+      "call": 220.0,
+      "put": 210.0
     },
     "anchor": {
       "call": 250.0,
@@ -3484,12 +3484,12 @@ const wallsData = {
     }
   },
   "NUE": {
-    "spot": 258.73,
-    "net_gex_bn": 0.0067,
+    "spot": 272.14,
+    "net_gex_bn": 0.0064,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 270.0,
-      "put": 250.0
+      "put": 260.0
     },
     "anchor": {
       "call": 250.0,
@@ -3497,8 +3497,8 @@ const wallsData = {
     }
   },
   "MET": {
-    "spot": 100.92,
-    "net_gex_bn": -0.0176,
+    "spot": 99.6,
+    "net_gex_bn": -0.0181,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 100.0,
@@ -3510,7 +3510,7 @@ const wallsData = {
     }
   },
   "GWW": {
-    "spot": 1445.07,
+    "spot": 1476.72,
     "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3523,11 +3523,11 @@ const wallsData = {
     }
   },
   "NKE": {
-    "spot": 35.46,
-    "net_gex_bn": 0.129,
+    "spot": 34.94,
+    "net_gex_bn": 0.1584,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 37.0,
+      "call": 36.0,
       "put": 35.0
     },
     "anchor": {
@@ -3536,8 +3536,8 @@ const wallsData = {
     }
   },
   "VALE": {
-    "spot": 10.2,
-    "net_gex_bn": -0.0589,
+    "spot": 10.23,
+    "net_gex_bn": -0.055,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 10.5,
@@ -3549,12 +3549,12 @@ const wallsData = {
     }
   },
   "WPM": {
-    "spot": 132.28,
-    "net_gex_bn": 0.0005,
+    "spot": 139.66,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 135.0,
-      "put": 130.0
+      "call": 140.0,
+      "put": 135.0
     },
     "anchor": {
       "call": 135.0,
@@ -3562,8 +3562,8 @@ const wallsData = {
     }
   },
   "AFL": {
-    "spot": 124.95,
-    "net_gex_bn": 0.0036,
+    "spot": 123.28,
+    "net_gex_bn": 0.0033,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 125.0,
@@ -3575,8 +3575,8 @@ const wallsData = {
     }
   },
   "FAST": {
-    "spot": 53.26,
-    "net_gex_bn": 0.0255,
+    "spot": 54.23,
+    "net_gex_bn": 0.0258,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
@@ -3588,20 +3588,20 @@ const wallsData = {
     }
   },
   "D": {
-    "spot": 69.94,
-    "net_gex_bn": 0.0195,
+    "spot": 69.1,
+    "net_gex_bn": 0.0157,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
       "put": 70.0
     },
     "anchor": {
-      "call": 67.5,
+      "call": 72.5,
       "put": 60.0
     }
   },
   "GRMN": {
-    "spot": 286.36,
+    "spot": 292.16,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3614,12 +3614,12 @@ const wallsData = {
     }
   },
   "NXPI": {
-    "spot": 263.51,
-    "net_gex_bn": 0.0733,
+    "spot": 275.03,
+    "net_gex_bn": 0.0756,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 260.0,
-      "put": 260.0
+      "call": 270.0,
+      "put": 270.0
     },
     "anchor": {
       "call": 320.0,
@@ -3627,7 +3627,7 @@ const wallsData = {
     }
   },
   "DAL": {
-    "spot": 82.71,
+    "spot": 83.31,
     "net_gex_bn": 0.2779,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3640,12 +3640,12 @@ const wallsData = {
     }
   },
   "FIX": {
-    "spot": 1243.49,
-    "net_gex_bn": 0.0042,
+    "spot": 1184.56,
+    "net_gex_bn": 0.0044,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 1280.0,
-      "put": 1260.0
+      "call": 1200.0,
+      "put": 1160.0
     },
     "anchor": {
       "call": 1280.0,
@@ -3653,8 +3653,8 @@ const wallsData = {
     }
   },
   "TER": {
-    "spot": 241.0,
-    "net_gex_bn": -0.0017,
+    "spot": 240.7,
+    "net_gex_bn": -0.0015,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 250.0,
@@ -3666,12 +3666,12 @@ const wallsData = {
     }
   },
   "OXY": {
-    "spot": 56.08,
-    "net_gex_bn": 0.061,
+    "spot": 54.28,
+    "net_gex_bn": 0.0609,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 57.0,
-      "put": 55.0
+      "call": 56.0,
+      "put": 53.0
     },
     "anchor": {
       "call": 57.0,
@@ -3679,21 +3679,21 @@ const wallsData = {
     }
   },
   "AME": {
-    "spot": 242.15,
-    "net_gex_bn": 0.005,
+    "spot": 240.64,
+    "net_gex_bn": 0.0053,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 240.0,
-      "put": 240.0
+      "put": 230.0
     },
     "anchor": {
-      "call": 250.0,
+      "call": 240.0,
       "put": 220.0
     }
   },
   "KEYS": {
-    "spot": 298.87,
-    "net_gex_bn": 0.0038,
+    "spot": 292.98,
+    "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 300.0,
@@ -3705,8 +3705,8 @@ const wallsData = {
     }
   },
   "O": {
-    "spot": 59.34,
-    "net_gex_bn": 0.0273,
+    "spot": 60.2,
+    "net_gex_bn": 0.0278,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
@@ -3718,8 +3718,8 @@ const wallsData = {
     }
   },
   "OKE": {
-    "spot": 91.35,
-    "net_gex_bn": 0.0434,
+    "spot": 91.21,
+    "net_gex_bn": 0.0438,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 95.0,
@@ -3731,12 +3731,12 @@ const wallsData = {
     }
   },
   "PSA": {
-    "spot": 333.96,
-    "net_gex_bn": -0.0015,
+    "spot": 337.83,
+    "net_gex_bn": -0.0017,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 350.0,
-      "put": 320.0
+      "put": 330.0
     },
     "anchor": {
       "call": 350.0,
@@ -3744,7 +3744,7 @@ const wallsData = {
     }
   },
   "TRGP": {
-    "spot": 307.45,
+    "spot": 309.4,
     "net_gex_bn": 0.0056,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3757,11 +3757,11 @@ const wallsData = {
     }
   },
   "FANG": {
-    "spot": 187.77,
-    "net_gex_bn": 0.0176,
+    "spot": 182.1,
+    "net_gex_bn": 0.0178,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 195.0,
+      "call": 190.0,
       "put": 180.0
     },
     "anchor": {
@@ -3770,8 +3770,8 @@ const wallsData = {
     }
   },
   "CAH": {
-    "spot": 268.85,
-    "net_gex_bn": 0.0024,
+    "spot": 269.21,
+    "net_gex_bn": 0.0025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 275.0,
@@ -3783,11 +3783,11 @@ const wallsData = {
     }
   },
   "MT": {
-    "spot": 60.44,
+    "spot": 61.39,
     "net_gex_bn": -0.0024,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 60.0,
+      "call": 61.0,
       "put": 60.0
     },
     "anchor": {
@@ -3796,11 +3796,11 @@ const wallsData = {
     }
   },
   "CVE": {
-    "spot": 28.66,
-    "net_gex_bn": 0.0526,
+    "spot": 28.29,
+    "net_gex_bn": 0.0524,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 30.0,
+      "call": 29.0,
       "put": 28.0
     },
     "anchor": {
@@ -3809,11 +3809,11 @@ const wallsData = {
     }
   },
   "SRE": {
-    "spot": 80.56,
-    "net_gex_bn": 0.0068,
+    "spot": 81.89,
+    "net_gex_bn": 0.0065,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 80.0,
+      "call": 85.0,
       "put": 80.0
     },
     "anchor": {
@@ -3822,11 +3822,11 @@ const wallsData = {
     }
   },
   "TAK": {
-    "spot": 22.38,
+    "spot": 23.05,
     "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 22.5,
+      "call": null,
       "put": 22.5
     },
     "anchor": {
@@ -3835,12 +3835,12 @@ const wallsData = {
     }
   },
   "CIEN": {
-    "spot": 291.34,
-    "net_gex_bn": 0.0042,
+    "spot": 282.5,
+    "net_gex_bn": 0.0047,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 300.0,
-      "put": 280.0
+      "call": 295.0,
+      "put": 270.0
     },
     "anchor": {
       "call": 300.0,
@@ -3848,8 +3848,8 @@ const wallsData = {
     }
   },
   "LNG": {
-    "spot": 326.09,
-    "net_gex_bn": 0.0115,
+    "spot": 323.57,
+    "net_gex_bn": 0.012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 320.0,
@@ -3861,8 +3861,8 @@ const wallsData = {
     }
   },
   "F": {
-    "spot": 11.47,
-    "net_gex_bn": -0.0068,
+    "spot": 11.78,
+    "net_gex_bn": -0.0041,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 12.0,
@@ -3874,8 +3874,8 @@ const wallsData = {
     }
   },
   "NOK": {
-    "spot": 7.98,
-    "net_gex_bn": 0.4153,
+    "spot": 7.95,
+    "net_gex_bn": 0.4284,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 8.0,
@@ -3887,24 +3887,24 @@ const wallsData = {
     }
   },
   "ALAB": {
-    "spot": 207.54,
-    "net_gex_bn": 0.0122,
+    "spot": 205.27,
+    "net_gex_bn": 0.0178,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 212.5,
       "put": 200.0
     },
     "anchor": {
-      "call": 220.0,
+      "call": 240.0,
       "put": 200.0
     }
   },
   "EW": {
-    "spot": 104.91,
-    "net_gex_bn": 0.0018,
+    "spot": 107.57,
+    "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 105.0,
+      "call": 110.0,
       "put": 105.0
     },
     "anchor": {
@@ -3913,12 +3913,12 @@ const wallsData = {
     }
   },
   "ARGX": {
-    "spot": 1145.67,
-    "net_gex_bn": -0.0014,
+    "spot": 1192.47,
+    "net_gex_bn": -0.0013,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 1140.0,
-      "put": 1100.0
+      "call": 1240.0,
+      "put": 1180.0
     },
     "anchor": {
       "call": 1260.0,
@@ -3926,12 +3926,12 @@ const wallsData = {
     }
   },
   "LHX": {
-    "spot": 266.46,
-    "net_gex_bn": 0.0029,
+    "spot": 269.26,
+    "net_gex_bn": 0.0026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 270.0,
-      "put": 260.0
+      "put": 267.5
     },
     "anchor": {
       "call": 270.0,
@@ -3939,8 +3939,8 @@ const wallsData = {
     }
   },
   "NDAQ": {
-    "spot": 112.85,
-    "net_gex_bn": 0.002,
+    "spot": 110.8,
+    "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 116.0,
@@ -3952,20 +3952,20 @@ const wallsData = {
     }
   },
   "ADSK": {
-    "spot": 246.87,
-    "net_gex_bn": 0.0003,
+    "spot": 241.98,
+    "net_gex_bn": 0.001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 250.0,
-      "put": 235.0
+      "call": 245.0,
+      "put": 230.0
     },
     "anchor": {
-      "call": 270.0,
+      "call": 250.0,
       "put": 227.5
     }
   },
   "DEO": {
-    "spot": 103.6,
+    "spot": 104.66,
     "net_gex_bn": 0.0067,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -3978,11 +3978,11 @@ const wallsData = {
     }
   },
   "HONA": {
-    "spot": 166.8,
-    "net_gex_bn": 0.0828,
+    "spot": 166.05,
+    "net_gex_bn": 0.0835,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 175.0,
+      "call": 170.0,
       "put": 160.0
     },
     "anchor": {
@@ -3991,12 +3991,12 @@ const wallsData = {
     }
   },
   "CARR": {
-    "spot": 54.63,
-    "net_gex_bn": -0.0128,
+    "spot": 56.22,
+    "net_gex_bn": -0.0127,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 55.0,
-      "put": 53.0
+      "call": 57.5,
+      "put": 55.0
     },
     "anchor": {
       "call": 57.5,
@@ -4004,12 +4004,12 @@ const wallsData = {
     }
   },
   "CBRS": {
-    "spot": 122.29,
-    "net_gex_bn": 0.0127,
+    "spot": 108.24,
+    "net_gex_bn": 0.0143,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 125.0,
-      "put": 118.0
+      "call": 112.0,
+      "put": 110.0
     },
     "anchor": {
       "call": 130.0,
@@ -4017,8 +4017,8 @@ const wallsData = {
     }
   },
   "FITB": {
-    "spot": 50.8,
-    "net_gex_bn": 0.0068,
+    "spot": 49.6,
+    "net_gex_bn": 0.0071,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
@@ -4030,21 +4030,21 @@ const wallsData = {
     }
   },
   "AXON": {
-    "spot": 354.95,
-    "net_gex_bn": 0.0034,
+    "spot": 366.88,
+    "net_gex_bn": 0.0036,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 360.0,
-      "put": 350.0
+      "put": 355.0
     },
     "anchor": {
-      "call": 340.0,
+      "call": 450.0,
       "put": 330.0
     }
   },
   "STT": {
-    "spot": 166.4,
-    "net_gex_bn": 0.0031,
+    "spot": 163.03,
+    "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 170.0,
@@ -4052,16 +4052,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 200.0,
-      "put": 135.0
+      "put": 165.0
     }
   },
   "HEI": {
-    "spot": 356.08,
-    "net_gex_bn": 0.0008,
+    "spot": 368.55,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 370.0,
-      "put": 340.0
+      "put": 370.0
     },
     "anchor": {
       "call": 370.0,
@@ -4069,8 +4069,8 @@ const wallsData = {
     }
   },
   "INFY": {
-    "spot": 12.85,
-    "net_gex_bn": -0.0628,
+    "spot": 13.05,
+    "net_gex_bn": -0.0625,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 13.0,
@@ -4082,8 +4082,8 @@ const wallsData = {
     }
   },
   "CTVA": {
-    "spot": 8.16,
-    "net_gex_bn": 0.0074,
+    "spot": 8.22,
+    "net_gex_bn": 0.0073,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
@@ -4095,7 +4095,7 @@ const wallsData = {
     }
   },
   "AMP": {
-    "spot": 500.37,
+    "spot": 500.11,
     "net_gex_bn": -0.0036,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -4108,20 +4108,20 @@ const wallsData = {
     }
   },
   "PYPL": {
-    "spot": 58.99,
-    "net_gex_bn": 0.0874,
+    "spot": 57.39,
+    "net_gex_bn": 0.0801,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
-      "put": 60.0
+      "put": 55.0
     },
     "anchor": {
-      "call": 60.0,
+      "call": 65.0,
       "put": 50.0
     }
   },
   "WAB": {
-    "spot": 299.33,
+    "spot": 299.58,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4134,21 +4134,21 @@ const wallsData = {
     }
   },
   "DVN": {
-    "spot": 44.76,
-    "net_gex_bn": 0.0809,
+    "spot": 43.53,
+    "net_gex_bn": 0.0823,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 45.0,
-      "put": 45.0
+      "put": 42.0
     },
     "anchor": {
-      "call": 55.0,
+      "call": 50.0,
       "put": 40.0
     }
   },
   "ROK": {
-    "spot": 400.58,
-    "net_gex_bn": -0.002,
+    "spot": 402.57,
+    "net_gex_bn": -0.0022,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 420.0,
@@ -4160,8 +4160,8 @@ const wallsData = {
     }
   },
   "ETR": {
-    "spot": 109.67,
-    "net_gex_bn": 0.0071,
+    "spot": 109.89,
+    "net_gex_bn": 0.0072,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 115.0,
@@ -4173,11 +4173,11 @@ const wallsData = {
     }
   },
   "AZO": {
-    "spot": 3175.13,
-    "net_gex_bn": -0.0001,
+    "spot": 3127.93,
+    "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 3300.0,
+      "call": 3100.0,
       "put": 3100.0
     },
     "anchor": {
@@ -4186,7 +4186,7 @@ const wallsData = {
     }
   },
   "BDX": {
-    "spot": 215.85,
+    "spot": 217.2,
     "net_gex_bn": 0.0056,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4199,11 +4199,11 @@ const wallsData = {
     }
   },
   "AU": {
-    "spot": 79.18,
+    "spot": 82.83,
     "net_gex_bn": -0.0182,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 80.0,
+      "call": 85.0,
       "put": 80.0
     },
     "anchor": {
@@ -4212,12 +4212,12 @@ const wallsData = {
     }
   },
   "CRWV": {
-    "spot": 52.11,
-    "net_gex_bn": 0.1184,
+    "spot": 48.42,
+    "net_gex_bn": 0.1018,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 53.0,
-      "put": 50.0
+      "call": 50.0,
+      "put": 46.0
     },
     "anchor": {
       "call": 55.0,
@@ -4225,8 +4225,8 @@ const wallsData = {
     }
   },
   "FERG": {
-    "spot": 259.83,
-    "net_gex_bn": 0.0006,
+    "spot": 258.47,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 270.0,
@@ -4238,8 +4238,8 @@ const wallsData = {
     }
   },
   "STM": {
-    "spot": 42.37,
-    "net_gex_bn": 0.0258,
+    "spot": 42.95,
+    "net_gex_bn": 0.0268,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 44.0,
@@ -4251,8 +4251,8 @@ const wallsData = {
     }
   },
   "NBIS": {
-    "spot": 102.32,
-    "net_gex_bn": 0.082,
+    "spot": 103.89,
+    "net_gex_bn": 0.074,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 105.0,
@@ -4264,21 +4264,21 @@ const wallsData = {
     }
   },
   "VST": {
-    "spot": 134.14,
-    "net_gex_bn": 0.0084,
+    "spot": 130.12,
+    "net_gex_bn": 0.0076,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 140.0,
-      "put": 135.0
+      "call": 130.0,
+      "put": 130.0
     },
     "anchor": {
-      "call": 165.0,
+      "call": 160.0,
       "put": 135.0
     }
   },
   "XEL": {
-    "spot": 82.02,
-    "net_gex_bn": -0.1439,
+    "spot": 81.72,
+    "net_gex_bn": -0.144,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 85.0,
@@ -4290,7 +4290,7 @@ const wallsData = {
     }
   },
   "CCEP": {
-    "spot": 118.45,
+    "spot": 120.39,
     "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4303,12 +4303,12 @@ const wallsData = {
     }
   },
   "XYZ": {
-    "spot": 79.81,
-    "net_gex_bn": 0.0428,
+    "spot": 76.44,
+    "net_gex_bn": 0.0426,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 81.0,
-      "put": 78.0
+      "call": 78.0,
+      "put": 75.0
     },
     "anchor": {
       "call": 95.0,
@@ -4316,11 +4316,11 @@ const wallsData = {
     }
   },
   "ARES": {
-    "spot": 137.26,
-    "net_gex_bn": -0.0014,
+    "spot": 138.82,
+    "net_gex_bn": -0.0013,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 135.0,
+      "call": 145.0,
       "put": 135.0
     },
     "anchor": {
@@ -4329,11 +4329,11 @@ const wallsData = {
     }
   },
   "FER": {
-    "spot": 62.72,
+    "spot": 61.12,
     "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 65.0,
+      "call": 60.0,
       "put": 60.0
     },
     "anchor": {
@@ -4342,47 +4342,47 @@ const wallsData = {
     }
   },
   "EBAY": {
-    "spot": 109.05,
-    "net_gex_bn": -0.0088,
+    "spot": 107.86,
+    "net_gex_bn": -0.0169,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 110.0,
-      "put": 107.0
+      "put": 108.0
     },
     "anchor": {
       "call": 120.0,
-      "put": 100.0
+      "put": 102.0
     }
   },
   "TTWO": {
-    "spot": 240.29,
-    "net_gex_bn": -0.0352,
+    "spot": 228.96,
+    "net_gex_bn": -0.0478,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 240.0,
-      "put": 230.0
+      "put": 220.0
     },
     "anchor": {
       "call": 250.0,
-      "put": 210.0
+      "put": 180.0
     }
   },
   "FNV": {
-    "spot": 259.96,
-    "net_gex_bn": 0.0219,
+    "spot": 269.16,
+    "net_gex_bn": 0.0221,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 260.0,
-      "put": 250.0
+      "call": 280.0,
+      "put": 260.0
     },
     "anchor": {
       "call": 260.0,
-      "put": 200.0
+      "put": 220.0
     }
   },
   "PCG": {
-    "spot": 14.64,
-    "net_gex_bn": 0.6719,
+    "spot": 14.6,
+    "net_gex_bn": 0.6722,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 15.0,
@@ -4394,8 +4394,8 @@ const wallsData = {
     }
   },
   "EXC": {
-    "spot": 46.12,
-    "net_gex_bn": 0.0045,
+    "spot": 45.94,
+    "net_gex_bn": 0.0041,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 48.0,
@@ -4407,20 +4407,20 @@ const wallsData = {
     }
   },
   "RKLB": {
-    "spot": 58.56,
-    "net_gex_bn": 0.0404,
+    "spot": 57.26,
+    "net_gex_bn": 0.0396,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
-      "put": 56.0
+      "put": 55.0
     },
     "anchor": {
-      "call": 60.0,
+      "call": 65.0,
       "put": 50.0
     }
   },
   "IDXX": {
-    "spot": 720.92,
+    "spot": 720.12,
     "net_gex_bn": 0.0018,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4433,12 +4433,12 @@ const wallsData = {
     }
   },
   "CRDO": {
-    "spot": 113.02,
-    "net_gex_bn": 0.0327,
+    "spot": 104.47,
+    "net_gex_bn": 0.034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 118.0,
-      "put": 110.0
+      "call": 103.0,
+      "put": 100.0
     },
     "anchor": {
       "call": 120.0,
@@ -4446,11 +4446,11 @@ const wallsData = {
     }
   },
   "MDLN": {
-    "spot": 38.03,
-    "net_gex_bn": 0.0273,
+    "spot": 39.1,
+    "net_gex_bn": 0.0271,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 37.5,
+      "call": 40.0,
       "put": 37.5
     },
     "anchor": {
@@ -4459,8 +4459,8 @@ const wallsData = {
     }
   },
   "TRI": {
-    "spot": 109.94,
-    "net_gex_bn": -0.0008,
+    "spot": 109.92,
+    "net_gex_bn": -0.0013,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 110.0,
@@ -4472,8 +4472,8 @@ const wallsData = {
     }
   },
   "VIK": {
-    "spot": 100.75,
-    "net_gex_bn": 0.0057,
+    "spot": 101.66,
+    "net_gex_bn": 0.0053,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
@@ -4485,12 +4485,12 @@ const wallsData = {
     }
   },
   "FLEX": {
-    "spot": 79.05,
-    "net_gex_bn": 0.0242,
+    "spot": 75.3,
+    "net_gex_bn": 0.0251,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 80.0,
-      "put": 80.0
+      "call": 75.0,
+      "put": 75.0
     },
     "anchor": {
       "call": 85.0,
@@ -4498,20 +4498,20 @@ const wallsData = {
     }
   },
   "NTRA": {
-    "spot": 324.48,
-    "net_gex_bn": 0.0065,
+    "spot": 303.04,
+    "net_gex_bn": 0.0069,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
-      "put": 320.0
+      "call": 300.0,
+      "put": 300.0
     },
     "anchor": {
-      "call": 400.0,
+      "call": 370.0,
       "put": 280.0
     }
   },
   "SLF": {
-    "spot": 71.22,
+    "spot": 70.46,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -4524,8 +4524,8 @@ const wallsData = {
     }
   },
   "WDAY": {
-    "spot": 176.15,
-    "net_gex_bn": 0.0154,
+    "spot": 172.52,
+    "net_gex_bn": 0.0158,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
@@ -4537,12 +4537,12 @@ const wallsData = {
     }
   },
   "HUM": {
-    "spot": 432.21,
-    "net_gex_bn": -0.0033,
+    "spot": 430.68,
+    "net_gex_bn": -0.0031,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 430.0,
-      "put": 420.0
+      "put": 410.0
     },
     "anchor": {
       "call": 500.0,
@@ -4550,7 +4550,7 @@ const wallsData = {
     }
   },
   "ABEV": {
-    "spot": 2.78,
+    "spot": 2.8,
     "net_gex_bn": 0.0134,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4563,12 +4563,12 @@ const wallsData = {
     }
   },
   "VTR": {
-    "spot": 88.29,
+    "spot": 90.29,
     "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 92.5,
-      "put": 85.0
+      "put": 87.5
     },
     "anchor": {
       "call": 87.5,
@@ -4576,20 +4576,20 @@ const wallsData = {
     }
   },
   "MNST": {
-    "spot": 43.67,
-    "net_gex_bn": 0.0136,
+    "spot": 44.78,
+    "net_gex_bn": 0.0137,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 45.0,
-      "put": 42.5
+      "put": 43.75
     },
     "anchor": {
-      "call": 50.0,
+      "call": 55.0,
       "put": 37.5
     }
   },
   "WDS": {
-    "spot": 22.5,
+    "spot": 22.07,
     "net_gex_bn": 0.0049,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4602,7 +4602,7 @@ const wallsData = {
     }
   },
   "HLN": {
-    "spot": 9.54,
+    "spot": 9.6,
     "net_gex_bn": 0.009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4615,8 +4615,8 @@ const wallsData = {
     }
   },
   "RVMD": {
-    "spot": 184.56,
-    "net_gex_bn": 0.0054,
+    "spot": 187.06,
+    "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
@@ -4628,11 +4628,11 @@ const wallsData = {
     }
   },
   "MCHP": {
-    "spot": 61.83,
-    "net_gex_bn": 0.0577,
+    "spot": 63.81,
+    "net_gex_bn": 0.0674,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 63.0,
+      "call": 65.0,
       "put": 61.0
     },
     "anchor": {
@@ -4641,8 +4641,8 @@ const wallsData = {
     }
   },
   "JD": {
-    "spot": 25.57,
-    "net_gex_bn": 0.0878,
+    "spot": 25.15,
+    "net_gex_bn": 0.091,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 26.0,
@@ -4654,8 +4654,8 @@ const wallsData = {
     }
   },
   "ODFL": {
-    "spot": 184.07,
-    "net_gex_bn": 0.0007,
+    "spot": 182.25,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 185.0,
@@ -4667,12 +4667,12 @@ const wallsData = {
     }
   },
   "LYV": {
-    "spot": 190.51,
-    "net_gex_bn": -0.0041,
+    "spot": 192.16,
+    "net_gex_bn": -0.0039,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 190.0,
-      "put": 182.5
+      "put": 185.0
     },
     "anchor": {
       "call": 180.0,
@@ -4680,8 +4680,8 @@ const wallsData = {
     }
   },
   "PAYX": {
-    "spot": 116.02,
-    "net_gex_bn": 0.0093,
+    "spot": 115.82,
+    "net_gex_bn": 0.0088,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 120.0,
@@ -4693,11 +4693,11 @@ const wallsData = {
     }
   },
   "CCJ": {
-    "spot": 67.22,
-    "net_gex_bn": 0.0291,
+    "spot": 66.57,
+    "net_gex_bn": 0.0296,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
+      "call": 67.0,
       "put": 65.0
     },
     "anchor": {
@@ -4706,7 +4706,7 @@ const wallsData = {
     }
   },
   "CBRE": {
-    "spot": 136.06,
+    "spot": 135.97,
     "net_gex_bn": 0.0039,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4719,12 +4719,12 @@ const wallsData = {
     }
   },
   "WCN": {
-    "spot": 181.9,
-    "net_gex_bn": 0.0013,
+    "spot": 180.06,
+    "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 185.0,
-      "put": 185.0
+      "put": 180.0
     },
     "anchor": {
       "call": 185.0,
@@ -4732,11 +4732,11 @@ const wallsData = {
     }
   },
   "TEVA": {
-    "spot": 40.05,
-    "net_gex_bn": 0.0335,
+    "spot": 40.17,
+    "net_gex_bn": 0.0224,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 40.0,
+      "call": 42.0,
       "put": 39.0
     },
     "anchor": {
@@ -4745,8 +4745,8 @@ const wallsData = {
     }
   },
   "A": {
-    "spot": 183.92,
-    "net_gex_bn": 0.003,
+    "spot": 183.81,
+    "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
@@ -4754,15 +4754,15 @@ const wallsData = {
     },
     "anchor": {
       "call": 180.0,
-      "put": 155.0
+      "put": 170.0
     }
   },
   "PRU": {
-    "spot": 120.98,
-    "net_gex_bn": 0.0017,
+    "spot": 118.96,
+    "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 125.0,
+      "call": 120.0,
       "put": 115.0
     },
     "anchor": {
@@ -4771,7 +4771,7 @@ const wallsData = {
     }
   },
   "KB": {
-    "spot": 113.32,
+    "spot": 113.67,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4784,7 +4784,7 @@ const wallsData = {
     }
   },
   "DHI": {
-    "spot": 147.73,
+    "spot": 149.76,
     "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -4797,12 +4797,12 @@ const wallsData = {
     }
   },
   "HMC": {
-    "spot": 33.9,
+    "spot": 34.47,
     "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
-      "put": 32.5
+      "put": 35.0
     },
     "anchor": {
       "call": 35.0,
@@ -4810,12 +4810,12 @@ const wallsData = {
     }
   },
   "ONC": {
-    "spot": 436.34,
-    "net_gex_bn": 0.0006,
+    "spot": 448.41,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 430.0,
-      "put": 420.0
+      "call": 440.0,
+      "put": 430.0
     },
     "anchor": {
       "call": 420.0,
@@ -4823,12 +4823,12 @@ const wallsData = {
     }
   },
   "MSCI": {
-    "spot": 667.9,
+    "spot": 658.51,
     "net_gex_bn": -0.0004,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 690.0,
-      "put": 640.0
+      "put": 630.0
     },
     "anchor": {
       "call": 650.0,
@@ -4836,12 +4836,12 @@ const wallsData = {
     }
   },
   "WAT": {
-    "spot": 480.6,
-    "net_gex_bn": 0.0013,
+    "spot": 487.26,
+    "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 500.0,
-      "put": 460.0
+      "put": 470.0
     },
     "anchor": {
       "call": 450.0,
@@ -4849,8 +4849,8 @@ const wallsData = {
     }
   },
   "IBKR": {
-    "spot": 76.61,
-    "net_gex_bn": 0.0073,
+    "spot": 75.43,
+    "net_gex_bn": 0.0077,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 77.0,
@@ -4862,8 +4862,8 @@ const wallsData = {
     }
   },
   "RKT": {
-    "spot": 15.58,
-    "net_gex_bn": 0.1722,
+    "spot": 14.95,
+    "net_gex_bn": 0.1589,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 15.5,
@@ -4875,8 +4875,8 @@ const wallsData = {
     }
   },
   "CMG": {
-    "spot": 38.01,
-    "net_gex_bn": -0.0487,
+    "spot": 38.65,
+    "net_gex_bn": -0.0471,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 38.0,
@@ -4888,8 +4888,8 @@ const wallsData = {
     }
   },
   "AIG": {
-    "spot": 81.48,
-    "net_gex_bn": -0.0044,
+    "spot": 80.11,
+    "net_gex_bn": -0.0049,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 82.0,
@@ -4901,8 +4901,8 @@ const wallsData = {
     }
   },
   "SYY": {
-    "spot": 81.74,
-    "net_gex_bn": 0.0173,
+    "spot": 83.12,
+    "net_gex_bn": 0.0172,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 82.5,
@@ -4914,11 +4914,11 @@ const wallsData = {
     }
   },
   "FMX": {
-    "spot": 126.63,
+    "spot": 128.8,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 130.0,
+      "call": 135.0,
       "put": 125.0
     },
     "anchor": {
@@ -4927,12 +4927,12 @@ const wallsData = {
     }
   },
   "IQV": {
-    "spot": 261.15,
-    "net_gex_bn": 0.0029,
+    "spot": 264.11,
+    "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 270.0,
-      "put": 250.0
+      "put": 260.0
     },
     "anchor": {
       "call": 310.0,
@@ -4940,12 +4940,12 @@ const wallsData = {
     }
   },
   "ED": {
-    "spot": 119.38,
-    "net_gex_bn": -0.0035,
+    "spot": 121.19,
+    "net_gex_bn": -0.0036,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 125.0,
-      "put": 115.0
+      "put": 120.0
     },
     "anchor": {
       "call": 125.0,
@@ -4953,8 +4953,8 @@ const wallsData = {
     }
   },
   "KDP": {
-    "spot": 35.12,
-    "net_gex_bn": 0.0385,
+    "spot": 35.17,
+    "net_gex_bn": 0.0365,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
@@ -4962,16 +4962,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 37.0,
-      "put": 30.0
+      "put": 35.0
     }
   },
   "ROP": {
-    "spot": 488.5,
+    "spot": 491.43,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 490.0,
-      "put": 470.0
+      "put": 490.0
     },
     "anchor": {
       "call": 460.0,
@@ -4979,7 +4979,7 @@ const wallsData = {
     }
   },
   "YUM": {
-    "spot": 165.17,
+    "spot": 168.03,
     "net_gex_bn": 0.0072,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -4992,12 +4992,12 @@ const wallsData = {
     }
   },
   "TWLO": {
-    "spot": 194.1,
-    "net_gex_bn": 0.0031,
+    "spot": 188.56,
+    "net_gex_bn": 0.0037,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 195.0,
-      "put": 185.0
+      "put": 187.5
     },
     "anchor": {
       "call": 195.0,
@@ -5005,25 +5005,25 @@ const wallsData = {
     }
   },
   "COIN": {
-    "spot": 108.1,
-    "net_gex_bn": 0.0878,
+    "spot": 92.46,
+    "net_gex_bn": 0.0887,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 107.0,
-      "put": 107.0
+      "call": 97.0,
+      "put": 90.0
     },
     "anchor": {
-      "call": 130.0,
-      "put": 110.0
+      "call": 105.0,
+      "put": 75.0
     }
   },
   "TEAM": {
-    "spot": 144.77,
-    "net_gex_bn": 0.0035,
+    "spot": 136.35,
+    "net_gex_bn": 0.0046,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
-      "put": 140.0
+      "call": 142.0,
+      "put": 135.0
     },
     "anchor": {
       "call": 150.0,
@@ -5031,21 +5031,21 @@ const wallsData = {
     }
   },
   "NTAP": {
-    "spot": 167.55,
-    "net_gex_bn": 0.0049,
+    "spot": 171.84,
+    "net_gex_bn": 0.0055,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 175.0,
+      "call": 180.0,
       "put": 170.0
     },
     "anchor": {
-      "call": 190.0,
+      "call": 210.0,
       "put": 135.0
     }
   },
   "ADM": {
-    "spot": 67.31,
-    "net_gex_bn": 0.0194,
+    "spot": 66.35,
+    "net_gex_bn": 0.0195,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 67.5,
@@ -5057,8 +5057,8 @@ const wallsData = {
     }
   },
   "VEEV": {
-    "spot": 272.2,
-    "net_gex_bn": 0.0126,
+    "spot": 272.39,
+    "net_gex_bn": 0.0118,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 280.0,
@@ -5066,12 +5066,12 @@ const wallsData = {
     },
     "anchor": {
       "call": 300.0,
-      "put": 250.0
+      "put": 220.0
     }
   },
   "CCL": {
-    "spot": 29.2,
-    "net_gex_bn": -0.0357,
+    "spot": 29.11,
+    "net_gex_bn": -0.0371,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 30.0,
@@ -5083,12 +5083,12 @@ const wallsData = {
     }
   },
   "STLD": {
-    "spot": 221.51,
-    "net_gex_bn": 0.0148,
+    "spot": 231.25,
+    "net_gex_bn": 0.015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 230.0,
-      "put": 220.0
+      "call": 240.0,
+      "put": 230.0
     },
     "anchor": {
       "call": 270.0,
@@ -5096,12 +5096,12 @@ const wallsData = {
     }
   },
   "VOD": {
-    "spot": 14.09,
+    "spot": 13.71,
     "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 14.0,
-      "put": 14.0
+      "put": null
     },
     "anchor": {
       "call": 13.0,
@@ -5109,8 +5109,8 @@ const wallsData = {
     }
   },
   "HIG": {
-    "spot": 136.62,
-    "net_gex_bn": 0.0089,
+    "spot": 134.13,
+    "net_gex_bn": 0.009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 140.0,
@@ -5122,8 +5122,8 @@ const wallsData = {
     }
   },
   "ALC": {
-    "spot": 76.69,
-    "net_gex_bn": -0.0051,
+    "spot": 76.68,
+    "net_gex_bn": -0.0052,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 80.0,
@@ -5131,11 +5131,11 @@ const wallsData = {
     },
     "anchor": {
       "call": 70.0,
-      "put": 72.5
+      "put": 75.0
     }
   },
   "PEG": {
-    "spot": 76.56,
+    "spot": 76.32,
     "net_gex_bn": 0.0038,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5148,12 +5148,12 @@ const wallsData = {
     }
   },
   "JBL": {
-    "spot": 256.06,
+    "spot": 249.66,
     "net_gex_bn": 0.0039,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 260.0,
-      "put": 260.0
+      "call": 250.0,
+      "put": 245.0
     },
     "anchor": {
       "call": 250.0,
@@ -5161,8 +5161,8 @@ const wallsData = {
     }
   },
   "VMC": {
-    "spot": 286.55,
-    "net_gex_bn": 0.0007,
+    "spot": 291.65,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 300.0,
@@ -5174,25 +5174,25 @@ const wallsData = {
     }
   },
   "MSTR": {
-    "spot": 83.97,
-    "net_gex_bn": 0.0865,
+    "spot": 64.43,
+    "net_gex_bn": 0.073,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
-      "put": 80.0
+      "call": 65.0,
+      "put": 65.0
     },
     "anchor": {
-      "call": 85.0,
-      "put": 70.0
+      "call": 80.0,
+      "put": 50.0
     }
   },
   "TKO": {
-    "spot": 203.78,
+    "spot": 207.77,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 200.0,
-      "put": 195.0
+      "call": 210.0,
+      "put": 200.0
     },
     "anchor": {
       "call": 200.0,
@@ -5200,11 +5200,11 @@ const wallsData = {
     }
   },
   "EXPE": {
-    "spot": 254.43,
-    "net_gex_bn": 0.0004,
+    "spot": 258.68,
+    "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 250.0,
+      "call": 270.0,
       "put": 250.0
     },
     "anchor": {
@@ -5213,8 +5213,8 @@ const wallsData = {
     }
   },
   "HSY": {
-    "spot": 177.96,
-    "net_gex_bn": 0.0011,
+    "spot": 178.44,
+    "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
@@ -5226,12 +5226,12 @@ const wallsData = {
     }
   },
   "IRM": {
-    "spot": 107.25,
+    "spot": 104.99,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
-      "put": 103.0
+      "put": 100.0
     },
     "anchor": {
       "call": 113.0,
@@ -5239,11 +5239,11 @@ const wallsData = {
     }
   },
   "MTB": {
-    "spot": 211.74,
+    "spot": 206.85,
     "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 220.0,
+      "call": 210.0,
       "put": 210.0
     },
     "anchor": {
@@ -5252,21 +5252,21 @@ const wallsData = {
     }
   },
   "P": {
-    "spot": 111.62,
-    "net_gex_bn": 0.012,
+    "spot": 113.64,
+    "net_gex_bn": 0.0116,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 110.0,
+      "call": 115.0,
       "put": 110.0
     },
     "anchor": {
-      "call": 130.0,
+      "call": 140.0,
       "put": 90.0
     }
   },
   "KMB": {
-    "spot": 109.27,
-    "net_gex_bn": 0.006,
+    "spot": 109.64,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
@@ -5278,8 +5278,8 @@ const wallsData = {
     }
   },
   "ESLT": {
-    "spot": 717.03,
-    "net_gex_bn": 0.0016,
+    "spot": 731.5,
+    "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 740.0,
@@ -5291,25 +5291,25 @@ const wallsData = {
     }
   },
   "BIDU": {
-    "spot": 66.06,
-    "net_gex_bn": 0.0622,
+    "spot": 62.89,
+    "net_gex_bn": 0.0671,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 68.0,
-      "put": 65.0
+      "call": 65.0,
+      "put": 62.0
     },
     "anchor": {
-      "call": 80.0,
-      "put": 70.0
+      "call": 70.0,
+      "put": 60.0
     }
   },
   "GFI": {
-    "spot": 36.01,
-    "net_gex_bn": 0.0101,
+    "spot": 36.99,
+    "net_gex_bn": 0.0103,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.0,
-      "put": 35.0
+      "put": 37.0
     },
     "anchor": {
       "call": 40.0,
@@ -5317,12 +5317,12 @@ const wallsData = {
     }
   },
   "EME": {
-    "spot": 687.0,
+    "spot": 672.88,
     "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 700.0,
-      "put": 700.0
+      "call": 660.0,
+      "put": 640.0
     },
     "anchor": {
       "call": 660.0,
@@ -5330,12 +5330,12 @@ const wallsData = {
     }
   },
   "BSP": {
-    "spot": 42.91,
-    "net_gex_bn": 0.0005,
+    "spot": 41.63,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 45.0,
-      "put": 42.0
+      "call": 42.0,
+      "put": 40.0
     },
     "anchor": {
       "call": 50.0,
@@ -5343,33 +5343,33 @@ const wallsData = {
     }
   },
   "HBAN": {
-    "spot": 14.67,
-    "net_gex_bn": 0.0134,
+    "spot": 14.28,
+    "net_gex_bn": 0.01,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 15.0,
+      "call": 14.0,
       "put": 14.0
     },
     "anchor": {
       "call": 16.0,
-      "put": 16.0
+      "put": 15.0
     }
   },
   "CLS": {
-    "spot": 229.88,
-    "net_gex_bn": 0.028,
+    "spot": 208.4,
+    "net_gex_bn": 0.0299,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 240.0,
-      "put": 227.5
+      "call": 210.0,
+      "put": 200.0
     },
     "anchor": {
-      "call": 280.0,
+      "call": 250.0,
       "put": 220.0
     }
   },
   "BAP": {
-    "spot": 357.0,
+    "spot": 351.75,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -5382,21 +5382,21 @@ const wallsData = {
     }
   },
   "MDB": {
-    "spot": 270.88,
-    "net_gex_bn": 0.013,
+    "spot": 257.86,
+    "net_gex_bn": 0.0249,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 280.0,
+      "call": 270.0,
       "put": 260.0
     },
     "anchor": {
       "call": 300.0,
-      "put": 270.0
+      "put": 260.0
     }
   },
   "PUK": {
-    "spot": 25.51,
-    "net_gex_bn": 0.0,
+    "spot": 25.25,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 25.0,
@@ -5408,11 +5408,11 @@ const wallsData = {
     }
   },
   "EC": {
-    "spot": 13.67,
-    "net_gex_bn": 0.0023,
+    "spot": 12.86,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 14.0,
+      "call": 13.0,
       "put": 13.0
     },
     "anchor": {
@@ -5421,7 +5421,7 @@ const wallsData = {
     }
   },
   "SHG": {
-    "spot": 66.09,
+    "spot": 66.3,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5434,8 +5434,8 @@ const wallsData = {
     }
   },
   "WEC": {
-    "spot": 118.75,
-    "net_gex_bn": -0.0004,
+    "spot": 118.97,
+    "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 120.0,
@@ -5447,8 +5447,8 @@ const wallsData = {
     }
   },
   "RJF": {
-    "spot": 161.15,
-    "net_gex_bn": 0.0036,
+    "spot": 161.95,
+    "net_gex_bn": 0.0034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 165.0,
@@ -5460,25 +5460,25 @@ const wallsData = {
     }
   },
   "KR": {
-    "spot": 66.94,
+    "spot": 69.93,
     "net_gex_bn": 0.0069,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
-      "put": 65.0
+      "put": 69.0
     },
     "anchor": {
-      "call": 73.0,
+      "call": 70.0,
       "put": 65.0
     }
   },
   "EQT": {
-    "spot": 52.81,
-    "net_gex_bn": -0.0425,
+    "spot": 50.66,
+    "net_gex_bn": -0.0423,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 55.0,
-      "put": 52.5
+      "call": 52.0,
+      "put": 50.0
     },
     "anchor": {
       "call": 57.5,
@@ -5486,12 +5486,12 @@ const wallsData = {
     }
   },
   "BBD": {
-    "spot": 2.64,
-    "net_gex_bn": -0.0023,
+    "spot": 2.52,
+    "net_gex_bn": -0.0017,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": null,
-      "put": null
+      "call": 2.5,
+      "put": 2.5
     },
     "anchor": {
       "call": 3.0,
@@ -5499,7 +5499,7 @@ const wallsData = {
     }
   },
   "ERIC": {
-    "spot": 10.27,
+    "spot": 10.35,
     "net_gex_bn": 0.007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5512,38 +5512,38 @@ const wallsData = {
     }
   },
   "DXCM": {
-    "spot": 85.09,
-    "net_gex_bn": 0.0053,
+    "spot": 72.38,
+    "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
-      "put": 83.0
+      "call": 75.0,
+      "put": 72.0
     },
     "anchor": {
       "call": 85.0,
-      "put": 75.0
+      "put": 67.0
     }
   },
   "ACGL": {
-    "spot": 106.23,
-    "net_gex_bn": 0.001,
+    "spot": 104.94,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
-      "put": 105.0
+      "put": 100.0
     },
     "anchor": {
       "call": 110.0,
-      "put": 90.0
+      "put": 100.0
     }
   },
   "QSR": {
-    "spot": 78.38,
+    "spot": 80.63,
     "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 80.0,
-      "put": 75.0
+      "put": 80.0
     },
     "anchor": {
       "call": 80.0,
@@ -5551,12 +5551,12 @@ const wallsData = {
     }
   },
   "MLM": {
-    "spot": 541.6,
+    "spot": 558.35,
     "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 540.0,
-      "put": 530.0
+      "call": 550.0,
+      "put": 540.0
     },
     "anchor": {
       "call": 540.0,
@@ -5564,8 +5564,8 @@ const wallsData = {
     }
   },
   "RPRX": {
-    "spot": 72.04,
-    "net_gex_bn": 0.008,
+    "spot": 73.01,
+    "net_gex_bn": 0.0081,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 75.0,
@@ -5577,7 +5577,7 @@ const wallsData = {
     }
   },
   "SUNB": {
-    "spot": 82.98,
+    "spot": 82.07,
     "net_gex_bn": 0.0044,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5590,12 +5590,12 @@ const wallsData = {
     }
   },
   "IR": {
-    "spot": 88.08,
+    "spot": 88.28,
     "net_gex_bn": 0.0116,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 90.0,
-      "put": 85.0
+      "put": 90.0
     },
     "anchor": {
       "call": 85.0,
@@ -5603,7 +5603,7 @@ const wallsData = {
     }
   },
   "CHT": {
-    "spot": 49.36,
+    "spot": 49.05,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -5616,8 +5616,8 @@ const wallsData = {
     }
   },
   "GEHC": {
-    "spot": 83.32,
-    "net_gex_bn": 0.0044,
+    "spot": 83.73,
+    "net_gex_bn": 0.0045,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -5629,11 +5629,11 @@ const wallsData = {
     }
   },
   "VG": {
-    "spot": 13.04,
-    "net_gex_bn": 0.0158,
+    "spot": 12.31,
+    "net_gex_bn": 0.0151,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 13.0,
+      "call": 12.5,
       "put": 12.5
     },
     "anchor": {
@@ -5642,11 +5642,11 @@ const wallsData = {
     }
   },
   "RMD": {
-    "spot": 236.41,
-    "net_gex_bn": -0.0118,
+    "spot": 238.75,
+    "net_gex_bn": -0.0116,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 240.0,
+      "call": 250.0,
       "put": 230.0
     },
     "anchor": {
@@ -5655,12 +5655,12 @@ const wallsData = {
     }
   },
   "KGC": {
-    "spot": 19.57,
-    "net_gex_bn": 0.0104,
+    "spot": 20.32,
+    "net_gex_bn": 0.0098,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 20.0,
-      "put": 19.0
+      "call": 21.0,
+      "put": 20.0
     },
     "anchor": {
       "call": 20.0,
@@ -5668,12 +5668,12 @@ const wallsData = {
     }
   },
   "TPR": {
-    "spot": 131.63,
-    "net_gex_bn": 0.0005,
-    "outlook": "STABLE / GRIND (Long Gamma)",
+    "spot": 128.21,
+    "net_gex_bn": -0.0001,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 130.0,
-      "put": 130.0
+      "put": 125.0
     },
     "anchor": {
       "call": 135.0,
@@ -5681,8 +5681,8 @@ const wallsData = {
     }
   },
   "NTR": {
-    "spot": 69.81,
-    "net_gex_bn": -0.0005,
+    "spot": 68.8,
+    "net_gex_bn": -0.0004,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 70.0,
@@ -5694,8 +5694,8 @@ const wallsData = {
     }
   },
   "TECK": {
-    "spot": 57.04,
-    "net_gex_bn": 0.0047,
+    "spot": 56.99,
+    "net_gex_bn": 0.0048,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 57.0,
@@ -5707,8 +5707,8 @@ const wallsData = {
     }
   },
   "CNC": {
-    "spot": 64.65,
-    "net_gex_bn": -0.0614,
+    "spot": 65.56,
+    "net_gex_bn": -0.0611,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 67.5,
@@ -5720,7 +5720,7 @@ const wallsData = {
     }
   },
   "WTW": {
-    "spot": 353.96,
+    "spot": 355.53,
     "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5733,12 +5733,12 @@ const wallsData = {
     }
   },
   "EL": {
-    "spot": 117.72,
-    "net_gex_bn": 0.0008,
+    "spot": 115.01,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 120.0,
-      "put": 115.0
+      "put": 110.0
     },
     "anchor": {
       "call": 120.0,
@@ -5746,7 +5746,7 @@ const wallsData = {
     }
   },
   "CBOE": {
-    "spot": 368.84,
+    "spot": 369.62,
     "net_gex_bn": -0.0015,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -5759,8 +5759,8 @@ const wallsData = {
     }
   },
   "TDY": {
-    "spot": 668.75,
-    "net_gex_bn": 0.0006,
+    "spot": 675.67,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 680.0,
@@ -5772,8 +5772,8 @@ const wallsData = {
     }
   },
   "ON": {
-    "spot": 69.76,
-    "net_gex_bn": 0.0044,
+    "spot": 68.17,
+    "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
@@ -5785,8 +5785,8 @@ const wallsData = {
     }
   },
   "CCI": {
-    "spot": 83.68,
-    "net_gex_bn": 0.0262,
+    "spot": 85.27,
+    "net_gex_bn": 0.0261,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -5798,12 +5798,12 @@ const wallsData = {
     }
   },
   "ATI": {
-    "spot": 197.19,
-    "net_gex_bn": 0.0002,
+    "spot": 201.58,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 195.0,
-      "put": 190.0
+      "call": 210.0,
+      "put": 195.0
     },
     "anchor": {
       "call": 200.0,
@@ -5811,11 +5811,11 @@ const wallsData = {
     }
   },
   "RYAAY": {
-    "spot": 56.16,
+    "spot": 55.82,
     "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 55.0,
       "put": 55.0
     },
     "anchor": {
@@ -5824,12 +5824,12 @@ const wallsData = {
     }
   },
   "ZTS": {
-    "spot": 78.0,
-    "net_gex_bn": -0.0242,
+    "spot": 80.7,
+    "net_gex_bn": -0.0251,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 80.0,
-      "put": 75.0
+      "put": 80.0
     },
     "anchor": {
       "call": 90.0,
@@ -5837,20 +5837,20 @@ const wallsData = {
     }
   },
   "ZM": {
-    "spot": 89.9,
-    "net_gex_bn": 0.0115,
+    "spot": 90.51,
+    "net_gex_bn": 0.0107,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 94.0,
+      "call": 95.0,
       "put": 90.0
     },
     "anchor": {
       "call": 100.0,
-      "put": 70.0
+      "put": 84.0
     }
   },
   "EXR": {
-    "spot": 159.32,
+    "spot": 161.0,
     "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -5863,12 +5863,12 @@ const wallsData = {
     }
   },
   "CFG": {
-    "spot": 61.38,
+    "spot": 59.18,
     "net_gex_bn": 0.0067,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 62.5,
-      "put": 62.5
+      "call": 60.0,
+      "put": 60.0
     },
     "anchor": {
       "call": 65.0,
@@ -5876,12 +5876,12 @@ const wallsData = {
     }
   },
   "CASY": {
-    "spot": 701.86,
-    "net_gex_bn": -0.0,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "spot": 717.1,
+    "net_gex_bn": 0.0,
+    "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 700.0,
-      "put": 670.0
+      "call": 750.0,
+      "put": 700.0
     },
     "anchor": {
       "call": 820.0,
@@ -5889,21 +5889,21 @@ const wallsData = {
     }
   },
   "BIIB": {
-    "spot": 259.67,
-    "net_gex_bn": -0.0059,
+    "spot": 300.5,
+    "net_gex_bn": -0.006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 265.0,
-      "put": 250.0
+      "call": 300.0,
+      "put": 287.5
     },
     "anchor": {
-      "call": 265.0,
-      "put": 205.0
+      "call": 300.0,
+      "put": 250.0
     }
   },
   "RDDT": {
-    "spot": 97.18,
-    "net_gex_bn": 0.0317,
+    "spot": 98.54,
+    "net_gex_bn": 0.0331,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
@@ -5915,11 +5915,11 @@ const wallsData = {
     }
   },
   "AEE": {
-    "spot": 114.66,
+    "spot": 113.85,
     "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 120.0,
+      "call": 115.0,
       "put": 115.0
     },
     "anchor": {
@@ -5928,11 +5928,11 @@ const wallsData = {
     }
   },
   "CPNG": {
-    "spot": 16.59,
-    "net_gex_bn": 0.0164,
+    "spot": 16.22,
+    "net_gex_bn": 0.017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 17.0,
+      "call": 16.0,
       "put": 16.0
     },
     "anchor": {
@@ -5942,7 +5942,7 @@ const wallsData = {
   },
   "LVS": {
     "spot": 36.38,
-    "net_gex_bn": 0.0045,
+    "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.5,
@@ -5954,12 +5954,12 @@ const wallsData = {
     }
   },
   "ALNY": {
-    "spot": 164.66,
-    "net_gex_bn": 0.0112,
+    "spot": 178.29,
+    "net_gex_bn": 0.0108,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 170.0,
-      "put": 160.0
+      "call": 185.0,
+      "put": 170.0
     },
     "anchor": {
       "call": 185.0,
@@ -5967,8 +5967,8 @@ const wallsData = {
     }
   },
   "FTI": {
-    "spot": 62.43,
-    "net_gex_bn": 0.0064,
+    "spot": 62.26,
+    "net_gex_bn": 0.0074,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
@@ -5980,21 +5980,21 @@ const wallsData = {
     }
   },
   "WSM": {
-    "spot": 192.01,
-    "net_gex_bn": 0.0023,
+    "spot": 190.71,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 200.0,
-      "put": 195.0
+      "put": 190.0
     },
     "anchor": {
       "call": 220.0,
-      "put": 210.0
+      "put": 200.0
     }
   },
   "KHC": {
-    "spot": 25.55,
-    "net_gex_bn": 0.0685,
+    "spot": 25.36,
+    "net_gex_bn": 0.0629,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 26.0,
@@ -6006,12 +6006,12 @@ const wallsData = {
     }
   },
   "LPLA": {
-    "spot": 276.26,
-    "net_gex_bn": 0.0023,
+    "spot": 271.68,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 280.0,
-      "put": 280.0
+      "put": 260.0
     },
     "anchor": {
       "call": 330.0,
@@ -6019,25 +6019,25 @@ const wallsData = {
     }
   },
   "SYF": {
-    "spot": 67.27,
-    "net_gex_bn": -0.002,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "spot": 65.85,
+    "net_gex_bn": 0.0009,
+    "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
+      "call": 67.5,
       "put": 65.0
     },
     "anchor": {
-      "call": 70.0,
+      "call": 67.5,
       "put": 65.0
     }
   },
   "ILMN": {
-    "spot": 215.53,
-    "net_gex_bn": 0.0054,
+    "spot": 210.13,
+    "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 220.0,
-      "put": 210.0
+      "put": 200.0
     },
     "anchor": {
       "call": 230.0,
@@ -6045,21 +6045,21 @@ const wallsData = {
     }
   },
   "TCOM": {
-    "spot": 41.61,
-    "net_gex_bn": 0.0086,
+    "spot": 39.81,
+    "net_gex_bn": 0.0116,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 43.0,
+      "call": 40.0,
       "put": 40.0
     },
     "anchor": {
       "call": 45.0,
-      "put": 45.0
+      "put": 35.0
     }
   },
   "INSM": {
-    "spot": 170.6,
-    "net_gex_bn": 0.0152,
+    "spot": 170.57,
+    "net_gex_bn": 0.0155,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 175.0,
@@ -6071,12 +6071,12 @@ const wallsData = {
     }
   },
   "Q": {
-    "spot": 117.15,
-    "net_gex_bn": -0.0013,
+    "spot": 115.78,
+    "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 120.0,
-      "put": 115.0
+      "put": 110.0
     },
     "anchor": {
       "call": 140.0,
@@ -6084,46 +6084,46 @@ const wallsData = {
     }
   },
   "ZS": {
-    "spot": 264.94,
-    "net_gex_bn": 0.0057,
+    "spot": 295.4,
+    "net_gex_bn": 0.0054,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 275.0,
-      "put": 255.0
+      "call": 310.0,
+      "put": 300.0
     },
     "anchor": {
-      "call": 240.0,
-      "put": 200.0
+      "call": 270.0,
+      "put": 240.0
     }
   },
   "MTD": {
-    "spot": 1692.98,
+    "spot": 1707.17,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 1760.0,
-      "put": 1640.0
+      "put": 1740.0
     },
     "anchor": {
-      "call": 1940.0,
+      "call": 1760.0,
       "put": 1480.0
     }
   },
   "XYL": {
-    "spot": 98.14,
-    "net_gex_bn": 0.0028,
+    "spot": 100.79,
+    "net_gex_bn": 0.0023,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
-      "put": 95.0
+      "put": 100.0
     },
     "anchor": {
-      "call": 100.0,
+      "call": 125.0,
       "put": 95.0
     }
   },
   "FTS": {
-    "spot": 59.47,
+    "spot": 60.07,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6136,7 +6136,7 @@ const wallsData = {
     }
   },
   "TS": {
-    "spot": 58.37,
+    "spot": 57.82,
     "net_gex_bn": 0.0034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6149,11 +6149,11 @@ const wallsData = {
     }
   },
   "DTE": {
-    "spot": 139.31,
-    "net_gex_bn": 0.0019,
+    "spot": 137.59,
+    "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 145.0,
+      "call": 140.0,
       "put": 135.0
     },
     "anchor": {
@@ -6162,7 +6162,7 @@ const wallsData = {
     }
   },
   "VICI": {
-    "spot": 24.51,
+    "spot": 24.62,
     "net_gex_bn": 0.0123,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6175,8 +6175,8 @@ const wallsData = {
     }
   },
   "ATO": {
-    "spot": 172.11,
-    "net_gex_bn": 0.0008,
+    "spot": 172.82,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 170.0,
@@ -6188,7 +6188,7 @@ const wallsData = {
     }
   },
   "NMR": {
-    "spot": 9.25,
+    "spot": 8.91,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -6197,11 +6197,11 @@ const wallsData = {
     },
     "anchor": {
       "call": 10.0,
-      "put": 10.0
+      "put": 7.5
     }
   },
   "PBA": {
-    "spot": 51.76,
+    "spot": 51.66,
     "net_gex_bn": 0.0033,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6214,12 +6214,12 @@ const wallsData = {
     }
   },
   "GFS": {
-    "spot": 39.83,
-    "net_gex_bn": 0.0088,
+    "spot": 39.13,
+    "net_gex_bn": 0.016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 40.0,
-      "put": 40.0
+      "put": null
     },
     "anchor": {
       "call": 45.0,
@@ -6227,12 +6227,12 @@ const wallsData = {
     }
   },
   "HAL": {
-    "spot": 32.26,
-    "net_gex_bn": 0.0268,
+    "spot": 31.57,
+    "net_gex_bn": 0.0288,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 33.0,
-      "put": 31.0
+      "call": 32.0,
+      "put": 30.0
     },
     "anchor": {
       "call": 35.0,
@@ -6240,12 +6240,12 @@ const wallsData = {
     }
   },
   "TSEM": {
-    "spot": 141.4,
+    "spot": 135.04,
     "net_gex_bn": 0.0034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 145.0,
-      "put": 140.0
+      "call": 140.0,
+      "put": 130.0
     },
     "anchor": {
       "call": 130.0,
@@ -6253,8 +6253,8 @@ const wallsData = {
     }
   },
   "DOV": {
-    "spot": 212.16,
-    "net_gex_bn": 0.0039,
+    "spot": 211.25,
+    "net_gex_bn": 0.004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 220.0,
@@ -6266,12 +6266,12 @@ const wallsData = {
     }
   },
   "FISV": {
-    "spot": 57.2,
-    "net_gex_bn": 0.0095,
+    "spot": 53.9,
+    "net_gex_bn": 0.0097,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 60.0,
-      "put": 55.0
+      "call": 55.0,
+      "put": 52.0
     },
     "anchor": {
       "call": 65.0,
@@ -6279,12 +6279,12 @@ const wallsData = {
     }
   },
   "OTIS": {
-    "spot": 78.88,
-    "net_gex_bn": 0.0139,
+    "spot": 79.38,
+    "net_gex_bn": 0.0141,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 82.5,
-      "put": 75.0
+      "put": 77.5
     },
     "anchor": {
       "call": 82.5,
@@ -6292,38 +6292,38 @@ const wallsData = {
     }
   },
   "ASTS": {
-    "spot": 30.13,
-    "net_gex_bn": 0.0148,
+    "spot": 28.33,
+    "net_gex_bn": 0.0156,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 30.0,
-      "put": 30.0
+      "call": 29.0,
+      "put": 27.0
     },
     "anchor": {
       "call": 30.0,
-      "put": 25.0
+      "put": 22.0
     }
   },
   "HUBB": {
-    "spot": 448.74,
-    "net_gex_bn": -0.0053,
+    "spot": 444.77,
+    "net_gex_bn": -0.0052,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 450.0,
       "put": 440.0
     },
     "anchor": {
-      "call": 460.0,
+      "call": 450.0,
       "put": 350.0
     }
   },
   "CPRT": {
-    "spot": 29.66,
-    "net_gex_bn": 0.02,
+    "spot": 28.3,
+    "net_gex_bn": 0.0228,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 30.0,
-      "put": 30.0
+      "call": null,
+      "put": 27.5
     },
     "anchor": {
       "call": 35.0,
@@ -6331,8 +6331,8 @@ const wallsData = {
     }
   },
   "FE": {
-    "spot": 47.12,
-    "net_gex_bn": 0.0113,
+    "spot": 47.26,
+    "net_gex_bn": 0.012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 48.0,
@@ -6344,12 +6344,12 @@ const wallsData = {
     }
   },
   "NVT": {
-    "spot": 116.56,
-    "net_gex_bn": 0.0051,
+    "spot": 112.11,
+    "net_gex_bn": 0.0052,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 120.0,
-      "put": 115.0
+      "call": 115.0,
+      "put": 110.0
     },
     "anchor": {
       "call": 120.0,
@@ -6357,8 +6357,8 @@ const wallsData = {
     }
   },
   "AWK": {
-    "spot": 153.38,
-    "net_gex_bn": -0.0006,
+    "spot": 156.82,
+    "net_gex_bn": -0.0008,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 160.0,
@@ -6370,12 +6370,12 @@ const wallsData = {
     }
   },
   "RF": {
-    "spot": 27.09,
-    "net_gex_bn": -0.0059,
+    "spot": 26.32,
+    "net_gex_bn": -0.0064,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 27.0,
-      "put": 27.0
+      "put": 25.0
     },
     "anchor": {
       "call": 30.0,
@@ -6383,8 +6383,8 @@ const wallsData = {
     }
   },
   "EIX": {
-    "spot": 63.53,
-    "net_gex_bn": 0.0292,
+    "spot": 64.51,
+    "net_gex_bn": 0.0291,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
@@ -6396,7 +6396,7 @@ const wallsData = {
     }
   },
   "ES": {
-    "spot": 72.49,
+    "spot": 72.16,
     "net_gex_bn": 0.0033,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6409,8 +6409,8 @@ const wallsData = {
     }
   },
   "AER": {
-    "spot": 177.16,
-    "net_gex_bn": 0.0045,
+    "spot": 177.7,
+    "net_gex_bn": 0.004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
@@ -6422,12 +6422,12 @@ const wallsData = {
     }
   },
   "CRS": {
-    "spot": 297.29,
-    "net_gex_bn": -0.0005,
+    "spot": 306.93,
+    "net_gex_bn": -0.0002,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 300.0,
-      "put": 290.0
+      "call": 320.0,
+      "put": 300.0
     },
     "anchor": {
       "call": 330.0,
@@ -6435,7 +6435,7 @@ const wallsData = {
     }
   },
   "PHG": {
-    "spot": 29.66,
+    "spot": 30.06,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -6448,8 +6448,8 @@ const wallsData = {
     }
   },
   "HPQ": {
-    "spot": 31.78,
-    "net_gex_bn": -0.022,
+    "spot": 31.94,
+    "net_gex_bn": -0.0216,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 33.0,
@@ -6461,7 +6461,7 @@ const wallsData = {
     }
   },
   "CINF": {
-    "spot": 189.4,
+    "spot": 188.04,
     "net_gex_bn": 0.0025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6474,7 +6474,7 @@ const wallsData = {
     }
   },
   "PPL": {
-    "spot": 35.63,
+    "spot": 35.74,
     "net_gex_bn": -0.0092,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -6487,12 +6487,12 @@ const wallsData = {
     }
   },
   "CPAY": {
-    "spot": 462.97,
-    "net_gex_bn": 0.0046,
+    "spot": 463.7,
+    "net_gex_bn": 0.0047,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 480.0,
-      "put": 440.0
+      "put": 460.0
     },
     "anchor": {
       "call": 430.0,
@@ -6500,20 +6500,20 @@ const wallsData = {
     }
   },
   "DG": {
-    "spot": 133.32,
-    "net_gex_bn": 0.0064,
+    "spot": 136.93,
+    "net_gex_bn": 0.0063,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 133.0,
+      "call": 140.0,
       "put": 132.0
     },
     "anchor": {
       "call": 150.0,
-      "put": 110.0
+      "put": 120.0
     }
   },
   "CNP": {
-    "spot": 41.43,
+    "spot": 41.76,
     "net_gex_bn": 0.013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6526,8 +6526,8 @@ const wallsData = {
     }
   },
   "SN": {
-    "spot": 256.05,
-    "net_gex_bn": -0.0021,
+    "spot": 262.15,
+    "net_gex_bn": -0.0028,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 260.0,
@@ -6539,12 +6539,12 @@ const wallsData = {
     }
   },
   "CTSH": {
-    "spot": 63.88,
-    "net_gex_bn": 0.011,
+    "spot": 65.94,
+    "net_gex_bn": 0.0107,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 65.0,
-      "put": 62.5
+      "call": 67.5,
+      "put": 65.0
     },
     "anchor": {
       "call": 70.0,
@@ -6552,21 +6552,21 @@ const wallsData = {
     }
   },
   "AMRZ": {
-    "spot": 42.59,
+    "spot": 44.1,
     "net_gex_bn": -0.0176,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 42.5,
+      "call": 45.0,
       "put": 42.5
     },
     "anchor": {
       "call": 42.5,
-      "put": 32.5
+      "put": 37.5
     }
   },
   "DGX": {
-    "spot": 269.43,
-    "net_gex_bn": 0.0017,
+    "spot": 269.42,
+    "net_gex_bn": 0.0018,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 270.0,
@@ -6578,8 +6578,8 @@ const wallsData = {
     }
   },
   "LH": {
-    "spot": 381.01,
-    "net_gex_bn": 0.0039,
+    "spot": 380.96,
+    "net_gex_bn": 0.0038,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 400.0,
@@ -6591,25 +6591,25 @@ const wallsData = {
     }
   },
   "OKTA": {
-    "spot": 210.34,
-    "net_gex_bn": -0.0027,
+    "spot": 226.6,
+    "net_gex_bn": -0.0029,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 220.0,
-      "put": 200.0
+      "call": 225.0,
+      "put": 220.0
     },
     "anchor": {
-      "call": 220.0,
-      "put": 180.0
+      "call": 260.0,
+      "put": 170.0
     }
   },
   "FOXA": {
-    "spot": 67.99,
+    "spot": 68.67,
     "net_gex_bn": 0.0043,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
-      "put": 65.0
+      "put": 70.0
     },
     "anchor": {
       "call": 65.0,
@@ -6617,12 +6617,12 @@ const wallsData = {
     }
   },
   "SW": {
-    "spot": 41.2,
-    "net_gex_bn": 0.0105,
+    "spot": 41.94,
+    "net_gex_bn": 0.0106,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 42.5,
-      "put": 40.0
+      "put": 42.5
     },
     "anchor": {
       "call": 45.0,
@@ -6630,7 +6630,7 @@ const wallsData = {
     }
   },
   "WRB": {
-    "spot": 77.34,
+    "spot": 76.96,
     "net_gex_bn": 0.0037,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6643,12 +6643,12 @@ const wallsData = {
     }
   },
   "VRSN": {
-    "spot": 334.07,
-    "net_gex_bn": 0.0015,
+    "spot": 335.62,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 330.0,
-      "put": 330.0
+      "put": 320.0
     },
     "anchor": {
       "call": 330.0,
@@ -6656,11 +6656,11 @@ const wallsData = {
     }
   },
   "FSLR": {
-    "spot": 151.82,
-    "net_gex_bn": 0.0564,
+    "spot": 149.86,
+    "net_gex_bn": 0.0575,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 157.5,
+      "call": 152.5,
       "put": 150.0
     },
     "anchor": {
@@ -6669,12 +6669,12 @@ const wallsData = {
     }
   },
   "RBLX": {
-    "spot": 57.97,
-    "net_gex_bn": 0.0225,
+    "spot": 58.92,
+    "net_gex_bn": 0.0242,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 57.0,
-      "put": 58.0
+      "call": 61.0,
+      "put": 56.0
     },
     "anchor": {
       "call": 57.0,
@@ -6682,11 +6682,11 @@ const wallsData = {
     }
   },
   "PPG": {
-    "spot": 123.7,
+    "spot": 124.95,
     "net_gex_bn": 0.007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 125.0,
+      "call": 130.0,
       "put": 120.0
     },
     "anchor": {
@@ -6695,25 +6695,25 @@ const wallsData = {
     }
   },
   "AFRM": {
-    "spot": 66.8,
-    "net_gex_bn": 0.0043,
+    "spot": 62.84,
+    "net_gex_bn": 0.0042,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
-      "put": 65.0
+      "call": 63.0,
+      "put": 63.0
     },
     "anchor": {
-      "call": 80.0,
+      "call": 70.0,
       "put": 60.0
     }
   },
   "FWONK": {
-    "spot": 110.5,
+    "spot": 110.75,
     "net_gex_bn": 0.0206,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
-      "put": 105.0
+      "put": 110.0
     },
     "anchor": {
       "call": 110.0,
@@ -6721,12 +6721,12 @@ const wallsData = {
     }
   },
   "ECHO": {
-    "spot": 94.87,
-    "net_gex_bn": 0.055,
+    "spot": 90.43,
+    "net_gex_bn": 0.0566,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
-      "put": 95.0
+      "call": 90.0,
+      "put": 90.0
     },
     "anchor": {
       "call": 110.0,
@@ -6734,11 +6734,11 @@ const wallsData = {
     }
   },
   "ROIV": {
-    "spot": 46.67,
-    "net_gex_bn": 0.0262,
+    "spot": 47.18,
+    "net_gex_bn": 0.0293,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 47.0,
+      "call": 49.0,
       "put": null
     },
     "anchor": {
@@ -6747,12 +6747,12 @@ const wallsData = {
     }
   },
   "FCNCA": {
-    "spot": 2149.98,
+    "spot": 2085.0,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 2210.0,
-      "put": 2170.0
+      "call": 2150.0,
+      "put": 2050.0
     },
     "anchor": {
       "call": 2600.0,
@@ -6760,12 +6760,12 @@ const wallsData = {
     }
   },
   "SYM": {
-    "spot": 42.54,
-    "net_gex_bn": 0.0031,
+    "spot": 39.57,
+    "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 42.0,
-      "put": 41.0
+      "call": 40.0,
+      "put": 40.0
     },
     "anchor": {
       "call": 45.0,
@@ -6773,8 +6773,8 @@ const wallsData = {
     }
   },
   "NRG": {
-    "spot": 101.78,
-    "net_gex_bn": 0.0349,
+    "spot": 100.23,
+    "net_gex_bn": 0.0353,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
@@ -6786,12 +6786,12 @@ const wallsData = {
     }
   },
   "TPL": {
-    "spot": 274.2,
-    "net_gex_bn": 0.0093,
+    "spot": 280.37,
+    "net_gex_bn": 0.0091,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 270.0,
-      "put": 270.0
+      "call": 290.0,
+      "put": 280.0
     },
     "anchor": {
       "call": 300.0,
@@ -6799,8 +6799,8 @@ const wallsData = {
     }
   },
   "DRI": {
-    "spot": 244.79,
-    "net_gex_bn": -0.0002,
+    "spot": 242.6,
+    "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 240.0,
@@ -6812,8 +6812,8 @@ const wallsData = {
     }
   },
   "JBHT": {
-    "spot": 237.5,
-    "net_gex_bn": 0.0025,
+    "spot": 236.97,
+    "net_gex_bn": 0.0027,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 240.0,
@@ -6825,7 +6825,7 @@ const wallsData = {
     }
   },
   "PHM": {
-    "spot": 126.98,
+    "spot": 128.17,
     "net_gex_bn": 0.001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6838,8 +6838,8 @@ const wallsData = {
     }
   },
   "WST": {
-    "spot": 364.53,
-    "net_gex_bn": 0.0002,
+    "spot": 363.61,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 380.0,
@@ -6851,8 +6851,8 @@ const wallsData = {
     }
   },
   "DLTR": {
-    "spot": 147.69,
-    "net_gex_bn": -0.0018,
+    "spot": 152.0,
+    "net_gex_bn": -0.0009,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 155.0,
@@ -6864,12 +6864,12 @@ const wallsData = {
     }
   },
   "INCY": {
-    "spot": 116.41,
+    "spot": 120.0,
     "net_gex_bn": -0.0058,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 120.0,
-      "put": 115.0
+      "put": 120.0
     },
     "anchor": {
       "call": 130.0,
@@ -6877,7 +6877,7 @@ const wallsData = {
     }
   },
   "TW": {
-    "spot": 131.91,
+    "spot": 130.85,
     "net_gex_bn": 0.0072,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6890,7 +6890,7 @@ const wallsData = {
     }
   },
   "CHD": {
-    "spot": 112.87,
+    "spot": 113.8,
     "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6903,12 +6903,12 @@ const wallsData = {
     }
   },
   "TROW": {
-    "spot": 104.01,
-    "net_gex_bn": 0.0013,
+    "spot": 104.43,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 105.0,
-      "put": 105.0
+      "put": 100.0
     },
     "anchor": {
       "call": 115.0,
@@ -6916,11 +6916,11 @@ const wallsData = {
     }
   },
   "ARXS": {
-    "spot": 56.08,
+    "spot": 56.27,
     "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 55.0,
+      "call": null,
       "put": 55.0
     },
     "anchor": {
@@ -6929,12 +6929,12 @@ const wallsData = {
     }
   },
   "KEY": {
-    "spot": 19.96,
-    "net_gex_bn": 0.0115,
+    "spot": 19.21,
+    "net_gex_bn": 0.0114,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 20.0,
-      "put": 20.0
+      "put": 19.0
     },
     "anchor": {
       "call": 22.0,
@@ -6942,7 +6942,7 @@ const wallsData = {
     }
   },
   "PFG": {
-    "spot": 109.03,
+    "spot": 109.85,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -6955,11 +6955,11 @@ const wallsData = {
     }
   },
   "MRNA": {
-    "spot": 252.67,
-    "net_gex_bn": -0.009,
+    "spot": 257.56,
+    "net_gex_bn": -0.0044,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 250.0,
+      "call": 260.0,
       "put": 250.0
     },
     "anchor": {
@@ -6968,8 +6968,8 @@ const wallsData = {
     }
   },
   "USFD": {
-    "spot": 112.05,
-    "net_gex_bn": 0.0071,
+    "spot": 114.19,
+    "net_gex_bn": 0.007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 115.0,
@@ -6981,11 +6981,11 @@ const wallsData = {
     }
   },
   "BRO": {
-    "spot": 76.61,
+    "spot": 75.83,
     "net_gex_bn": 0.0036,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 80.0,
+      "call": 75.0,
       "put": 75.0
     },
     "anchor": {
@@ -6994,7 +6994,7 @@ const wallsData = {
     }
   },
   "VLTO": {
-    "spot": 120.05,
+    "spot": 120.19,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7007,8 +7007,8 @@ const wallsData = {
     }
   },
   "XPO": {
-    "spot": 191.25,
-    "net_gex_bn": -0.0042,
+    "spot": 199.2,
+    "net_gex_bn": -0.0041,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 200.0,
@@ -7020,12 +7020,12 @@ const wallsData = {
     }
   },
   "RL": {
-    "spot": 408.98,
+    "spot": 399.05,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 410.0,
-      "put": 390.0
+      "put": 380.0
     },
     "anchor": {
       "call": 370.0,
@@ -7033,8 +7033,8 @@ const wallsData = {
     }
   },
   "RIVN": {
-    "spot": 12.28,
-    "net_gex_bn": 0.2467,
+    "spot": 12.32,
+    "net_gex_bn": 0.2679,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.5,
@@ -7046,8 +7046,8 @@ const wallsData = {
     }
   },
   "OMC": {
-    "spot": 93.04,
-    "net_gex_bn": 0.0001,
+    "spot": 93.78,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 95.0,
@@ -7059,22 +7059,22 @@ const wallsData = {
     }
   },
   "VRSK": {
-    "spot": 205.14,
+    "spot": 201.58,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 210.0,
-      "put": 200.0
+      "put": 195.0
     },
     "anchor": {
       "call": 250.0,
-      "put": 200.0
+      "put": 195.0
     }
   },
   "IOT": {
-    "spot": 41.25,
-    "net_gex_bn": 0.0009,
-    "outlook": "STABLE / GRIND (Long Gamma)",
+    "spot": 42.3,
+    "net_gex_bn": -0.0006,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 42.0,
       "put": 41.0
@@ -7085,20 +7085,20 @@ const wallsData = {
     }
   },
   "FFIV": {
-    "spot": 331.72,
-    "net_gex_bn": 0.0011,
+    "spot": 389.18,
+    "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 340.0,
-      "put": 320.0
+      "call": 400.0,
+      "put": 370.0
     },
     "anchor": {
-      "call": 340.0,
+      "call": 400.0,
       "put": 300.0
     }
   },
   "FWONA": {
-    "spot": 106.31,
+    "spot": 106.58,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7111,33 +7111,33 @@ const wallsData = {
     }
   },
   "BNTX": {
-    "spot": 95.24,
-    "net_gex_bn": 0.0167,
+    "spot": 97.33,
+    "net_gex_bn": 0.016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
+      "call": 100.0,
       "put": 95.0
     },
     "anchor": {
       "call": 95.0,
-      "put": 90.0
+      "put": 85.0
     }
   },
   "ULTA": {
-    "spot": 649.18,
-    "net_gex_bn": -0.0033,
+    "spot": 673.57,
+    "net_gex_bn": -0.0019,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 650.0,
+      "call": 700.0,
       "put": 650.0
     },
     "anchor": {
-      "call": 720.0,
+      "call": 735.0,
       "put": 630.0
     }
   },
   "STE": {
-    "spot": 258.55,
+    "spot": 260.05,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7150,7 +7150,7 @@ const wallsData = {
     }
   },
   "FOX": {
-    "spot": 60.91,
+    "spot": 61.19,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7158,17 +7158,17 @@ const wallsData = {
       "put": 60.0
     },
     "anchor": {
-      "call": 55.0,
+      "call": 60.0,
       "put": 50.0
     }
   },
   "SOFI": {
-    "spot": 13.78,
-    "net_gex_bn": 0.3897,
+    "spot": 12.98,
+    "net_gex_bn": 0.3965,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 14.0,
-      "put": 14.0
+      "call": 13.5,
+      "put": 13.0
     },
     "anchor": {
       "call": 15.0,
@@ -7176,12 +7176,12 @@ const wallsData = {
     }
   },
   "FTAI": {
-    "spot": 177.87,
-    "net_gex_bn": 0.0131,
+    "spot": 179.24,
+    "net_gex_bn": 0.0127,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 180.0,
-      "put": 170.0
+      "put": 175.0
     },
     "anchor": {
       "call": 220.0,
@@ -7189,7 +7189,7 @@ const wallsData = {
     }
   },
   "L": {
-    "spot": 109.21,
+    "spot": 109.02,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -7202,7 +7202,7 @@ const wallsData = {
     }
   },
   "EXPD": {
-    "spot": 207.4,
+    "spot": 207.37,
     "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7215,12 +7215,12 @@ const wallsData = {
     }
   },
   "ENTG": {
-    "spot": 153.67,
-    "net_gex_bn": 0.006,
+    "spot": 161.83,
+    "net_gex_bn": 0.0078,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 160.0,
-      "put": 150.0
+      "call": 165.0,
+      "put": 160.0
     },
     "anchor": {
       "call": 165.0,
@@ -7228,12 +7228,12 @@ const wallsData = {
     }
   },
   "PKG": {
-    "spot": 243.09,
+    "spot": 245.99,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 250.0,
-      "put": 240.0
+      "put": 250.0
     },
     "anchor": {
       "call": 250.0,
@@ -7241,25 +7241,25 @@ const wallsData = {
     }
   },
   "MTSI": {
-    "spot": 234.42,
-    "net_gex_bn": 0.0031,
+    "spot": 230.42,
+    "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 230.0,
-      "put": 230.0
+      "put": 220.0
     },
     "anchor": {
       "call": 270.0,
-      "put": 240.0
+      "put": 220.0
     }
   },
   "STZ": {
-    "spot": 143.89,
-    "net_gex_bn": 0.0015,
+    "spot": 146.45,
+    "net_gex_bn": 0.001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 150.0,
-      "put": 137.0
+      "put": 140.0
     },
     "anchor": {
       "call": 150.0,
@@ -7267,12 +7267,12 @@ const wallsData = {
     }
   },
   "MKL": {
-    "spot": 1953.09,
+    "spot": 1901.6,
     "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 2000.0,
-      "put": 1940.0
+      "call": 1890.0,
+      "put": 1810.0
     },
     "anchor": {
       "call": 2060.0,
@@ -7280,11 +7280,11 @@ const wallsData = {
     }
   },
   "EXE": {
-    "spot": 87.66,
+    "spot": 84.98,
     "net_gex_bn": -0.021,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 87.0,
+      "call": 85.0,
       "put": 85.0
     },
     "anchor": {
@@ -7293,12 +7293,12 @@ const wallsData = {
     }
   },
   "GPN": {
-    "spot": 95.34,
+    "spot": 94.39,
     "net_gex_bn": 0.0293,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 95.0,
-      "put": 95.0
+      "put": 90.0
     },
     "anchor": {
       "call": 100.0,
@@ -7306,11 +7306,11 @@ const wallsData = {
     }
   },
   "BURL": {
-    "spot": 229.79,
-    "net_gex_bn": -0.0189,
+    "spot": 225.55,
+    "net_gex_bn": -0.0191,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 240.0,
+      "call": 230.0,
       "put": 230.0
     },
     "anchor": {
@@ -7319,8 +7319,8 @@ const wallsData = {
     }
   },
   "DOW": {
-    "spot": 29.18,
-    "net_gex_bn": 0.0146,
+    "spot": 29.27,
+    "net_gex_bn": 0.0147,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 30.0,
@@ -7332,12 +7332,12 @@ const wallsData = {
     }
   },
   "FICO": {
-    "spot": 684.55,
+    "spot": 653.6,
     "net_gex_bn": -0.001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 700.0,
-      "put": 670.0
+      "call": 660.0,
+      "put": 650.0
     },
     "anchor": {
       "call": 800.0,
@@ -7345,25 +7345,25 @@ const wallsData = {
     }
   },
   "LUV": {
-    "spot": 46.26,
-    "net_gex_bn": 0.0043,
+    "spot": 46.83,
+    "net_gex_bn": 0.0087,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 47.5,
       "put": 45.0
     },
     "anchor": {
-      "call": 45.0,
+      "call": 47.5,
       "put": 40.0
     }
   },
   "GH": {
-    "spot": 170.42,
-    "net_gex_bn": -0.0045,
+    "spot": 165.04,
+    "net_gex_bn": -0.0047,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 175.0,
-      "put": 170.0
+      "call": 165.0,
+      "put": 160.0
     },
     "anchor": {
       "call": 200.0,
@@ -7371,12 +7371,12 @@ const wallsData = {
     }
   },
   "IP": {
-    "spot": 31.3,
-    "net_gex_bn": 0.0153,
+    "spot": 32.57,
+    "net_gex_bn": 0.0152,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 32.5,
-      "put": 30.0
+      "call": 33.0,
+      "put": 32.0
     },
     "anchor": {
       "call": 35.0,
@@ -7384,12 +7384,12 @@ const wallsData = {
     }
   },
   "FIS": {
-    "spot": 26.91,
-    "net_gex_bn": -0.0024,
+    "spot": 26.22,
+    "net_gex_bn": -0.0025,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 28.0,
-      "put": 27.0
+      "call": 27.0,
+      "put": 25.0
     },
     "anchor": {
       "call": 30.0,
@@ -7397,8 +7397,8 @@ const wallsData = {
     }
   },
   "AMCR": {
-    "spot": 44.54,
-    "net_gex_bn": 0.0132,
+    "spot": 45.21,
+    "net_gex_bn": 0.0131,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 46.0,
@@ -7410,20 +7410,20 @@ const wallsData = {
     }
   },
   "MTZ": {
-    "spot": 190.38,
-    "net_gex_bn": 0.0058,
+    "spot": 180.67,
+    "net_gex_bn": 0.0061,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 195.0,
-      "put": 190.0
+      "call": 180.0,
+      "put": 180.0
     },
     "anchor": {
       "call": 180.0,
-      "put": 200.0
+      "put": 170.0
     }
   },
   "CMS": {
-    "spot": 71.06,
+    "spot": 70.99,
     "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7436,24 +7436,24 @@ const wallsData = {
     }
   },
   "PAAS": {
-    "spot": 35.18,
-    "net_gex_bn": 0.0074,
+    "spot": 35.99,
+    "net_gex_bn": 0.0073,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 36.0,
-      "put": 35.0
+      "put": 34.5
     },
     "anchor": {
-      "call": 32.0,
+      "call": 40.0,
       "put": 33.0
     }
   },
   "BCE": {
-    "spot": 21.43,
-    "net_gex_bn": 0.014,
+    "spot": 21.27,
+    "net_gex_bn": 0.0136,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 22.0,
+      "call": 21.0,
       "put": 21.0
     },
     "anchor": {
@@ -7462,8 +7462,8 @@ const wallsData = {
     }
   },
   "IFF": {
-    "spot": 84.1,
-    "net_gex_bn": 0.0007,
+    "spot": 85.42,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -7475,7 +7475,7 @@ const wallsData = {
     }
   },
   "RS": {
-    "spot": 422.63,
+    "spot": 426.48,
     "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -7488,8 +7488,8 @@ const wallsData = {
     }
   },
   "BG": {
-    "spot": 92.74,
-    "net_gex_bn": 0.028,
+    "spot": 91.57,
+    "net_gex_bn": 0.0279,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 95.0,
@@ -7501,11 +7501,11 @@ const wallsData = {
     }
   },
   "EFX": {
-    "spot": 181.09,
-    "net_gex_bn": -0.0004,
+    "spot": 178.82,
+    "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 190.0,
+      "call": 185.0,
       "put": 175.0
     },
     "anchor": {
@@ -7514,38 +7514,38 @@ const wallsData = {
     }
   },
   "SNA": {
-    "spot": 355.49,
-    "net_gex_bn": 0.0003,
+    "spot": 362.26,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 350.0,
+      "call": 380.0,
       "put": 350.0
     },
     "anchor": {
-      "call": 350.0,
+      "call": 390.0,
       "put": 320.0
     }
   },
   "LEN": {
-    "spot": 79.51,
-    "net_gex_bn": 0.0148,
+    "spot": 79.63,
+    "net_gex_bn": 0.026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 83.0,
       "put": 80.0
     },
     "anchor": {
-      "call": 85.0,
+      "call": 80.0,
       "put": 80.0
     }
   },
   "WWD": {
-    "spot": 365.06,
-    "net_gex_bn": 0.003,
+    "spot": 365.36,
+    "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 360.0,
-      "put": 370.0
+      "put": 350.0
     },
     "anchor": {
       "call": 450.0,
@@ -7553,12 +7553,12 @@ const wallsData = {
     }
   },
   "THC": {
-    "spot": 269.25,
+    "spot": 279.55,
     "net_gex_bn": -0.0014,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 270.0,
-      "put": 260.0
+      "call": 290.0,
+      "put": 270.0
     },
     "anchor": {
       "call": 300.0,
@@ -7566,7 +7566,7 @@ const wallsData = {
     }
   },
   "FDXF": {
-    "spot": 131.22,
+    "spot": 130.06,
     "net_gex_bn": -0.0089,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -7579,11 +7579,11 @@ const wallsData = {
     }
   },
   "LYB": {
-    "spot": 55.7,
+    "spot": 54.81,
     "net_gex_bn": -0.0214,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 57.5,
+      "call": 55.0,
       "put": 55.0
     },
     "anchor": {
@@ -7592,7 +7592,7 @@ const wallsData = {
     }
   },
   "WIT": {
-    "spot": 2.19,
+    "spot": 2.2,
     "net_gex_bn": -0.0008,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -7605,7 +7605,7 @@ const wallsData = {
     }
   },
   "BCH": {
-    "spot": 37.28,
+    "spot": 37.14,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7618,7 +7618,7 @@ const wallsData = {
     }
   },
   "SQM": {
-    "spot": 48.25,
+    "spot": 48.48,
     "net_gex_bn": -0.0058,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -7631,11 +7631,11 @@ const wallsData = {
     }
   },
   "INIO": {
-    "spot": 15.76,
+    "spot": 14.86,
     "net_gex_bn": -0.0259,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": null,
+      "call": 15.0,
       "put": 15.0
     },
     "anchor": {
@@ -7644,7 +7644,7 @@ const wallsData = {
     }
   },
   "SNX": {
-    "spot": 236.08,
+    "spot": 232.19,
     "net_gex_bn": 0.0035,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7657,21 +7657,21 @@ const wallsData = {
     }
   },
   "GIS": {
-    "spot": 33.73,
-    "net_gex_bn": 0.0258,
+    "spot": 33.42,
+    "net_gex_bn": 0.025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
       "put": 32.5
     },
     "anchor": {
-      "call": 37.5,
+      "call": 40.0,
       "put": 32.5
     }
   },
   "TOST": {
-    "spot": 35.08,
-    "net_gex_bn": 0.0135,
+    "spot": 35.24,
+    "net_gex_bn": 0.0131,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
@@ -7683,7 +7683,7 @@ const wallsData = {
     }
   },
   "NI": {
-    "spot": 45.08,
+    "spot": 44.52,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7696,7 +7696,7 @@ const wallsData = {
     }
   },
   "SITM": {
-    "spot": 452.8,
+    "spot": 437.22,
     "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7704,17 +7704,17 @@ const wallsData = {
       "put": 440.0
     },
     "anchor": {
-      "call": 410.0,
+      "call": 400.0,
       "put": 400.0
     }
   },
   "RBRK": {
-    "spot": 102.01,
-    "net_gex_bn": 0.0029,
+    "spot": 120.34,
+    "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 100.0,
-      "put": 100.0
+      "call": 120.0,
+      "put": 120.0
     },
     "anchor": {
       "call": 120.0,
@@ -7722,7 +7722,7 @@ const wallsData = {
     }
   },
   "MKSI": {
-    "spot": 210.47,
+    "spot": 210.65,
     "net_gex_bn": 0.0029,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7735,7 +7735,7 @@ const wallsData = {
     }
   },
   "TSN": {
-    "spot": 62.87,
+    "spot": 63.62,
     "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7748,24 +7748,24 @@ const wallsData = {
     }
   },
   "RGLD": {
-    "spot": 252.93,
+    "spot": 266.98,
     "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 250.0,
-      "put": 250.0
+      "call": 280.0,
+      "put": 270.0
     },
     "anchor": {
-      "call": 280.0,
+      "call": 320.0,
       "put": 230.0
     }
   },
   "ONON": {
-    "spot": 30.74,
-    "net_gex_bn": 0.0015,
+    "spot": 31.13,
+    "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 31.0,
+      "call": 32.5,
       "put": 30.0
     },
     "anchor": {
@@ -7774,12 +7774,12 @@ const wallsData = {
     }
   },
   "DD": {
-    "spot": 156.81,
+    "spot": 161.38,
     "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 160.0,
-      "put": 150.0
+      "call": 165.0,
+      "put": 155.0
     },
     "anchor": {
       "call": 165.0,
@@ -7787,7 +7787,7 @@ const wallsData = {
     }
   },
   "BR": {
-    "spot": 182.14,
+    "spot": 181.35,
     "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7800,7 +7800,7 @@ const wallsData = {
     }
   },
   "ITT": {
-    "spot": 229.53,
+    "spot": 230.89,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7813,24 +7813,24 @@ const wallsData = {
     }
   },
   "YPF": {
-    "spot": 34.12,
-    "net_gex_bn": 0.05,
+    "spot": 33.24,
+    "net_gex_bn": 0.0519,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 35.0,
-      "put": 33.0
+      "call": 33.0,
+      "put": 32.0
     },
     "anchor": {
       "call": 40.0,
-      "put": 30.0
+      "put": 25.0
     }
   },
   "SBAC": {
-    "spot": 177.29,
+    "spot": 178.76,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 175.0,
+      "call": 180.0,
       "put": 170.0
     },
     "anchor": {
@@ -7839,12 +7839,12 @@ const wallsData = {
     }
   },
   "OWL": {
-    "spot": 9.64,
-    "net_gex_bn": 0.0278,
+    "spot": 9.82,
+    "net_gex_bn": 0.0262,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 10.0,
-      "put": 9.5
+      "put": 10.0
     },
     "anchor": {
       "call": 10.0,
@@ -7852,7 +7852,7 @@ const wallsData = {
     }
   },
   "BEKE": {
-    "spot": 18.82,
+    "spot": 18.43,
     "net_gex_bn": 0.0151,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -7865,8 +7865,8 @@ const wallsData = {
     }
   },
   "TPG": {
-    "spot": 49.5,
-    "net_gex_bn": -0.0032,
+    "spot": 49.05,
+    "net_gex_bn": -0.0033,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 50.0,
@@ -7878,12 +7878,12 @@ const wallsData = {
     }
   },
   "CDE": {
-    "spot": 12.9,
-    "net_gex_bn": 0.0187,
+    "spot": 13.51,
+    "net_gex_bn": 0.0212,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 13.5,
-      "put": 12.5
+      "call": 14.0,
+      "put": 13.5
     },
     "anchor": {
       "call": 15.0,
@@ -7891,11 +7891,11 @@ const wallsData = {
     }
   },
   "RCI": {
-    "spot": 35.67,
-    "net_gex_bn": -0.0003,
+    "spot": 36.26,
+    "net_gex_bn": -0.0004,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 35.0,
+      "call": null,
       "put": 35.0
     },
     "anchor": {
@@ -7904,8 +7904,8 @@ const wallsData = {
     }
   },
   "SMCI": {
-    "spot": 25.58,
-    "net_gex_bn": 0.2106,
+    "spot": 24.67,
+    "net_gex_bn": 0.2116,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 25.5,
@@ -7917,8 +7917,8 @@ const wallsData = {
     }
   },
   "EVRG": {
-    "spot": 88.18,
-    "net_gex_bn": 0.001,
+    "spot": 88.04,
+    "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 90.0,
@@ -7930,11 +7930,11 @@ const wallsData = {
     }
   },
   "AS": {
-    "spot": 31.06,
-    "net_gex_bn": 0.0294,
+    "spot": 30.41,
+    "net_gex_bn": 0.0283,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 32.5,
+      "call": 30.0,
       "put": 30.0
     },
     "anchor": {
@@ -7943,12 +7943,12 @@ const wallsData = {
     }
   },
   "FN": {
-    "spot": 351.54,
-    "net_gex_bn": 0.0023,
+    "spot": 327.25,
+    "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 360.0,
-      "put": 340.0
+      "call": 340.0,
+      "put": 330.0
     },
     "anchor": {
       "call": 400.0,
@@ -7956,11 +7956,11 @@ const wallsData = {
     }
   },
   "CHTR": {
-    "spot": 152.3,
-    "net_gex_bn": 0.004,
+    "spot": 149.33,
+    "net_gex_bn": 0.0038,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 157.5,
+      "call": 150.0,
       "put": 150.0
     },
     "anchor": {
@@ -7969,8 +7969,8 @@ const wallsData = {
     }
   },
   "SSNC": {
-    "spot": 77.13,
-    "net_gex_bn": -0.004,
+    "spot": 76.55,
+    "net_gex_bn": -0.0039,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 80.0,
@@ -7982,12 +7982,12 @@ const wallsData = {
     }
   },
   "VTRS": {
-    "spot": 19.76,
+    "spot": 20.41,
     "net_gex_bn": 0.0097,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 20.0,
-      "put": 19.0
+      "put": 20.0
     },
     "anchor": {
       "call": 20.0,
@@ -7995,11 +7995,11 @@ const wallsData = {
     }
   },
   "MGA": {
-    "spot": 62.22,
-    "net_gex_bn": 0.0043,
+    "spot": 64.36,
+    "net_gex_bn": 0.0044,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 62.5,
+      "call": 65.0,
       "put": 62.5
     },
     "anchor": {
@@ -8008,7 +8008,7 @@ const wallsData = {
     }
   },
   "FTV": {
-    "spot": 67.93,
+    "spot": 68.39,
     "net_gex_bn": 0.004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8021,8 +8021,8 @@ const wallsData = {
     }
   },
   "GPC": {
-    "spot": 122.0,
-    "net_gex_bn": 0.0136,
+    "spot": 125.46,
+    "net_gex_bn": 0.0133,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 125.0,
@@ -8034,12 +8034,12 @@ const wallsData = {
     }
   },
   "VIV": {
-    "spot": 12.56,
+    "spot": 12.05,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.5,
-      "put": 12.5
+      "put": null
     },
     "anchor": {
       "call": 12.5,
@@ -8047,7 +8047,7 @@ const wallsData = {
     }
   },
   "ZBH": {
-    "spot": 105.72,
+    "spot": 108.5,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8060,12 +8060,12 @@ const wallsData = {
     }
   },
   "APG": {
-    "spot": 47.05,
-    "net_gex_bn": -0.0044,
+    "spot": 47.46,
+    "net_gex_bn": -0.0039,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 48.0,
-      "put": 45.0
+      "put": null
     },
     "anchor": {
       "call": 48.0,
@@ -8073,12 +8073,12 @@ const wallsData = {
     }
   },
   "PKX": {
-    "spot": 48.87,
+    "spot": 49.76,
     "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
-      "put": null
+      "put": 50.0
     },
     "anchor": {
       "call": 50.0,
@@ -8086,8 +8086,8 @@ const wallsData = {
     }
   },
   "TSCO": {
-    "spot": 37.73,
-    "net_gex_bn": 0.0164,
+    "spot": 37.15,
+    "net_gex_bn": 0.0162,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 39.0,
@@ -8099,24 +8099,24 @@ const wallsData = {
     }
   },
   "DKS": {
-    "spot": 147.88,
-    "net_gex_bn": -0.0198,
+    "spot": 142.96,
+    "net_gex_bn": -0.0196,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 150.0,
-      "put": 145.0
+      "put": 140.0
     },
     "anchor": {
       "call": 150.0,
-      "put": 130.0
+      "put": 110.0
     }
   },
   "EWBC": {
-    "spot": 124.05,
+    "spot": 118.91,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 130.0,
+      "call": 120.0,
       "put": 120.0
     },
     "anchor": {
@@ -8125,7 +8125,7 @@ const wallsData = {
     }
   },
   "ZBRA": {
-    "spot": 329.44,
+    "spot": 328.73,
     "net_gex_bn": -0.0031,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8138,20 +8138,20 @@ const wallsData = {
     }
   },
   "CRCL": {
-    "spot": 50.39,
-    "net_gex_bn": 0.0731,
+    "spot": 45.11,
+    "net_gex_bn": 0.0831,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 50.0,
-      "put": 50.0
+      "call": 46.0,
+      "put": 45.0
     },
     "anchor": {
       "call": 55.0,
-      "put": 50.0
+      "put": 45.0
     }
   },
   "KSPI": {
-    "spot": 91.58,
+    "spot": 88.9,
     "net_gex_bn": -0.001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8164,8 +8164,8 @@ const wallsData = {
     }
   },
   "JHX": {
-    "spot": 28.22,
-    "net_gex_bn": 0.0101,
+    "spot": 28.4,
+    "net_gex_bn": 0.0103,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
@@ -8177,11 +8177,11 @@ const wallsData = {
     }
   },
   "WY": {
-    "spot": 20.61,
-    "net_gex_bn": 0.0224,
+    "spot": 20.36,
+    "net_gex_bn": 0.0213,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 21.0,
+      "call": 20.0,
       "put": 20.0
     },
     "anchor": {
@@ -8190,12 +8190,12 @@ const wallsData = {
     }
   },
   "PR": {
-    "spot": 22.55,
+    "spot": 21.74,
     "net_gex_bn": 0.0219,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 23.0,
-      "put": 22.0
+      "call": 22.0,
+      "put": 21.0
     },
     "anchor": {
       "call": 25.0,
@@ -8203,12 +8203,12 @@ const wallsData = {
     }
   },
   "OVV": {
-    "spot": 63.9,
+    "spot": 62.28,
     "net_gex_bn": 0.0075,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
-      "put": 65.0
+      "put": 60.0
     },
     "anchor": {
       "call": 65.0,
@@ -8216,7 +8216,7 @@ const wallsData = {
     }
   },
   "AEG": {
-    "spot": 8.74,
+    "spot": 8.52,
     "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8229,20 +8229,20 @@ const wallsData = {
     }
   },
   "LSCC": {
-    "spot": 121.92,
-    "net_gex_bn": 0.0157,
+    "spot": 146.13,
+    "net_gex_bn": 0.0172,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 120.0,
-      "put": 120.0
+      "call": 150.0,
+      "put": 140.0
     },
     "anchor": {
-      "call": 125.0,
-      "put": 95.0
+      "call": 160.0,
+      "put": 110.0
     }
   },
   "PFGC": {
-    "spot": 111.19,
+    "spot": 111.72,
     "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8255,12 +8255,12 @@ const wallsData = {
     }
   },
   "WCC": {
-    "spot": 328.52,
-    "net_gex_bn": 0.0005,
+    "spot": 324.0,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 340.0,
-      "put": 320.0
+      "put": 310.0
     },
     "anchor": {
       "call": 400.0,
@@ -8268,8 +8268,8 @@ const wallsData = {
     }
   },
   "CF": {
-    "spot": 121.36,
-    "net_gex_bn": 0.005,
+    "spot": 120.1,
+    "net_gex_bn": 0.0046,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 120.0,
@@ -8281,33 +8281,33 @@ const wallsData = {
     }
   },
   "ZTO": {
-    "spot": 20.49,
-    "net_gex_bn": -0.0246,
+    "spot": 19.92,
+    "net_gex_bn": -0.0244,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 21.0,
+      "call": 20.0,
       "put": 20.0
     },
     "anchor": {
       "call": 20.0,
-      "put": 20.0
+      "put": 15.0
     }
   },
   "ROL": {
-    "spot": 37.91,
-    "net_gex_bn": 0.0005,
+    "spot": 37.11,
+    "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.5,
       "put": 37.5
     },
     "anchor": {
-      "call": 35.0,
+      "call": 37.5,
       "put": 37.5
     }
   },
   "LNT": {
-    "spot": 73.36,
+    "spot": 73.57,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8320,11 +8320,11 @@ const wallsData = {
     }
   },
   "SBS": {
-    "spot": 5.23,
+    "spot": 5.05,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 5.0,
       "put": 5.0
     },
     "anchor": {
@@ -8333,12 +8333,12 @@ const wallsData = {
     }
   },
   "LDOS": {
-    "spot": 131.98,
-    "net_gex_bn": 0.004,
+    "spot": 140.21,
+    "net_gex_bn": 0.0042,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 130.0,
-      "put": 130.0
+      "call": 140.0,
+      "put": 135.0
     },
     "anchor": {
       "call": 140.0,
@@ -8346,7 +8346,7 @@ const wallsData = {
     }
   },
   "NWS": {
-    "spot": 28.79,
+    "spot": 29.37,
     "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8359,7 +8359,7 @@ const wallsData = {
     }
   },
   "INVH": {
-    "spot": 27.96,
+    "spot": 27.79,
     "net_gex_bn": -0.0086,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8372,12 +8372,12 @@ const wallsData = {
     }
   },
   "BBY": {
-    "spot": 103.82,
-    "net_gex_bn": -0.0053,
+    "spot": 105.76,
+    "net_gex_bn": -0.0048,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 104.0,
-      "put": 100.0
+      "call": 105.0,
+      "put": 104.0
     },
     "anchor": {
       "call": 115.0,
@@ -8385,7 +8385,7 @@ const wallsData = {
     }
   },
   "IEX": {
-    "spot": 237.75,
+    "spot": 236.46,
     "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8398,7 +8398,7 @@ const wallsData = {
     }
   },
   "RBC": {
-    "spot": 518.77,
+    "spot": 516.39,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8411,12 +8411,12 @@ const wallsData = {
     }
   },
   "NLY": {
-    "spot": 17.52,
-    "net_gex_bn": -0.016,
+    "spot": 17.68,
+    "net_gex_bn": -0.0151,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 18.0,
-      "put": 17.5
+      "put": 18.0
     },
     "anchor": {
       "call": 18.0,
@@ -8424,11 +8424,11 @@ const wallsData = {
     }
   },
   "CG": {
-    "spot": 41.0,
-    "net_gex_bn": -0.01,
+    "spot": 40.74,
+    "net_gex_bn": -0.0139,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 42.5,
+      "call": 40.0,
       "put": 40.0
     },
     "anchor": {
@@ -8437,7 +8437,7 @@ const wallsData = {
     }
   },
   "NTNX": {
-    "spot": 46.91,
+    "spot": 47.37,
     "net_gex_bn": 0.0277,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8446,16 +8446,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 55.0,
-      "put": 50.0
+      "put": 47.5
     }
   },
   "GEN": {
-    "spot": 31.45,
-    "net_gex_bn": 0.0289,
+    "spot": 32.08,
+    "net_gex_bn": 0.0311,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 31.0,
-      "put": 30.0
+      "call": 32.0,
+      "put": 31.0
     },
     "anchor": {
       "call": 35.0,
@@ -8463,7 +8463,7 @@ const wallsData = {
     }
   },
   "GIB": {
-    "spot": 83.35,
+    "spot": 85.96,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8476,8 +8476,8 @@ const wallsData = {
     }
   },
   "NDSN": {
-    "spot": 333.67,
-    "net_gex_bn": 0.0006,
+    "spot": 336.11,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 330.0,
@@ -8489,24 +8489,24 @@ const wallsData = {
     }
   },
   "FLUT": {
-    "spot": 67.6,
-    "net_gex_bn": -0.0116,
+    "spot": 70.35,
+    "net_gex_bn": -0.0099,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 70.0,
-      "put": 65.0
+      "put": 70.0
     },
     "anchor": {
       "call": 80.0,
-      "put": 70.0
+      "put": 75.0
     }
   },
   "J": {
-    "spot": 151.91,
+    "spot": 154.85,
     "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
+      "call": 160.0,
       "put": 150.0
     },
     "anchor": {
@@ -8515,8 +8515,8 @@ const wallsData = {
     }
   },
   "TLN": {
-    "spot": 385.77,
-    "net_gex_bn": 0.0019,
+    "spot": 385.52,
+    "net_gex_bn": 0.0016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 380.0,
@@ -8528,7 +8528,7 @@ const wallsData = {
     }
   },
   "CX": {
-    "spot": 10.36,
+    "spot": 10.35,
     "net_gex_bn": 0.0137,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8541,12 +8541,12 @@ const wallsData = {
     }
   },
   "CHRW": {
-    "spot": 144.24,
-    "net_gex_bn": 0.016,
+    "spot": 147.11,
+    "net_gex_bn": 0.0149,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 145.0,
-      "put": 145.0
+      "put": 140.0
     },
     "anchor": {
       "call": 135.0,
@@ -8554,7 +8554,7 @@ const wallsData = {
     }
   },
   "BEN": {
-    "spot": 34.7,
+    "spot": 34.39,
     "net_gex_bn": 0.0078,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8567,20 +8567,20 @@ const wallsData = {
     }
   },
   "CDW": {
-    "spot": 173.3,
-    "net_gex_bn": 0.0015,
+    "spot": 184.06,
+    "net_gex_bn": 0.0027,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 170.0,
-      "put": 170.0
+      "call": 190.0,
+      "put": 185.0
     },
     "anchor": {
       "call": 170.0,
-      "put": 135.0
+      "put": 140.0
     }
   },
   "MEDP": {
-    "spot": 630.52,
+    "spot": 634.88,
     "net_gex_bn": -0.0024,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8593,20 +8593,20 @@ const wallsData = {
     }
   },
   "AKAM": {
-    "spot": 94.97,
-    "net_gex_bn": 0.0144,
+    "spot": 109.18,
+    "net_gex_bn": 0.016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
-      "put": 95.0
+      "call": 110.0,
+      "put": 105.0
     },
     "anchor": {
       "call": 110.0,
-      "put": 75.0
+      "put": 85.0
     }
   },
   "RBA": {
-    "spot": 96.42,
+    "spot": 95.37,
     "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8619,12 +8619,12 @@ const wallsData = {
     }
   },
   "JLL": {
-    "spot": 361.9,
+    "spot": 369.63,
     "net_gex_bn": -0.0011,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 360.0,
-      "put": 350.0
+      "call": 380.0,
+      "put": 370.0
     },
     "anchor": {
       "call": 400.0,
@@ -8632,8 +8632,8 @@ const wallsData = {
     }
   },
   "YUMC": {
-    "spot": 51.99,
-    "net_gex_bn": 0.0075,
+    "spot": 52.62,
+    "net_gex_bn": 0.0076,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 52.5,
@@ -8645,11 +8645,11 @@ const wallsData = {
     }
   },
   "BALL": {
-    "spot": 66.39,
+    "spot": 66.78,
     "net_gex_bn": 0.0053,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 67.5,
+      "call": 70.0,
       "put": 65.0
     },
     "anchor": {
@@ -8658,20 +8658,20 @@ const wallsData = {
     }
   },
   "IONQ": {
-    "spot": 28.79,
-    "net_gex_bn": 0.05,
+    "spot": 33.94,
+    "net_gex_bn": 0.0486,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 30.0,
-      "put": 28.0
+      "call": 35.0,
+      "put": 33.0
     },
     "anchor": {
-      "call": 35.0,
+      "call": 40.0,
       "put": 30.0
     }
   },
   "BSAC": {
-    "spot": 30.93,
+    "spot": 31.02,
     "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8684,12 +8684,12 @@ const wallsData = {
     }
   },
   "NBIX": {
-    "spot": 172.99,
+    "spot": 174.93,
     "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 180.0,
-      "put": 165.0
+      "put": 170.0
     },
     "anchor": {
       "call": 180.0,
@@ -8697,12 +8697,12 @@ const wallsData = {
     }
   },
   "CLH": {
-    "spot": 295.61,
+    "spot": 293.39,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 300.0,
-      "put": 290.0
+      "put": 280.0
     },
     "anchor": {
       "call": 300.0,
@@ -8710,20 +8710,20 @@ const wallsData = {
     }
   },
   "BBIO": {
-    "spot": 87.95,
-    "net_gex_bn": -0.0008,
+    "spot": 91.4,
+    "net_gex_bn": -0.0004,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 90.0,
-      "put": 85.0
+      "put": 87.5
     },
     "anchor": {
-      "call": 80.0,
+      "call": 85.0,
       "put": 75.0
     }
   },
   "PTC": {
-    "spot": 196.88,
+    "spot": 196.67,
     "net_gex_bn": 0.0197,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8736,21 +8736,21 @@ const wallsData = {
     }
   },
   "STRL": {
-    "spot": 327.63,
+    "spot": 302.78,
     "net_gex_bn": 0.0025,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 340.0,
-      "put": 320.0
+      "call": 300.0,
+      "put": 300.0
     },
     "anchor": {
-      "call": 400.0,
+      "call": 350.0,
       "put": 250.0
     }
   },
   "H": {
-    "spot": 191.78,
-    "net_gex_bn": 0.0006,
+    "spot": 191.91,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 190.0,
@@ -8762,8 +8762,8 @@ const wallsData = {
     }
   },
   "QXO": {
-    "spot": 12.03,
-    "net_gex_bn": 0.0237,
+    "spot": 12.31,
+    "net_gex_bn": 0.0252,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.5,
@@ -8775,11 +8775,11 @@ const wallsData = {
     }
   },
   "JAZZ": {
-    "spot": 254.33,
+    "spot": 260.37,
     "net_gex_bn": 0.0041,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 250.0,
+      "call": 260.0,
       "put": 250.0
     },
     "anchor": {
@@ -8788,8 +8788,8 @@ const wallsData = {
     }
   },
   "KIM": {
-    "spot": 25.38,
-    "net_gex_bn": 0.0016,
+    "spot": 25.25,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 25.0,
@@ -8801,12 +8801,12 @@ const wallsData = {
     }
   },
   "MAIR": {
-    "spot": 23.83,
+    "spot": 24.56,
     "net_gex_bn": 0.0105,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 25.0,
-      "put": null
+      "put": 25.0
     },
     "anchor": {
       "call": 22.5,
@@ -8814,7 +8814,7 @@ const wallsData = {
     }
   },
   "RGA": {
-    "spot": 270.63,
+    "spot": 269.51,
     "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8827,12 +8827,12 @@ const wallsData = {
     }
   },
   "PNFP": {
-    "spot": 96.24,
+    "spot": 93.35,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 100.0,
-      "put": 95.0
+      "call": 95.0,
+      "put": 90.0
     },
     "anchor": {
       "call": 100.0,
@@ -8840,8 +8840,8 @@ const wallsData = {
     }
   },
   "WPC": {
-    "spot": 65.47,
-    "net_gex_bn": 0.0077,
+    "spot": 66.18,
+    "net_gex_bn": 0.0075,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
@@ -8853,11 +8853,11 @@ const wallsData = {
     }
   },
   "TIGO": {
-    "spot": 83.5,
-    "net_gex_bn": 0.0003,
+    "spot": 80.02,
+    "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 80.0,
       "put": 80.0
     },
     "anchor": {
@@ -8866,11 +8866,11 @@ const wallsData = {
     }
   },
   "NXT": {
-    "spot": 77.16,
-    "net_gex_bn": 0.0026,
+    "spot": 74.54,
+    "net_gex_bn": 0.0028,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 80.0,
+      "call": 75.0,
       "put": 75.0
     },
     "anchor": {
@@ -8879,7 +8879,7 @@ const wallsData = {
     }
   },
   "ARMK": {
-    "spot": 59.48,
+    "spot": 60.83,
     "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8892,12 +8892,12 @@ const wallsData = {
     }
   },
   "KEP": {
-    "spot": 9.85,
+    "spot": 9.73,
     "net_gex_bn": -0.0003,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 10.0,
-      "put": 10.0
+      "put": null
     },
     "anchor": {
       "call": 10.0,
@@ -8905,21 +8905,21 @@ const wallsData = {
     }
   },
   "STLA": {
-    "spot": 3.64,
-    "net_gex_bn": 0.0375,
+    "spot": 3.4,
+    "net_gex_bn": 0.0377,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
-      "put": 3.5
+      "call": 3.5,
+      "put": null
     },
     "anchor": {
       "call": 4.0,
-      "put": 4.0
+      "put": 3.5
     }
   },
   "ASND": {
-    "spot": 280.51,
-    "net_gex_bn": 0.0011,
+    "spot": 282.48,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 280.0,
@@ -8931,7 +8931,7 @@ const wallsData = {
     }
   },
   "WSE": {
-    "spot": 11.83,
+    "spot": 11.81,
     "net_gex_bn": 0.0026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -8944,7 +8944,7 @@ const wallsData = {
     }
   },
   "PS": {
-    "spot": 35.9,
+    "spot": 36.17,
     "net_gex_bn": -0.0075,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -8957,21 +8957,21 @@ const wallsData = {
     }
   },
   "SWK": {
-    "spot": 111.86,
+    "spot": 109.26,
     "net_gex_bn": 0.0227,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 115.0,
+      "call": 110.0,
       "put": 110.0
     },
     "anchor": {
       "call": 115.0,
-      "put": 92.5
+      "put": 82.5
     }
   },
   "ONTO": {
-    "spot": 194.71,
-    "net_gex_bn": 0.0031,
+    "spot": 191.64,
+    "net_gex_bn": 0.003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 200.0,
@@ -8983,12 +8983,12 @@ const wallsData = {
     }
   },
   "EMA": {
-    "spot": 51.95,
+    "spot": 52.73,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
-      "put": 50.0
+      "call": 55.0,
+      "put": null
     },
     "anchor": {
       "call": 55.0,
@@ -8996,7 +8996,7 @@ const wallsData = {
     }
   },
   "LAMR": {
-    "spot": 155.01,
+    "spot": 154.56,
     "net_gex_bn": 0.001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9009,12 +9009,12 @@ const wallsData = {
     }
   },
   "ULS": {
-    "spot": 81.24,
+    "spot": 81.73,
     "net_gex_bn": -0.0023,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 80.0,
-      "put": 77.5
+      "call": 82.5,
+      "put": 80.0
     },
     "anchor": {
       "call": 80.0,
@@ -9022,12 +9022,12 @@ const wallsData = {
     }
   },
   "BWXT": {
-    "spot": 126.69,
-    "net_gex_bn": 0.0148,
+    "spot": 131.39,
+    "net_gex_bn": 0.0147,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 130.0,
-      "put": 125.0
+      "put": 130.0
     },
     "anchor": {
       "call": 130.0,
@@ -9035,20 +9035,20 @@ const wallsData = {
     }
   },
   "IESC": {
-    "spot": 204.9,
+    "spot": 195.5,
     "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 210.0,
-      "put": 200.0
+      "call": 200.0,
+      "put": 195.0
     },
     "anchor": {
-      "call": 250.0,
-      "put": 175.0
+      "call": 200.0,
+      "put": 150.0
     }
   },
   "LECO": {
-    "spot": 264.97,
+    "spot": 271.12,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9061,7 +9061,7 @@ const wallsData = {
     }
   },
   "NWSA": {
-    "spot": 25.96,
+    "spot": 26.22,
     "net_gex_bn": 0.0314,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9074,7 +9074,7 @@ const wallsData = {
     }
   },
   "CSL": {
-    "spot": 411.13,
+    "spot": 420.25,
     "net_gex_bn": 0.0023,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9087,11 +9087,11 @@ const wallsData = {
     }
   },
   "GFL": {
-    "spot": 42.6,
-    "net_gex_bn": 0.1182,
+    "spot": 42.91,
+    "net_gex_bn": 0.1184,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 42.5,
+      "call": 45.0,
       "put": 42.5
     },
     "anchor": {
@@ -9100,11 +9100,11 @@ const wallsData = {
     }
   },
   "VNOM": {
-    "spot": 43.07,
-    "net_gex_bn": 0.0084,
+    "spot": 42.46,
+    "net_gex_bn": 0.0076,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 45.0,
+      "call": 43.0,
       "put": 42.0
     },
     "anchor": {
@@ -9113,7 +9113,7 @@ const wallsData = {
     }
   },
   "TRU": {
-    "spot": 77.68,
+    "spot": 77.29,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9126,21 +9126,21 @@ const wallsData = {
     }
   },
   "GRAB": {
-    "spot": 2.86,
-    "net_gex_bn": 0.0011,
+    "spot": 2.78,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 3.0,
+      "call": null,
       "put": null
     },
     "anchor": {
-      "call": 3.5,
+      "call": 3.0,
       "put": 3.0
     }
   },
   "TU": {
-    "spot": 10.41,
-    "net_gex_bn": 0.0088,
+    "spot": 10.36,
+    "net_gex_bn": 0.0089,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
@@ -9151,25 +9151,12 @@ const wallsData = {
       "put": 10.0
     }
   },
-  "BNT": {
-    "spot": 43.05,
-    "net_gex_bn": -0.0,
-    "outlook": "VOLATILE / DANGER (Short Gamma)",
-    "tactical": {
-      "call": 45.0,
-      "put": null
-    },
-    "anchor": {
-      "call": 45.0,
-      "put": 35.0
-    }
-  },
   "HST": {
-    "spot": 25.59,
-    "net_gex_bn": -0.0019,
+    "spot": 25.88,
+    "net_gex_bn": -0.0018,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 26.0,
+      "call": 27.0,
       "put": 25.0
     },
     "anchor": {
@@ -9178,8 +9165,8 @@ const wallsData = {
     }
   },
   "ALB": {
-    "spot": 83.71,
-    "net_gex_bn": 0.0057,
+    "spot": 84.71,
+    "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -9191,12 +9178,12 @@ const wallsData = {
     }
   },
   "LTM": {
-    "spot": 49.04,
+    "spot": 48.65,
     "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
-      "put": 50.0
+      "put": null
     },
     "anchor": {
       "call": 60.0,
@@ -9204,11 +9191,11 @@ const wallsData = {
     }
   },
   "DINO": {
-    "spot": 91.35,
-    "net_gex_bn": 0.0096,
+    "spot": 90.44,
+    "net_gex_bn": 0.0101,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
+      "call": 90.0,
       "put": 90.0
     },
     "anchor": {
@@ -9217,7 +9204,7 @@ const wallsData = {
     }
   },
   "TXT": {
-    "spot": 83.26,
+    "spot": 83.49,
     "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9230,7 +9217,7 @@ const wallsData = {
     }
   },
   "MLI": {
-    "spot": 53.2,
+    "spot": 53.06,
     "net_gex_bn": -0.0002,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -9243,21 +9230,21 @@ const wallsData = {
     }
   },
   "MAS": {
-    "spot": 86.37,
+    "spot": 87.57,
     "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 90.0,
       "put": 85.0
     },
     "anchor": {
       "call": 80.0,
-      "put": 65.0
+      "put": 75.0
     }
   },
   "COO": {
-    "spot": 59.54,
-    "net_gex_bn": 0.0036,
+    "spot": 59.85,
+    "net_gex_bn": 0.0034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 60.0,
@@ -9269,11 +9256,11 @@ const wallsData = {
     }
   },
   "RPM": {
-    "spot": 106.58,
+    "spot": 108.33,
     "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 105.0,
+      "call": 110.0,
       "put": 105.0
     },
     "anchor": {
@@ -9282,11 +9269,11 @@ const wallsData = {
     }
   },
   "LII": {
-    "spot": 354.27,
+    "spot": 365.02,
     "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 360.0,
+      "call": 380.0,
       "put": 360.0
     },
     "anchor": {
@@ -9295,11 +9282,11 @@ const wallsData = {
     }
   },
   "CRBG": {
-    "spot": 35.51,
+    "spot": 34.76,
     "net_gex_bn": -0.0234,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 37.0,
+      "call": 35.0,
       "put": 34.0
     },
     "anchor": {
@@ -9308,7 +9295,7 @@ const wallsData = {
     }
   },
   "LOGI": {
-    "spot": 99.0,
+    "spot": 98.91,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9321,12 +9308,12 @@ const wallsData = {
     }
   },
   "CACI": {
-    "spot": 679.13,
+    "spot": 710.95,
     "net_gex_bn": 0.0032,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 680.0,
-      "put": 660.0
+      "call": 720.0,
+      "put": 720.0
     },
     "anchor": {
       "call": 670.0,
@@ -9334,47 +9321,47 @@ const wallsData = {
     }
   },
   "FUTU": {
-    "spot": 92.86,
+    "spot": 89.96,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 95.0,
+      "call": 93.0,
       "put": 90.0
     },
     "anchor": {
       "call": 100.0,
-      "put": 80.0
+      "put": 85.0
     }
   },
   "GWRE": {
-    "spot": 153.0,
-    "net_gex_bn": 0.0019,
+    "spot": 136.77,
+    "net_gex_bn": 0.0034,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 160.0,
-      "put": 155.0
+      "call": 140.0,
+      "put": 135.0
     },
     "anchor": {
-      "call": 175.0,
+      "call": 150.0,
       "put": 125.0
     }
   },
   "QNT": {
-    "spot": 43.99,
-    "net_gex_bn": 0.0003,
-    "outlook": "STABLE / GRIND (Long Gamma)",
+    "spot": 56.69,
+    "net_gex_bn": -0.0009,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 45.0,
-      "put": 42.0
+      "call": null,
+      "put": 55.0
     },
     "anchor": {
-      "call": 40.0,
-      "put": 35.0
+      "call": 60.0,
+      "put": 45.0
     }
   },
   "DT": {
-    "spot": 49.51,
-    "net_gex_bn": 0.0198,
+    "spot": 49.74,
+    "net_gex_bn": 0.0194,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
@@ -9386,8 +9373,8 @@ const wallsData = {
     }
   },
   "ARCC": {
-    "spot": 19.05,
-    "net_gex_bn": -0.0436,
+    "spot": 19.09,
+    "net_gex_bn": -0.0434,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 20.0,
@@ -9399,7 +9386,7 @@ const wallsData = {
     }
   },
   "ALLE": {
-    "spot": 191.78,
+    "spot": 191.48,
     "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9412,11 +9399,11 @@ const wallsData = {
     }
   },
   "SOLV": {
-    "spot": 84.76,
-    "net_gex_bn": 0.0048,
+    "spot": 86.93,
+    "net_gex_bn": 0.0049,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 90.0,
       "put": 85.0
     },
     "anchor": {
@@ -9425,8 +9412,8 @@ const wallsData = {
     }
   },
   "TOL": {
-    "spot": 145.46,
-    "net_gex_bn": -0.004,
+    "spot": 144.5,
+    "net_gex_bn": -0.0044,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 150.0,
@@ -9438,12 +9425,12 @@ const wallsData = {
     }
   },
   "BAX": {
-    "spot": 25.8,
-    "net_gex_bn": -0.0005,
+    "spot": 26.58,
+    "net_gex_bn": -0.0006,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 27.0,
-      "put": 25.0
+      "put": 26.0
     },
     "anchor": {
       "call": 25.0,
@@ -9451,12 +9438,12 @@ const wallsData = {
     }
   },
   "AA": {
-    "spot": 37.0,
-    "net_gex_bn": 0.0084,
+    "spot": 37.4,
+    "net_gex_bn": 0.0088,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 38.0,
-      "put": 36.0
+      "put": 38.0
     },
     "anchor": {
       "call": 45.0,
@@ -9464,7 +9451,7 @@ const wallsData = {
     }
   },
   "UHAL": {
-    "spot": 55.63,
+    "spot": 54.65,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9477,12 +9464,12 @@ const wallsData = {
     }
   },
   "APA": {
-    "spot": 48.02,
-    "net_gex_bn": 0.0072,
+    "spot": 45.0,
+    "net_gex_bn": 0.0074,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 50.0,
-      "put": 47.5
+      "call": 45.0,
+      "put": 45.0
     },
     "anchor": {
       "call": 45.0,
@@ -9490,7 +9477,7 @@ const wallsData = {
     }
   },
   "PAG": {
-    "spot": 213.26,
+    "spot": 213.67,
     "net_gex_bn": 0.0074,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9503,8 +9490,8 @@ const wallsData = {
     }
   },
   "UNM": {
-    "spot": 82.47,
-    "net_gex_bn": 0.1683,
+    "spot": 80.86,
+    "net_gex_bn": 0.1694,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 82.5,
@@ -9512,16 +9499,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 100.0,
-      "put": 82.5
+      "put": 75.0
     }
   },
   "MKC": {
-    "spot": 48.06,
-    "net_gex_bn": 0.0068,
+    "spot": 49.25,
+    "net_gex_bn": 0.007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 50.0,
-      "put": null
+      "put": 50.0
     },
     "anchor": {
       "call": 50.0,
@@ -9529,11 +9516,11 @@ const wallsData = {
     }
   },
   "DOCN": {
-    "spot": 82.93,
+    "spot": 80.75,
     "net_gex_bn": 0.0055,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 83.0,
       "put": 80.0
     },
     "anchor": {
@@ -9542,20 +9529,20 @@ const wallsData = {
     }
   },
   "IREN": {
-    "spot": 16.26,
-    "net_gex_bn": 0.3027,
+    "spot": 14.7,
+    "net_gex_bn": 0.3186,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 17.0,
-      "put": 16.0
+      "call": 15.0,
+      "put": 14.0
     },
     "anchor": {
-      "call": 20.0,
+      "call": 18.0,
       "put": 15.0
     }
   },
   "BWA": {
-    "spot": 51.17,
+    "spot": 51.38,
     "net_gex_bn": 0.0181,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9568,24 +9555,24 @@ const wallsData = {
     }
   },
   "DOC": {
-    "spot": 20.51,
-    "net_gex_bn": 0.0082,
+    "spot": 20.64,
+    "net_gex_bn": 0.0081,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
       "put": 20.0
     },
     "anchor": {
-      "call": 20.0,
+      "call": 22.5,
       "put": 17.5
     }
   },
   "W": {
-    "spot": 99.19,
-    "net_gex_bn": 0.0057,
+    "spot": 97.8,
+    "net_gex_bn": 0.0054,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 99.0,
+      "call": 97.0,
       "put": 97.0
     },
     "anchor": {
@@ -9594,12 +9581,12 @@ const wallsData = {
     }
   },
   "AGI": {
-    "spot": 28.19,
-    "net_gex_bn": 0.0503,
+    "spot": 30.4,
+    "net_gex_bn": 0.0513,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 28.0,
-      "put": 27.0
+      "call": 30.0,
+      "put": 30.0
     },
     "anchor": {
       "call": 35.0,
@@ -9607,20 +9594,20 @@ const wallsData = {
     }
   },
   "EG": {
-    "spot": 427.32,
-    "net_gex_bn": 0.0013,
+    "spot": 415.13,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 420.0,
-      "put": 420.0
+      "put": 400.0
     },
     "anchor": {
       "call": 420.0,
-      "put": 370.0
+      "put": 400.0
     }
   },
   "EQH": {
-    "spot": 54.67,
+    "spot": 53.59,
     "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9633,7 +9620,7 @@ const wallsData = {
     }
   },
   "JBS": {
-    "spot": 12.86,
+    "spot": 12.98,
     "net_gex_bn": 0.1257,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9646,8 +9633,8 @@ const wallsData = {
     }
   },
   "AUR": {
-    "spot": 4.03,
-    "net_gex_bn": 0.0144,
+    "spot": 4.0,
+    "net_gex_bn": 0.0141,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 4.0,
@@ -9659,8 +9646,8 @@ const wallsData = {
     }
   },
   "GL": {
-    "spot": 152.82,
-    "net_gex_bn": 0.0016,
+    "spot": 153.73,
+    "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 160.0,
@@ -9672,7 +9659,7 @@ const wallsData = {
     }
   },
   "REG": {
-    "spot": 74.75,
+    "spot": 75.64,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9685,11 +9672,11 @@ const wallsData = {
     }
   },
   "AIZ": {
-    "spot": 315.77,
+    "spot": 314.23,
     "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 330.0,
+      "call": 320.0,
       "put": 300.0
     },
     "anchor": {
@@ -9698,12 +9685,12 @@ const wallsData = {
     }
   },
   "OHI": {
-    "spot": 46.75,
+    "spot": 48.47,
     "net_gex_bn": 0.0041,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 48.0,
-      "put": 45.0
+      "call": 50.0,
+      "put": 47.0
     },
     "anchor": {
       "call": 50.0,
@@ -9711,21 +9698,21 @@ const wallsData = {
     }
   },
   "TTMI": {
-    "spot": 72.1,
-    "net_gex_bn": 0.018,
+    "spot": 66.09,
+    "net_gex_bn": 0.0185,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 75.0,
-      "put": 70.0
+      "call": 65.0,
+      "put": 65.0
     },
     "anchor": {
       "call": 80.0,
-      "put": 70.0
+      "put": 50.0
     }
   },
   "TXRH": {
-    "spot": 191.7,
-    "net_gex_bn": 0.0,
+    "spot": 193.97,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 200.0,
@@ -9737,11 +9724,11 @@ const wallsData = {
     }
   },
   "CNA": {
-    "spot": 47.83,
+    "spot": 47.54,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 50.0,
+      "call": null,
       "put": null
     },
     "anchor": {
@@ -9750,7 +9737,7 @@ const wallsData = {
     }
   },
   "DTM": {
-    "spot": 122.73,
+    "spot": 122.29,
     "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -9763,11 +9750,11 @@ const wallsData = {
     }
   },
   "TME": {
-    "spot": 10.35,
-    "net_gex_bn": 0.0081,
+    "spot": 9.88,
+    "net_gex_bn": 0.0087,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 10.0,
       "put": 10.0
     },
     "anchor": {
@@ -9776,12 +9763,12 @@ const wallsData = {
     }
   },
   "SGI": {
-    "spot": 63.14,
-    "net_gex_bn": 0.0237,
+    "spot": 65.04,
+    "net_gex_bn": 0.0251,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 65.0,
-      "put": 60.0
+      "call": 67.5,
+      "put": 62.5
     },
     "anchor": {
       "call": 67.5,
@@ -9789,12 +9776,12 @@ const wallsData = {
     }
   },
   "HAS": {
-    "spot": 113.0,
+    "spot": 111.61,
     "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 115.0,
-      "put": 115.0
+      "put": 110.0
     },
     "anchor": {
       "call": 130.0,
@@ -9802,11 +9789,11 @@ const wallsData = {
     }
   },
   "AVY": {
-    "spot": 185.15,
+    "spot": 186.01,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 185.0,
+      "call": 195.0,
       "put": 185.0
     },
     "anchor": {
@@ -9815,8 +9802,8 @@ const wallsData = {
     }
   },
   "LULU": {
-    "spot": 103.91,
-    "net_gex_bn": 0.0263,
+    "spot": 102.56,
+    "net_gex_bn": 0.0231,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 105.0,
@@ -9824,16 +9811,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 125.0,
-      "put": 95.0
+      "put": 90.0
     }
   },
   "LI": {
-    "spot": 11.77,
-    "net_gex_bn": 0.0087,
+    "spot": 11.47,
+    "net_gex_bn": 0.0078,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.0,
-      "put": 12.0
+      "put": 11.0
     },
     "anchor": {
       "call": 13.0,
@@ -9841,8 +9828,8 @@ const wallsData = {
     }
   },
   "GGG": {
-    "spot": 72.2,
-    "net_gex_bn": 0.0009,
+    "spot": 73.0,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 75.0,
@@ -9854,8 +9841,8 @@ const wallsData = {
     }
   },
   "TRMB": {
-    "spot": 55.31,
-    "net_gex_bn": 0.0068,
+    "spot": 54.6,
+    "net_gex_bn": 0.0073,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
@@ -9867,12 +9854,12 @@ const wallsData = {
     }
   },
   "AMKR": {
-    "spot": 34.67,
-    "net_gex_bn": -0.017,
+    "spot": 33.74,
+    "net_gex_bn": -0.0158,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 34.5,
-      "put": 35.0
+      "put": 34.0
     },
     "anchor": {
       "call": 40.0,
@@ -9880,24 +9867,24 @@ const wallsData = {
     }
   },
   "BMRN": {
-    "spot": 66.28,
+    "spot": 66.85,
     "net_gex_bn": 0.0164,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 65.0,
+      "call": 70.0,
       "put": 65.0
     },
     "anchor": {
-      "call": 60.0,
-      "put": 50.0
+      "call": 70.0,
+      "put": 60.0
     }
   },
   "CRL": {
-    "spot": 362.55,
-    "net_gex_bn": 0.0032,
+    "spot": 362.06,
+    "net_gex_bn": 0.0036,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 380.0,
+      "call": 370.0,
       "put": 350.0
     },
     "anchor": {
@@ -9906,8 +9893,8 @@ const wallsData = {
     }
   },
   "PINS": {
-    "spot": 21.42,
-    "net_gex_bn": 0.0475,
+    "spot": 21.24,
+    "net_gex_bn": 0.0513,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 22.0,
@@ -9919,12 +9906,12 @@ const wallsData = {
     }
   },
   "KLAR": {
-    "spot": 14.75,
-    "net_gex_bn": 0.0014,
+    "spot": 14.31,
+    "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 15.0,
-      "put": 15.0
+      "put": 14.0
     },
     "anchor": {
       "call": 15.0,
@@ -9932,25 +9919,25 @@ const wallsData = {
     }
   },
   "HRL": {
-    "spot": 22.07,
-    "net_gex_bn": 0.0133,
+    "spot": 20.11,
+    "net_gex_bn": 0.0151,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 23.0,
-      "put": 22.0
+      "call": 20.0,
+      "put": 20.0
     },
     "anchor": {
       "call": 24.0,
-      "put": 21.0
+      "put": 19.0
     }
   },
   "ALLY": {
-    "spot": 37.23,
-    "net_gex_bn": 0.0103,
+    "spot": 36.76,
+    "net_gex_bn": 0.0099,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 38.0,
-      "put": 37.0
+      "put": 35.0
     },
     "anchor": {
       "call": 38.0,
@@ -9958,11 +9945,11 @@ const wallsData = {
     }
   },
   "FMS": {
-    "spot": 20.03,
-    "net_gex_bn": -0.009,
+    "spot": 20.64,
+    "net_gex_bn": -0.0082,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 20.0,
+      "call": null,
       "put": 20.0
     },
     "anchor": {
@@ -9971,8 +9958,8 @@ const wallsData = {
     }
   },
   "FIG": {
-    "spot": 17.85,
-    "net_gex_bn": 0.0157,
+    "spot": 17.7,
+    "net_gex_bn": 0.0158,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 18.0,
@@ -9984,12 +9971,12 @@ const wallsData = {
     }
   },
   "TYL": {
-    "spot": 420.85,
-    "net_gex_bn": 0.0022,
+    "spot": 427.74,
+    "net_gex_bn": 0.0024,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 420.0,
-      "put": 400.0
+      "put": 410.0
     },
     "anchor": {
       "call": 420.0,
@@ -9997,25 +9984,25 @@ const wallsData = {
     }
   },
   "CHKP": {
-    "spot": 162.77,
-    "net_gex_bn": 0.0189,
+    "spot": 180.98,
+    "net_gex_bn": 0.0193,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 170.0,
-      "put": 160.0
+      "call": 190.0,
+      "put": 180.0
     },
     "anchor": {
       "call": 190.0,
-      "put": 130.0
+      "put": 165.0
     }
   },
   "CNH": {
-    "spot": 12.07,
+    "spot": 12.38,
     "net_gex_bn": 0.0392,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 12.5,
-      "put": null
+      "put": 12.5
     },
     "anchor": {
       "call": 15.0,
@@ -10023,8 +10010,8 @@ const wallsData = {
     }
   },
   "WSO": {
-    "spot": 308.97,
-    "net_gex_bn": 0.0011,
+    "spot": 313.04,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 320.0,
@@ -10036,7 +10023,7 @@ const wallsData = {
     }
   },
   "RNR": {
-    "spot": 332.77,
+    "spot": 327.18,
     "net_gex_bn": -0.0007,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -10049,12 +10036,12 @@ const wallsData = {
     }
   },
   "AEIS": {
-    "spot": 227.36,
+    "spot": 223.68,
     "net_gex_bn": 0.0014,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 230.0,
-      "put": 230.0
+      "put": 220.0
     },
     "anchor": {
       "call": 230.0,
@@ -10062,7 +10049,7 @@ const wallsData = {
     }
   },
   "WMG": {
-    "spot": 32.88,
+    "spot": 33.18,
     "net_gex_bn": 0.0237,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10075,7 +10062,7 @@ const wallsData = {
     }
   },
   "BEPC": {
-    "spot": 34.68,
+    "spot": 34.7,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10088,20 +10075,20 @@ const wallsData = {
     }
   },
   "CLX": {
-    "spot": 110.16,
-    "net_gex_bn": 0.0153,
+    "spot": 113.42,
+    "net_gex_bn": 0.0154,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 110.0,
-      "put": 105.0
+      "call": 115.0,
+      "put": 110.0
     },
     "anchor": {
       "call": 110.0,
-      "put": 85.0
+      "put": 90.0
     }
   },
   "CCK": {
-    "spot": 123.38,
+    "spot": 124.52,
     "net_gex_bn": 0.0026,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10114,7 +10101,7 @@ const wallsData = {
     }
   },
   "AIT": {
-    "spot": 302.46,
+    "spot": 302.34,
     "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -10127,8 +10114,8 @@ const wallsData = {
     }
   },
   "FIVE": {
-    "spot": 207.26,
-    "net_gex_bn": -0.0021,
+    "spot": 208.12,
+    "net_gex_bn": -0.0025,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 210.0,
@@ -10136,16 +10123,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 230.0,
-      "put": 195.0
+      "put": 220.0
     }
   },
   "HII": {
-    "spot": 306.52,
-    "net_gex_bn": 0.0001,
+    "spot": 314.79,
+    "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 320.0,
-      "put": 300.0
+      "put": 320.0
     },
     "anchor": {
       "call": 320.0,
@@ -10153,21 +10140,21 @@ const wallsData = {
     }
   },
   "SKM": {
-    "spot": 28.44,
-    "net_gex_bn": 0.0573,
+    "spot": 29.38,
+    "net_gex_bn": 0.0558,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
-      "put": 27.5
+      "call": 30.0,
+      "put": null
     },
     "anchor": {
       "call": 35.0,
-      "put": 30.0
+      "put": 27.5
     }
   },
   "RVTY": {
-    "spot": 156.67,
-    "net_gex_bn": 0.0016,
+    "spot": 156.38,
+    "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 160.0,
@@ -10179,12 +10166,12 @@ const wallsData = {
     }
   },
   "AGNC": {
-    "spot": 7.86,
-    "net_gex_bn": 0.0333,
+    "spot": 7.83,
+    "net_gex_bn": 0.0402,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 8.0,
-      "put": 8.0
+      "put": 7.5
     },
     "anchor": {
       "call": 8.5,
@@ -10192,12 +10179,12 @@ const wallsData = {
     }
   },
   "EMBJ": {
-    "spot": 19.79,
+    "spot": 19.42,
     "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 20.0,
-      "put": 20.0
+      "put": 18.75
     },
     "anchor": {
       "call": 20.0,
@@ -10205,8 +10192,8 @@ const wallsData = {
     }
   },
   "PEN": {
-    "spot": 322.69,
-    "net_gex_bn": -0.0067,
+    "spot": 323.45,
+    "net_gex_bn": -0.0075,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 330.0,
@@ -10218,11 +10205,11 @@ const wallsData = {
     }
   },
   "WTS": {
-    "spot": 366.18,
+    "spot": 373.05,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 360.0,
+      "call": 370.0,
       "put": 360.0
     },
     "anchor": {
@@ -10231,11 +10218,11 @@ const wallsData = {
     }
   },
   "DECK": {
-    "spot": 81.45,
-    "net_gex_bn": -0.002,
+    "spot": 80.47,
+    "net_gex_bn": -0.0022,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 85.0,
+      "call": 83.0,
       "put": 81.0
     },
     "anchor": {
@@ -10244,8 +10231,8 @@ const wallsData = {
     }
   },
   "HTHT": {
-    "spot": 53.43,
-    "net_gex_bn": 0.0013,
+    "spot": 52.72,
+    "net_gex_bn": 0.0011,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
@@ -10257,12 +10244,12 @@ const wallsData = {
     }
   },
   "FNF": {
-    "spot": 45.36,
+    "spot": 43.66,
     "net_gex_bn": -0.0028,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 45.0,
-      "put": 45.0
+      "put": 44.0
     },
     "anchor": {
       "call": 45.0,
@@ -10270,7 +10257,7 @@ const wallsData = {
     }
   },
   "SNN": {
-    "spot": 30.9,
+    "spot": 31.39,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10283,12 +10270,12 @@ const wallsData = {
     }
   },
   "CR": {
-    "spot": 220.71,
-    "net_gex_bn": 0.0012,
+    "spot": 227.09,
+    "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 220.0,
-      "put": 210.0
+      "call": 230.0,
+      "put": 220.0
     },
     "anchor": {
       "call": 250.0,
@@ -10296,7 +10283,7 @@ const wallsData = {
     }
   },
   "SF": {
-    "spot": 68.1,
+    "spot": 67.14,
     "net_gex_bn": 0.0017,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10309,8 +10296,8 @@ const wallsData = {
     }
   },
   "GNRC": {
-    "spot": 229.94,
-    "net_gex_bn": 0.001,
+    "spot": 226.7,
+    "net_gex_bn": 0.0012,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 235.0,
@@ -10322,12 +10309,12 @@ const wallsData = {
     }
   },
   "EXEL": {
-    "spot": 67.68,
-    "net_gex_bn": 0.0007,
+    "spot": 69.81,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 70.0,
-      "put": 65.0
+      "put": 70.0
     },
     "anchor": {
       "call": 65.0,
@@ -10335,7 +10322,7 @@ const wallsData = {
     }
   },
   "ICLR": {
-    "spot": 211.5,
+    "spot": 213.78,
     "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10348,12 +10335,12 @@ const wallsData = {
     }
   },
   "CSGP": {
-    "spot": 32.55,
-    "net_gex_bn": 0.0019,
+    "spot": 33.28,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 33.0,
-      "put": 31.0
+      "put": 33.0
     },
     "anchor": {
       "call": 35.0,
@@ -10361,12 +10348,12 @@ const wallsData = {
     }
   },
   "ARWR": {
-    "spot": 54.65,
-    "net_gex_bn": 0.0135,
+    "spot": 52.47,
+    "net_gex_bn": 0.0136,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 55.0,
-      "put": 55.0
+      "call": 52.5,
+      "put": 50.0
     },
     "anchor": {
       "call": 50.0,
@@ -10374,8 +10361,8 @@ const wallsData = {
     }
   },
   "NVMI": {
-    "spot": 328.73,
-    "net_gex_bn": 0.0039,
+    "spot": 328.3,
+    "net_gex_bn": 0.004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 330.0,
@@ -10387,12 +10374,12 @@ const wallsData = {
     }
   },
   "DKNG": {
-    "spot": 17.13,
-    "net_gex_bn": 0.0648,
+    "spot": 17.75,
+    "net_gex_bn": 0.0713,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 17.5,
-      "put": 17.0
+      "call": 18.0,
+      "put": 17.5
     },
     "anchor": {
       "call": 20.0,
@@ -10400,12 +10387,12 @@ const wallsData = {
     }
   },
   "OC": {
-    "spot": 120.7,
-    "net_gex_bn": 0.0004,
+    "spot": 122.73,
+    "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 125.0,
-      "put": 115.0
+      "put": 125.0
     },
     "anchor": {
       "call": 125.0,
@@ -10413,12 +10400,12 @@ const wallsData = {
     }
   },
   "SEIC": {
-    "spot": 106.29,
+    "spot": 108.14,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 110.0,
-      "put": null
+      "put": 110.0
     },
     "anchor": {
       "call": 110.0,
@@ -10426,7 +10413,7 @@ const wallsData = {
     }
   },
   "SJM": {
-    "spot": 131.9,
+    "spot": 135.96,
     "net_gex_bn": -0.0002,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -10439,7 +10426,7 @@ const wallsData = {
     }
   },
   "ELS": {
-    "spot": 63.33,
+    "spot": 63.6,
     "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -10452,8 +10439,8 @@ const wallsData = {
     }
   },
   "GLPI": {
-    "spot": 37.38,
-    "net_gex_bn": 0.0039,
+    "spot": 36.96,
+    "net_gex_bn": 0.0031,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.5,
@@ -10465,7 +10452,7 @@ const wallsData = {
     }
   },
   "RTO": {
-    "spot": 24.94,
+    "spot": 25.27,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10473,17 +10460,17 @@ const wallsData = {
       "put": 25.0
     },
     "anchor": {
-      "call": 22.5,
+      "call": 25.0,
       "put": 22.5
     }
   },
   "HMY": {
-    "spot": 14.08,
-    "net_gex_bn": 0.0258,
+    "spot": 14.89,
+    "net_gex_bn": 0.0263,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 14.0,
-      "put": 14.0
+      "call": 15.0,
+      "put": 15.0
     },
     "anchor": {
       "call": 17.0,
@@ -10491,12 +10478,12 @@ const wallsData = {
     }
   },
   "MDGL": {
-    "spot": 446.58,
+    "spot": 458.65,
     "net_gex_bn": 0.0052,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 450.0,
-      "put": 450.0
+      "call": 480.0,
+      "put": 460.0
     },
     "anchor": {
       "call": 500.0,
@@ -10504,7 +10491,7 @@ const wallsData = {
     }
   },
   "EHC": {
-    "spot": 133.54,
+    "spot": 136.84,
     "net_gex_bn": 0.0016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10513,16 +10500,16 @@ const wallsData = {
     },
     "anchor": {
       "call": 145.0,
-      "put": 135.0
+      "put": 105.0
     }
   },
   "HBM": {
-    "spot": 19.55,
-    "net_gex_bn": 0.0071,
+    "spot": 19.7,
+    "net_gex_bn": 0.0072,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 20.0,
-      "put": null
+      "put": 20.0
     },
     "anchor": {
       "call": 22.5,
@@ -10530,11 +10517,11 @@ const wallsData = {
     }
   },
   "ALGN": {
-    "spot": 158.6,
-    "net_gex_bn": 0.0002,
+    "spot": 154.32,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 165.0,
+      "call": 160.0,
       "put": 155.0
     },
     "anchor": {
@@ -10543,24 +10530,24 @@ const wallsData = {
     }
   },
   "SMTC": {
-    "spot": 107.03,
-    "net_gex_bn": 0.0168,
+    "spot": 106.28,
+    "net_gex_bn": 0.0185,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 112.0,
+      "call": 110.0,
       "put": 105.0
     },
     "anchor": {
-      "call": 100.0,
+      "call": 125.0,
       "put": 100.0
     }
   },
   "AMH": {
-    "spot": 33.17,
+    "spot": 33.33,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 35.0,
       "put": null
     },
     "anchor": {
@@ -10569,25 +10556,25 @@ const wallsData = {
     }
   },
   "PNW": {
-    "spot": 104.18,
-    "net_gex_bn": 0.0008,
+    "spot": 104.46,
+    "net_gex_bn": 0.001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 105.0,
       "put": 100.0
     },
     "anchor": {
-      "call": 110.0,
+      "call": 115.0,
       "put": 90.0
     }
   },
   "DY": {
-    "spot": 196.13,
-    "net_gex_bn": 0.0038,
+    "spot": 187.91,
+    "net_gex_bn": 0.0043,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 200.0,
-      "put": 200.0
+      "call": 195.0,
+      "put": 180.0
     },
     "anchor": {
       "call": 230.0,
@@ -10595,7 +10582,7 @@ const wallsData = {
     }
   },
   "COKE": {
-    "spot": 220.32,
+    "spot": 220.15,
     "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10608,12 +10595,12 @@ const wallsData = {
     }
   },
   "CORT": {
-    "spot": 73.6,
-    "net_gex_bn": 0.0095,
+    "spot": 74.7,
+    "net_gex_bn": 0.0089,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 75.0,
-      "put": 70.0
+      "put": 75.0
     },
     "anchor": {
       "call": 80.0,
@@ -10621,11 +10608,11 @@ const wallsData = {
     }
   },
   "SMMT": {
-    "spot": 27.69,
-    "net_gex_bn": 0.0133,
+    "spot": 28.65,
+    "net_gex_bn": 0.0132,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 30.0,
       "put": null
     },
     "anchor": {
@@ -10634,12 +10621,12 @@ const wallsData = {
     }
   },
   "FHN": {
-    "spot": 21.93,
-    "net_gex_bn": 0.0404,
+    "spot": 21.4,
+    "net_gex_bn": 0.0403,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 22.0,
-      "put": 22.0
+      "put": 21.0
     },
     "anchor": {
       "call": 24.0,
@@ -10647,8 +10634,8 @@ const wallsData = {
     }
   },
   "CHYM": {
-    "spot": 34.85,
-    "net_gex_bn": 0.0195,
+    "spot": 35.13,
+    "net_gex_bn": 0.0211,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
@@ -10660,25 +10647,25 @@ const wallsData = {
     }
   },
   "BJ": {
-    "spot": 100.18,
-    "net_gex_bn": 0.002,
+    "spot": 101.85,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
       "put": 100.0
     },
     "anchor": {
-      "call": 100.0,
+      "call": 110.0,
       "put": 100.0
     }
   },
   "UDR": {
-    "spot": 36.68,
+    "spot": 37.33,
     "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.5,
-      "put": 35.0
+      "put": 37.5
     },
     "anchor": {
       "call": 45.0,
@@ -10686,7 +10673,7 @@ const wallsData = {
     }
   },
   "AFG": {
-    "spot": 157.73,
+    "spot": 155.38,
     "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10699,11 +10686,11 @@ const wallsData = {
     }
   },
   "KTOS": {
-    "spot": 31.33,
-    "net_gex_bn": 0.0107,
+    "spot": 30.86,
+    "net_gex_bn": 0.0113,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 32.0,
+      "call": 31.0,
       "put": 30.0
     },
     "anchor": {
@@ -10712,12 +10699,12 @@ const wallsData = {
     }
   },
   "HL": {
-    "spot": 12.57,
-    "net_gex_bn": 0.0582,
+    "spot": 13.06,
+    "net_gex_bn": 0.06,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 12.5,
-      "put": 12.0
+      "call": 13.5,
+      "put": 13.0
     },
     "anchor": {
       "call": 14.0,
@@ -10725,8 +10712,8 @@ const wallsData = {
     }
   },
   "DRS": {
-    "spot": 35.44,
-    "net_gex_bn": 0.0008,
+    "spot": 35.48,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 35.0,
@@ -10738,7 +10725,7 @@ const wallsData = {
     }
   },
   "MICC": {
-    "spot": 19.71,
+    "spot": 19.83,
     "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10751,11 +10738,11 @@ const wallsData = {
     }
   },
   "ERIE": {
-    "spot": 277.88,
+    "spot": 275.83,
     "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 290.0,
+      "call": 280.0,
       "put": 270.0
     },
     "anchor": {
@@ -10764,12 +10751,12 @@ const wallsData = {
     }
   },
   "IT": {
-    "spot": 183.4,
+    "spot": 190.09,
     "net_gex_bn": 0.0035,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 180.0,
-      "put": 180.0
+      "call": 195.0,
+      "put": 185.0
     },
     "anchor": {
       "call": 220.0,
@@ -10777,11 +10764,11 @@ const wallsData = {
     }
   },
   "DPZ": {
-    "spot": 351.25,
-    "net_gex_bn": 0.0015,
+    "spot": 357.43,
+    "net_gex_bn": 0.0016,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 350.0,
+      "call": 360.0,
       "put": 350.0
     },
     "anchor": {
@@ -10790,7 +10777,7 @@ const wallsData = {
     }
   },
   "TFII": {
-    "spot": 98.03,
+    "spot": 96.85,
     "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10803,7 +10790,7 @@ const wallsData = {
     }
   },
   "EVR": {
-    "spot": 300.26,
+    "spot": 300.14,
     "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10816,12 +10803,12 @@ const wallsData = {
     }
   },
   "HALO": {
-    "spot": 95.7,
+    "spot": 98.55,
     "net_gex_bn": 0.0058,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
-      "put": 95.0
+      "put": 100.0
     },
     "anchor": {
       "call": 100.0,
@@ -10829,25 +10816,25 @@ const wallsData = {
     }
   },
   "VSAT": {
-    "spot": 73.13,
-    "net_gex_bn": 0.1628,
+    "spot": 70.89,
+    "net_gex_bn": 0.1573,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 75.0,
+      "call": 70.0,
       "put": 70.0
     },
     "anchor": {
-      "call": 90.0,
+      "call": 80.0,
       "put": 60.0
     }
   },
   "AR": {
-    "spot": 38.64,
-    "net_gex_bn": 0.0367,
+    "spot": 36.72,
+    "net_gex_bn": 0.0373,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 40.0,
-      "put": 39.0
+      "call": 38.0,
+      "put": 35.0
     },
     "anchor": {
       "call": 40.0,
@@ -10855,12 +10842,12 @@ const wallsData = {
     }
   },
   "NIO": {
-    "spot": 2.52,
-    "net_gex_bn": 0.047,
+    "spot": 2.4,
+    "net_gex_bn": 0.0501,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 2.5,
-      "put": 2.5
+      "put": null
     },
     "anchor": {
       "call": 3.0,
@@ -10868,7 +10855,7 @@ const wallsData = {
     }
   },
   "LFUS": {
-    "spot": 395.26,
+    "spot": 391.6,
     "net_gex_bn": -0.0028,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -10881,33 +10868,33 @@ const wallsData = {
     }
   },
   "ENLT": {
-    "spot": 73.3,
-    "net_gex_bn": 0.0054,
+    "spot": 77.8,
+    "net_gex_bn": 0.0056,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 75.0,
-      "put": 70.0
+      "call": 80.0,
+      "put": 75.0
     },
     "anchor": {
       "call": 75.0,
-      "put": 55.0
+      "put": 60.0
     }
   },
   "GDDY": {
-    "spot": 103.3,
-    "net_gex_bn": 0.0003,
+    "spot": 99.66,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 108.0,
-      "put": 100.0
+      "call": 100.0,
+      "put": 95.0
     },
     "anchor": {
-      "call": 125.0,
+      "call": 115.0,
       "put": 95.0
     }
   },
   "RRX": {
-    "spot": 166.19,
+    "spot": 164.71,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -10920,11 +10907,11 @@ const wallsData = {
     }
   },
   "AHR": {
-    "spot": 59.34,
-    "net_gex_bn": 0.0006,
+    "spot": 62.02,
+    "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 60.0,
+      "call": 65.0,
       "put": 60.0
     },
     "anchor": {
@@ -10933,12 +10920,12 @@ const wallsData = {
     }
   },
   "FPS": {
-    "spot": 22.83,
-    "net_gex_bn": 0.0016,
+    "spot": 22.33,
+    "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 22.5,
-      "put": 22.5
+      "put": 22.0
     },
     "anchor": {
       "call": 25.0,
@@ -10946,8 +10933,8 @@ const wallsData = {
     }
   },
   "CART": {
-    "spot": 57.11,
-    "net_gex_bn": 0.0076,
+    "spot": 56.37,
+    "net_gex_bn": 0.0078,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 58.0,
@@ -10959,12 +10946,12 @@ const wallsData = {
     }
   },
   "GMED": {
-    "spot": 73.48,
+    "spot": 74.62,
     "net_gex_bn": -0.0005,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 75.0,
-      "put": 70.0
+      "put": 75.0
     },
     "anchor": {
       "call": 75.0,
@@ -10972,11 +10959,11 @@ const wallsData = {
     }
   },
   "MGM": {
-    "spot": 33.42,
-    "net_gex_bn": 0.0386,
+    "spot": 32.86,
+    "net_gex_bn": 0.0397,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 35.0,
+      "call": 33.0,
       "put": 33.0
     },
     "anchor": {
@@ -10985,12 +10972,12 @@ const wallsData = {
     }
   },
   "SCI": {
-    "spot": 72.93,
-    "net_gex_bn": 0.0046,
+    "spot": 74.88,
+    "net_gex_bn": 0.0049,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 72.5,
-      "put": 70.0
+      "call": 77.5,
+      "put": 75.0
     },
     "anchor": {
       "call": 90.0,
@@ -10998,8 +10985,8 @@ const wallsData = {
     }
   },
   "MANH": {
-    "spot": 258.19,
-    "net_gex_bn": 0.0003,
+    "spot": 259.46,
+    "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 260.0,
@@ -11011,12 +10998,12 @@ const wallsData = {
     }
   },
   "DVA": {
-    "spot": 160.52,
-    "net_gex_bn": 0.0128,
+    "spot": 165.38,
+    "net_gex_bn": 0.0126,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 160.0,
-      "put": 160.0
+      "call": 170.0,
+      "put": 165.0
     },
     "anchor": {
       "call": 200.0,
@@ -11024,7 +11011,7 @@ const wallsData = {
     }
   },
   "WTRG": {
-    "spot": 46.29,
+    "spot": 47.4,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11033,29 +11020,29 @@ const wallsData = {
     },
     "anchor": {
       "call": 45.0,
-      "put": 35.0
+      "put": 40.0
     }
   },
   "AAOI": {
-    "spot": 43.0,
-    "net_gex_bn": 0.0494,
+    "spot": 39.65,
+    "net_gex_bn": 0.0499,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 45.0,
-      "put": 42.0
+      "call": 40.0,
+      "put": 40.0
     },
     "anchor": {
-      "call": 50.0,
+      "call": 45.0,
       "put": 40.0
     }
   },
   "ELAN": {
-    "spot": 26.83,
-    "net_gex_bn": 0.0007,
+    "spot": 27.57,
+    "net_gex_bn": 0.0008,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 27.0,
-      "put": 26.0
+      "call": 28.0,
+      "put": 27.0
     },
     "anchor": {
       "call": 25.0,
@@ -11063,8 +11050,8 @@ const wallsData = {
     }
   },
   "XPEV": {
-    "spot": 8.33,
-    "net_gex_bn": 0.0206,
+    "spot": 8.1,
+    "net_gex_bn": 0.0216,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 8.5,
@@ -11072,38 +11059,25 @@ const wallsData = {
     },
     "anchor": {
       "call": 10.0,
-      "put": 9.0
+      "put": 8.0
     }
   },
   "DOCU": {
-    "spot": 81.1,
-    "net_gex_bn": -0.0006,
+    "spot": 87.91,
+    "net_gex_bn": -0.0037,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 80.0,
-      "put": 80.0
+      "call": 90.0,
+      "put": 85.0
     },
     "anchor": {
       "call": 95.0,
       "put": 69.0
     }
   },
-  "TECH": {
-    "spot": 72.99,
-    "net_gex_bn": 0.066,
-    "outlook": "STABLE / GRIND (Long Gamma)",
-    "tactical": {
-      "call": 75.0,
-      "put": 70.0
-    },
-    "anchor": {
-      "call": 75.0,
-      "put": 55.0
-    }
-  },
   "DCI": {
-    "spot": 90.87,
-    "net_gex_bn": 0.0001,
+    "spot": 90.49,
+    "net_gex_bn": 0.0,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 90.0,
@@ -11115,12 +11089,12 @@ const wallsData = {
     }
   },
   "UMBF": {
-    "spot": 126.6,
+    "spot": 123.39,
     "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 130.0,
-      "put": null
+      "call": null,
+      "put": 120.0
     },
     "anchor": {
       "call": 150.0,
@@ -11128,12 +11102,12 @@ const wallsData = {
     }
   },
   "KNX": {
-    "spot": 65.12,
-    "net_gex_bn": 0.1331,
+    "spot": 63.5,
+    "net_gex_bn": 0.1332,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 67.5,
-      "put": 65.0
+      "call": 62.5,
+      "put": 62.5
     },
     "anchor": {
       "call": 75.0,
@@ -11141,12 +11115,12 @@ const wallsData = {
     }
   },
   "BPOP": {
-    "spot": 146.98,
+    "spot": 141.71,
     "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
-      "put": 145.0
+      "call": null,
+      "put": 140.0
     },
     "anchor": {
       "call": 170.0,
@@ -11154,7 +11128,7 @@ const wallsData = {
     }
   },
   "AXSM": {
-    "spot": 148.7,
+    "spot": 150.99,
     "net_gex_bn": 0.0059,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11167,12 +11141,12 @@ const wallsData = {
     }
   },
   "HUBS": {
-    "spot": 201.78,
-    "net_gex_bn": 0.0018,
+    "spot": 190.38,
+    "net_gex_bn": 0.0019,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 210.0,
-      "put": 200.0
+      "call": 195.0,
+      "put": 190.0
     },
     "anchor": {
       "call": 195.0,
@@ -11180,11 +11154,11 @@ const wallsData = {
     }
   },
   "BSY": {
-    "spot": 43.73,
+    "spot": 42.67,
     "net_gex_bn": 0.0119,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 45.0,
+      "call": null,
       "put": null
     },
     "anchor": {
@@ -11193,38 +11167,38 @@ const wallsData = {
     }
   },
   "HUT": {
-    "spot": 67.99,
-    "net_gex_bn": 0.054,
+    "spot": 60.34,
+    "net_gex_bn": 0.0546,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
-      "put": 65.0
+      "call": 60.0,
+      "put": 60.0
     },
     "anchor": {
       "call": 65.0,
-      "put": 55.0
-    }
-  },
-  "ABVX": {
-    "spot": 86.23,
-    "net_gex_bn": 0.0188,
-    "outlook": "STABLE / GRIND (Long Gamma)",
-    "tactical": {
-      "call": 90.0,
-      "put": 83.0
-    },
-    "anchor": {
-      "call": 90.0,
       "put": 65.0
     }
   },
-  "JKHY": {
-    "spot": 180.72,
-    "net_gex_bn": 0.0,
+  "ABVX": {
+    "spot": 79.7,
+    "net_gex_bn": 0.0169,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 185.0,
-      "put": 180.0
+      "call": 80.0,
+      "put": 80.0
+    },
+    "anchor": {
+      "call": 90.0,
+      "put": 60.0
+    }
+  },
+  "JKHY": {
+    "spot": 174.3,
+    "net_gex_bn": -0.0001,
+    "outlook": "VOLATILE / DANGER (Short Gamma)",
+    "tactical": {
+      "call": 180.0,
+      "put": 170.0
     },
     "anchor": {
       "call": 190.0,
@@ -11232,25 +11206,25 @@ const wallsData = {
     }
   },
   "BMNR": {
-    "spot": 14.04,
-    "net_gex_bn": 0.0357,
+    "spot": 12.34,
+    "net_gex_bn": 0.0302,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 14.0,
-      "put": 14.0
+      "call": 12.5,
+      "put": 12.5
     },
     "anchor": {
       "call": 15.0,
-      "put": 14.0
+      "put": 13.0
     }
   },
   "SANM": {
-    "spot": 163.34,
-    "net_gex_bn": 0.0017,
+    "spot": 157.02,
+    "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 165.0,
-      "put": 160.0
+      "call": 160.0,
+      "put": 155.0
     },
     "anchor": {
       "call": 195.0,
@@ -11258,20 +11232,20 @@ const wallsData = {
     }
   },
   "SPXC": {
-    "spot": 148.84,
+    "spot": 146.1,
     "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 150.0,
-      "put": 145.0
+      "put": 140.0
     },
     "anchor": {
-      "call": 185.0,
+      "call": 140.0,
       "put": 145.0
     }
   },
   "GIL": {
-    "spot": 35.05,
+    "spot": 34.95,
     "net_gex_bn": 0.0005,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11284,11 +11258,11 @@ const wallsData = {
     }
   },
   "WMS": {
-    "spot": 119.04,
+    "spot": 119.83,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 120.0,
+      "call": 125.0,
       "put": 120.0
     },
     "anchor": {
@@ -11297,34 +11271,34 @@ const wallsData = {
     }
   },
   "GSAT": {
-    "spot": 86.96,
-    "net_gex_bn": 0.014,
+    "spot": 86.14,
+    "net_gex_bn": 0.013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 90.0,
+      "call": 85.0,
       "put": 87.5
     },
     "anchor": {
       "call": 85.0,
-      "put": 87.5
+      "put": 65.0
     }
   },
   "SAIL": {
-    "spot": 23.34,
-    "net_gex_bn": 0.0009,
+    "spot": 26.28,
+    "net_gex_bn": 0.0037,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": null,
-      "put": 22.5
+      "put": 25.0
     },
     "anchor": {
-      "call": 25.0,
-      "put": 20.0
+      "call": 30.0,
+      "put": 22.5
     }
   },
   "WYNN": {
-    "spot": 82.27,
-    "net_gex_bn": 0.0163,
+    "spot": 82.55,
+    "net_gex_bn": 0.0166,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 85.0,
@@ -11336,7 +11310,7 @@ const wallsData = {
     }
   },
   "RYAN": {
-    "spot": 49.77,
+    "spot": 49.78,
     "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11349,12 +11323,12 @@ const wallsData = {
     }
   },
   "BXP": {
-    "spot": 63.67,
-    "net_gex_bn": 0.0026,
+    "spot": 62.59,
+    "net_gex_bn": 0.0027,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
-      "put": 62.5
+      "put": 60.0
     },
     "anchor": {
       "call": 65.0,
@@ -11362,8 +11336,8 @@ const wallsData = {
     }
   },
   "TX": {
-    "spot": 52.59,
-    "net_gex_bn": 0.0043,
+    "spot": 52.46,
+    "net_gex_bn": 0.0064,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 55.0,
@@ -11375,8 +11349,8 @@ const wallsData = {
     }
   },
   "GKOS": {
-    "spot": 265.41,
-    "net_gex_bn": -0.0006,
+    "spot": 263.49,
+    "net_gex_bn": -0.0009,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 270.0,
@@ -11388,12 +11362,12 @@ const wallsData = {
     }
   },
   "PNR": {
-    "spot": 70.17,
+    "spot": 71.88,
     "net_gex_bn": 0.0042,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
-      "put": 67.5
+      "call": 75.0,
+      "put": 70.0
     },
     "anchor": {
       "call": 67.5,
@@ -11401,34 +11375,34 @@ const wallsData = {
     }
   },
   "SSB": {
-    "spot": 98.9,
-    "net_gex_bn": 0.0008,
+    "spot": 95.73,
+    "net_gex_bn": 0.0009,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 100.0,
-      "put": 100.0
+      "put": null
     },
     "anchor": {
-      "call": 120.0,
+      "call": 105.0,
       "put": 85.0
     }
   },
   "AYI": {
-    "spot": 316.14,
-    "net_gex_bn": 0.0001,
+    "spot": 329.93,
+    "net_gex_bn": 0.0002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 330.0,
       "put": 320.0
     },
     "anchor": {
-      "call": 340.0,
+      "call": 330.0,
       "put": 270.0
     }
   },
   "JEF": {
-    "spot": 42.46,
-    "net_gex_bn": -0.0101,
+    "spot": 42.67,
+    "net_gex_bn": -0.0102,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 42.5,
@@ -11440,12 +11414,12 @@ const wallsData = {
     }
   },
   "CYTK": {
-    "spot": 63.43,
-    "net_gex_bn": 0.0609,
+    "spot": 62.74,
+    "net_gex_bn": 0.0607,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
-      "put": null
+      "put": 60.0
     },
     "anchor": {
       "call": 60.0,
@@ -11453,8 +11427,8 @@ const wallsData = {
     }
   },
   "FROG": {
-    "spot": 116.66,
-    "net_gex_bn": 0.0012,
+    "spot": 118.53,
+    "net_gex_bn": 0.0021,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 120.0,
@@ -11462,15 +11436,15 @@ const wallsData = {
     },
     "anchor": {
       "call": 130.0,
-      "put": 115.0
+      "put": 105.0
     }
   },
   "CGNX": {
-    "spot": 51.04,
+    "spot": 50.34,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": null,
+      "call": 50.0,
       "put": 50.0
     },
     "anchor": {
@@ -11479,12 +11453,12 @@ const wallsData = {
     }
   },
   "MOD": {
-    "spot": 143.07,
-    "net_gex_bn": 0.052,
+    "spot": 141.83,
+    "net_gex_bn": 0.0522,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
-      "put": 140.0
+      "call": 145.0,
+      "put": 135.0
     },
     "anchor": {
       "call": 170.0,
@@ -11492,20 +11466,20 @@ const wallsData = {
     }
   },
   "ARW": {
-    "spot": 179.79,
-    "net_gex_bn": 0.0,
+    "spot": 179.29,
+    "net_gex_bn": 0.0001,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 185.0,
       "put": 175.0
     },
     "anchor": {
-      "call": 185.0,
+      "call": 190.0,
       "put": 185.0
     }
   },
   "ENSG": {
-    "spot": 187.24,
+    "spot": 191.76,
     "net_gex_bn": 0.0022,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11518,8 +11492,8 @@ const wallsData = {
     }
   },
   "AM": {
-    "spot": 21.54,
-    "net_gex_bn": 0.0223,
+    "spot": 21.08,
+    "net_gex_bn": 0.0224,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 22.0,
@@ -11532,7 +11506,7 @@ const wallsData = {
   },
   "AES": {
     "spot": 15.04,
-    "net_gex_bn": -0.0293,
+    "net_gex_bn": -0.0292,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 15.0,
@@ -11544,8 +11518,8 @@ const wallsData = {
     }
   },
   "RMBS": {
-    "spot": 78.31,
-    "net_gex_bn": 0.0051,
+    "spot": 78.16,
+    "net_gex_bn": 0.0076,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 80.0,
@@ -11557,7 +11531,7 @@ const wallsData = {
     }
   },
   "RDY": {
-    "spot": 14.94,
+    "spot": 15.3,
     "net_gex_bn": -0.0001,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -11570,25 +11544,25 @@ const wallsData = {
     }
   },
   "IAG": {
-    "spot": 17.75,
-    "net_gex_bn": 0.0385,
+    "spot": 18.57,
+    "net_gex_bn": 0.0384,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 18.0,
-      "put": 17.0
+      "call": 19.0,
+      "put": 18.0
     },
     "anchor": {
       "call": 20.0,
-      "put": 17.0
+      "put": 15.0
     }
   },
   "ZION": {
-    "spot": 61.6,
+    "spot": 59.65,
     "net_gex_bn": -0.0034,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
       "call": 62.5,
-      "put": 62.5
+      "put": 60.0
     },
     "anchor": {
       "call": 70.0,
@@ -11596,12 +11570,12 @@ const wallsData = {
     }
   },
   "PRAX": {
-    "spot": 401.71,
-    "net_gex_bn": 0.0009,
+    "spot": 393.57,
+    "net_gex_bn": 0.0006,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 400.0,
-      "put": 390.0
+      "put": 380.0
     },
     "anchor": {
       "call": 450.0,
@@ -11622,12 +11596,12 @@ const wallsData = {
     }
   },
   "ALSN": {
-    "spot": 126.59,
-    "net_gex_bn": 0.0014,
+    "spot": 131.37,
+    "net_gex_bn": 0.0013,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 130.0,
-      "put": 125.0
+      "put": 130.0
     },
     "anchor": {
       "call": 130.0,
@@ -11635,21 +11609,21 @@ const wallsData = {
     }
   },
   "CFR": {
-    "spot": 143.84,
+    "spot": 138.9,
     "net_gex_bn": 0.0003,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 150.0,
-      "put": 145.0
+      "call": 145.0,
+      "put": 135.0
     },
     "anchor": {
       "call": 170.0,
-      "put": 155.0
+      "put": 145.0
     }
   },
   "APTV": {
-    "spot": 37.21,
-    "net_gex_bn": 0.0126,
+    "spot": 37.67,
+    "net_gex_bn": 0.0147,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 37.5,
@@ -11661,21 +11635,21 @@ const wallsData = {
     }
   },
   "SWKS": {
-    "spot": 77.3,
-    "net_gex_bn": 0.0002,
+    "spot": 82.31,
+    "net_gex_bn": 0.0004,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 80.0,
-      "put": 75.0
+      "call": 85.0,
+      "put": 80.0
     },
     "anchor": {
-      "call": 87.5,
+      "call": 100.0,
       "put": 72.5
     }
   },
   "FLS": {
-    "spot": 85.96,
-    "net_gex_bn": 0.0014,
+    "spot": 86.2,
+    "net_gex_bn": 0.0015,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 90.0,
@@ -11687,24 +11661,24 @@ const wallsData = {
     }
   },
   "PSO": {
-    "spot": 16.64,
+    "spot": 16.74,
     "net_gex_bn": -0.0002,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": null,
+      "call": 17.5,
       "put": null
     },
     "anchor": {
       "call": 17.5,
-      "put": 12.5
+      "put": null
     }
   },
   "ONB": {
-    "spot": 23.54,
+    "spot": 22.92,
     "net_gex_bn": -0.0029,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": null,
+      "call": 22.5,
       "put": 22.5
     },
     "anchor": {
@@ -11713,7 +11687,7 @@ const wallsData = {
     }
   },
   "ORI": {
-    "spot": 40.27,
+    "spot": 39.44,
     "net_gex_bn": 0.002,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
@@ -11726,12 +11700,12 @@ const wallsData = {
     }
   },
   "NYT": {
-    "spot": 70.86,
-    "net_gex_bn": 0.0058,
+    "spot": 73.14,
+    "net_gex_bn": 0.0064,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 70.0,
-      "put": 67.5
+      "call": 75.0,
+      "put": 70.0
     },
     "anchor": {
       "call": 70.0,
@@ -11739,12 +11713,12 @@ const wallsData = {
     }
   },
   "MOH": {
-    "spot": 206.95,
+    "spot": 214.6,
     "net_gex_bn": 0.0007,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
-      "call": 210.0,
-      "put": 200.0
+      "call": 220.0,
+      "put": 210.0
     },
     "anchor": {
       "call": 200.0,
@@ -11752,11 +11726,11 @@ const wallsData = {
     }
   },
   "AAL": {
-    "spot": 12.45,
-    "net_gex_bn": -0.0066,
+    "spot": 12.26,
+    "net_gex_bn": -0.0015,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 13.0,
+      "call": 12.5,
       "put": 12.0
     },
     "anchor": {
@@ -11765,7 +11739,7 @@ const wallsData = {
     }
   },
   "FDS": {
-    "spot": 329.48,
+    "spot": 329.51,
     "net_gex_bn": -0.0028,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
@@ -11778,8 +11752,8 @@ const wallsData = {
     }
   },
   "TEM": {
-    "spot": 63.14,
-    "net_gex_bn": 0.0287,
+    "spot": 62.07,
+    "net_gex_bn": 0.0296,
     "outlook": "STABLE / GRIND (Long Gamma)",
     "tactical": {
       "call": 65.0,
@@ -11791,11 +11765,11 @@ const wallsData = {
     }
   },
   "PODD": {
-    "spot": 134.78,
-    "net_gex_bn": -0.0037,
+    "spot": 133.15,
+    "net_gex_bn": -0.0033,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 140.0,
+      "call": 135.0,
       "put": 130.0
     },
     "anchor": {
@@ -11804,12 +11778,12 @@ const wallsData = {
     }
   },
   "MUSA": {
-    "spot": 515.43,
+    "spot": 504.29,
     "net_gex_bn": -0.0,
     "outlook": "VOLATILE / DANGER (Short Gamma)",
     "tactical": {
-      "call": 540.0,
-      "put": 490.0
+      "call": 520.0,
+      "put": 480.0
     },
     "anchor": {
       "call": 540.0,
