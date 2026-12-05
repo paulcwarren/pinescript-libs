@@ -168,15 +168,25 @@
     datalist.innerHTML = Object.keys(tickerData).sort().map((ticker) => `<option value="${ticker}"></option>`).join("");
   }
 
+  function focusTickerInput() {
+    tickerInput.focus({ preventScroll: true });
+  }
+
+  // Keep quick ticker entry ready after using page controls, as in the old lookup.
+  document.addEventListener("click", focusTickerInput);
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const ticker = tickerInput.value.toUpperCase().trim();
     if (!/^[A-Z0-9.\-]{1,12}$/.test(ticker)) {
       setStatus("Enter a valid ticker symbol.", true);
+      tickerInput.select();
       return;
     }
     activePeriod = "eod";
     displayTicker(ticker);
+    tickerInput.value = "";
+    focusTickerInput();
   });
 
   periodButtons.forEach((button) => button.addEventListener("click", () => {
@@ -191,4 +201,6 @@
   } else {
     displayTicker("QQQ");
   }
+  focusTickerInput();
+  tickerInput.select();
 })();
