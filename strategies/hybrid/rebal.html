@@ -108,12 +108,20 @@
         // Initialize App on Load
         window.onload = function() {
             const urlParams = new URLSearchParams(window.location.search);
+            const readPriceParam = (name) => {
+                const value = Number(urlParams.get(name));
+                return Number.isFinite(value) && value > 0 ? value : null;
+            };
+            const formatPrice = (value) => value === null ? '--' : '$' + value.toFixed(2);
+            const qqqPrice = readPriceParam('qqq');
+            const hedgePrice = readPriceParam('hedge');
+            const tqqqPrice = readPriceParam('tqqq');
             
             // Populate hidden fields
             document.getElementById('sys-regime').value = urlParams.get('regime') || '';
-            document.getElementById('sys-qqq-price').value = urlParams.get('qqq') || '';
-            document.getElementById('sys-hedge-price').value = urlParams.get('hedge') || '';
-            document.getElementById('sys-tqqq-price').value = urlParams.get('tqqq') || '';
+            document.getElementById('sys-qqq-price').value = qqqPrice ?? '';
+            document.getElementById('sys-hedge-price').value = hedgePrice ?? '';
+            document.getElementById('sys-tqqq-price').value = tqqqPrice ?? '';
             
             // Store the dynamic leverage target from Pine Script
             window.dynamicLev = parseFloat(urlParams.get('lev')) || 1.0;
@@ -121,9 +129,9 @@
             // Populate UI displays
             if(urlParams.get('regime')) document.getElementById('disp-regime').innerText = urlParams.get('regime');
             document.getElementById('disp-lev').innerText = window.dynamicLev.toFixed(2) + 'x';
-            if(urlParams.get('qqq')) document.getElementById('disp-qqq').innerText = '$' + parseFloat(urlParams.get('qqq')).toFixed(2);
-            if(urlParams.get('hedge')) document.getElementById('disp-hedge').innerText = '$' + parseFloat(urlParams.get('hedge')).toFixed(2);
-            if(urlParams.get('tqqq')) document.getElementById('disp-tqqq').innerText = '$' + parseFloat(urlParams.get('tqqq')).toFixed(2);
+            document.getElementById('disp-qqq').innerText = formatPrice(qqqPrice);
+            document.getElementById('disp-hedge').innerText = formatPrice(hedgePrice);
+            document.getElementById('disp-tqqq').innerText = formatPrice(tqqqPrice);
             
             const hticker = urlParams.get('hticker');
             if(hticker) {
@@ -141,12 +149,14 @@
             const hedgePrice = parseFloat(document.getElementById('sys-hedge-price').value);
             const tqqqPrice = parseFloat(document.getElementById('sys-tqqq-price').value) || 0;
 
-            if (isNaN(regime) || isNaN(qqqPrice) || isNaN(hedgePrice)) return; 
+            if (!Number.isFinite(regime) || !Number.isFinite(qqqPrice) || !Number.isFinite(hedgePrice)) return;
 
             const qqqShares = parseFloat(document.getElementById('user-qqq-shares').value) || 0;
             const hedgeShares = parseFloat(document.getElementById('user-hedge-shares').value) || 0;
             const tqqqShares = parseFloat(document.getElementById('user-tqqq-shares').value) || 0;
             const userCash = parseFloat(document.getElementById('user-cash').value) || 0;
+
+            if (tqqqPrice <= 0 && tqqqShares > 0) return;
             
             const totalValue = (qqqShares * qqqPrice) + (tqqqShares * tqqqPrice) + (hedgeShares * hedgePrice) + userCash;
             document.getElementById('user-total-value').innerText = '$' + totalValue.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
@@ -181,6 +191,8 @@
                     targetTqqqValue = 0;
                 }
             }
+
+            if (targetTqqqValue > 0 && tqqqPrice <= 0) return;
 
             const targetQqqShares = qqqPrice > 0 ? Math.floor(targetQqqValue / qqqPrice) : 0;
             const targetTqqqShares = tqqqPrice > 0 ? Math.floor(targetTqqqValue / tqqqPrice) : 0;

@@ -1,3 +1,39 @@
+import argparse
+
+parser = argparse.ArgumentParser(
+    description="Regime-filtered, volatility-targeted QQQ strategy.",
+    formatter_class=argparse.RawDescriptionHelpFormatter,
+    epilog="""Regime conditions and Python strategy targets
+Conditions use QQQ's 100-bar simple moving average (SMA). The slope is rising
+when today's SMA is above its value 5 trading bars ago. Volatility expansion
+means ATR / close is above its 50-bar average.
+
+  +--------+--------------------------------------+-------------------------------+
+  | Regime | Conditions                           | Target allocation             |
+  +--------+--------------------------------------+-------------------------------+
+  |   0    | Close <= SMA; slope flat/down;       | 0% QQQ, 100% hedge             |
+  |        | volatility expanding                |                               |
+  |   1    | Close <= SMA; slope flat/down;       | 60% QQQ, 40% hedge             |
+  |        | volatility not expanding             |                               |
+  |   2    | Close <= SMA; slope rising           | 100% QQQ                       |
+  |   3    | Close > SMA; slope flat/down         | 115% QQQ exposure, no hedge    |
+  |   4    | Close > SMA; slope rising            | Volatility-targeted QQQ,       |
+  |        |                                      | no hedge                       |
+  +--------+--------------------------------------+-------------------------------+
+
+How volatility is measured
+1. Regime expansion: True Range is the maximum of high-low, abs(high-previous
+   close), and abs(low-previous close). ATR is an exponential moving average of
+   True Range with alpha=1/14. The expansion measure is ATR / close; expansion
+   is true when that measure exceeds its 50-bar simple average.
+2. Regime 4 leverage: daily close-to-close returns use a 20-bar rolling
+   standard deviation, annualized by multiplying by sqrt(252). QQQ exposure is
+   target_volatility / annualized volatility, capped at max_leverage and lagged
+   one bar. This return-based volatility measure is separate from ATR expansion.
+""",
+)
+parser.parse_args()
+
 import yfinance as yf
 import pandas as pd
 import numpy as np
@@ -12,7 +48,7 @@ warnings.filterwarnings('ignore')
 # =====================
 start_date = "2020-12-02" 
 primary_ticker = "QQQ"
-hedge_ticker = "DBMF"
+hedge_ticker = "DBMF"               # KMLM
 initial_capital = 10000
 
 # Strategy Params
@@ -170,9 +206,17 @@ print("========================================\n")
 # --- LIVE REBALANCE LINK ---
 live_regime = int(qqq['Regime'].iloc[-1])
 live_leverage = float(qqq['Target_QQQ'].iloc[-1])
-current_price = float(qqq['Close'].iloc[-1])
-hedge_price = float(hedge['Close'].iloc[-1])
-tqqq_price = float(tqqq['Close'].iloc[-1])
+
+def latest_valid_price(prices, ticker):
+    valid_prices = prices.dropna()
+    valid_prices = valid_prices[np.isfinite(valid_prices) & (valid_prices > 0)]
+    if valid_prices.empty:
+        raise ValueError(f"No valid closing price available for {ticker}; cannot create rebalance link.")
+    return float(valid_prices.iloc[-1])
+
+current_price = latest_valid_price(qqq['Close'], primary_ticker)
+hedge_price = latest_valid_price(hedge['Close'], hedge_ticker)
+tqqq_price = latest_valid_price(tqqq['Close'], 'TQQQ')
 
 base_url = "https://paulcwarren.github.io/pinescript-libs/strategies/hybrid/rebal.html" 
 final_link = f"{base_url}?regime={live_regime}&lev={live_leverage:.2f}&qqq={current_price:.2f}&hedge={hedge_price:.2f}&hticker={hedge_ticker}&tqqq={tqqq_price:.2f}"

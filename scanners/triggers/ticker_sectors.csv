@@ -1,0 +1,891 @@
+Ticker,Sector
+A,Healthcare
+AA,Basic Materials
+AAPL,Technology
+ABBV,Healthcare
+ABEV,Consumer Defensive
+ABNB,Consumer Cyclical
+ABT,Healthcare
+ACGL,Financial Services
+ACN,Technology
+ADBE,Technology
+ADI,Technology
+ADM,Consumer Defensive
+ADP,Technology
+ADSK,Technology
+AEE,Utilities
+AEG,Financial Services
+AEIS,Industrials
+AEM,Basic Materials
+AEP,Utilities
+AER,Industrials
+AES,Utilities
+AFG,Financial Services
+AFL,Financial Services
+AFRM,Financial Services
+AGI,Basic Materials
+AGNC,Real Estate
+AHR,Real Estate
+AIG,Financial Services
+AIT,Industrials
+AIZ,Financial Services
+AJG,Financial Services
+AKAM,Technology
+ALAB,Technology
+ALB,Basic Materials
+ALC,Healthcare
+ALGN,Healthcare
+ALL,Financial Services
+ALLE,Industrials
+ALLY,Financial Services
+ALNY,Healthcare
+AMAT,Technology
+AMCR,Consumer Cyclical
+AMD,Technology
+AME,Industrials
+AMGN,Healthcare
+AMH,Real Estate
+AMKR,Technology
+AMP,Financial Services
+AMRZ,Basic Materials
+AMT,Real Estate
+AMZN,Consumer Cyclical
+ANET,Technology
+AON,Financial Services
+APA,Energy
+APD,Basic Materials
+APG,Industrials
+APH,Technology
+APO,Financial Services
+APP,Communication Services
+AR,Energy
+ARCC,Financial Services
+ARES,Financial Services
+ARGX,Healthcare
+ARM,Technology
+ARMK,Industrials
+ARW,Technology
+ARXS,Industrials
+AS,Consumer Cyclical
+ASML,Technology
+ASND,Healthcare
+ASTS,Technology
+ASX,Technology
+ATI,Industrials
+ATO,Utilities
+AU,Basic Materials
+AUR,Consumer Cyclical
+AVGO,Technology
+AVTR,Healthcare
+AVY,Consumer Cyclical
+AWK,Utilities
+AXON,Industrials
+AXP,Financial Services
+AZN,Healthcare
+AZO,Consumer Cyclical
+B,Basic Materials
+BA,Industrials
+BABA,Consumer Cyclical
+BAC,Financial Services
+BALL,Consumer Cyclical
+BAM,Financial Services
+BAP,Financial Services
+BAX,Healthcare
+BBD,Financial Services
+BBDO,Financial Services
+BBIO,Healthcare
+BBVA,Financial Services
+BBY,Consumer Cyclical
+BCE,Communication Services
+BCH,Financial Services
+BCS,Financial Services
+BDX,Healthcare
+BE,Industrials
+BEKE,Real Estate
+BEN,Financial Services
+BG,Consumer Defensive
+BHP,Basic Materials
+BIDU,Communication Services
+BIIB,Healthcare
+BJ,Consumer Defensive
+BKNG,Consumer Cyclical
+BKR,Energy
+BLK,Financial Services
+BMNR,Financial Services
+BMO,Financial Services
+BMRN,Healthcare
+BMY,Healthcare
+BN,Financial Services
+BNS,Financial Services
+BNT,Financial Services
+BNTX,Healthcare
+BNY,Financial Services
+BP,Energy
+BPOP,Financial Services
+BR,Technology
+BRO,Financial Services
+BSAC,Financial Services
+BSP,Technology
+BSX,Healthcare
+BSY,Technology
+BTI,Consumer Defensive
+BUD,Consumer Defensive
+BURL,Consumer Cyclical
+BWA,Consumer Cyclical
+BWXT,Industrials
+BX,Financial Services
+C,Financial Services
+CACI,Technology
+CAH,Healthcare
+CARR,Industrials
+CART,Consumer Cyclical
+CASY,Consumer Cyclical
+CAT,Industrials
+CB,Financial Services
+CBOE,Financial Services
+CBRE,Real Estate
+CBRS,Technology
+CCEP,Consumer Defensive
+CCI,Real Estate
+CCJ,Energy
+CCK,Consumer Cyclical
+CCL,Consumer Cyclical
+CDE,Basic Materials
+CDNS,Technology
+CDW,Technology
+CEG,Utilities
+CET,Financial Services
+CF,Basic Materials
+CFG,Financial Services
+CG,Financial Services
+CHD,Consumer Defensive
+CHKP,Technology
+CHRW,Industrials
+CHT,Communication Services
+CHTR,Communication Services
+CHYM,Technology
+CI,Healthcare
+CIEN,Technology
+CINF,Financial Services
+CL,Consumer Defensive
+CLH,Industrials
+CLS,Technology
+CLX,Consumer Defensive
+CM,Financial Services
+CMCSA,Communication Services
+CME,Financial Services
+CMG,Consumer Cyclical
+CMI,Industrials
+CMS,Utilities
+CNA,Financial Services
+CNC,Healthcare
+CNH,Industrials
+CNI,Industrials
+CNP,Utilities
+CNQ,Energy
+COF,Financial Services
+COHR,Technology
+COIN,Financial Services
+COKE,Consumer Defensive
+COO,Healthcare
+COP,Energy
+COR,Healthcare
+CORT,Healthcare
+COST,Consumer Defensive
+CP,Industrials
+CPAY,Technology
+CPNG,Consumer Cyclical
+CPRT,Industrials
+CR,Industrials
+CRBG,Financial Services
+CRCL,Financial Services
+CRDO,Technology
+CRH,Basic Materials
+CRL,Healthcare
+CRM,Technology
+CRS,Industrials
+CRWD,Technology
+CRWV,Technology
+CSCO,Technology
+CSGP,Real Estate
+CSL,Industrials
+CSX,Industrials
+CTAS,Industrials
+CTSH,Technology
+CVE,Energy
+CVNA,Consumer Cyclical
+CVS,Healthcare
+CVX,Energy
+CX,Basic Materials
+D,Utilities
+DAL,Industrials
+DASH,Consumer Cyclical
+DB,Financial Services
+DCI,Industrials
+DD,Basic Materials
+DDOG,Technology
+DE,Industrials
+DECK,Consumer Cyclical
+DELL,Technology
+DEO,Consumer Defensive
+DG,Consumer Defensive
+DGX,Healthcare
+DHI,Consumer Cyclical
+DHR,Healthcare
+DINO,Energy
+DIS,Communication Services
+DKS,Consumer Cyclical
+DLTR,Consumer Defensive
+DOC,Real Estate
+DOCN,Technology
+DOCU,Technology
+DOV,Industrials
+DOW,Basic Materials
+DRI,Consumer Cyclical
+DT,Technology
+DTE,Utilities
+DTM,Energy
+DUK,Utilities
+DVA,Healthcare
+DVN,Energy
+DXCM,Healthcare
+E,Energy
+EBAY,Consumer Cyclical
+EC,Energy
+ECHO,Communication Services
+ECL,Basic Materials
+ED,Utilities
+EFX,Industrials
+EG,Financial Services
+EGP,Real Estate
+EHC,Healthcare
+EIX,Utilities
+EL,Consumer Defensive
+ELAN,Healthcare
+ELPC,Utilities
+ELS,Real Estate
+ELV,Healthcare
+EMA,Utilities
+EMBJ,Industrials
+EME,Industrials
+EMR,Industrials
+ENB,Energy
+ENSG,Healthcare
+ENTG,Technology
+EOG,Energy
+EPD,Energy
+EQH,Financial Services
+EQIX,Real Estate
+EQNR,Energy
+EQT,Energy
+EQX,Basic Materials
+ERIC,Technology
+ERIE,Financial Services
+ES,Utilities
+ESLT,Industrials
+ESTC,Technology
+ETN,Industrials
+ETR,Utilities
+EVRG,Utilities
+EW,Healthcare
+EWBC,Financial Services
+EXC,Utilities
+EXE,Energy
+EXEL,Healthcare
+EXPD,Industrials
+EXPE,Consumer Cyclical
+EXR,Real Estate
+F,Consumer Cyclical
+FANG,Energy
+FAST,Industrials
+FCNCA,Financial Services
+FCX,Basic Materials
+FDS,Financial Services
+FDX,Industrials
+FDXF,Industrials
+FE,Utilities
+FER,Industrials
+FERG,Industrials
+FFIV,Technology
+FHN,Financial Services
+FICO,Technology
+FIG,Technology
+FIS,Technology
+FITB,Financial Services
+FIVE,Consumer Cyclical
+FIX,Industrials
+FLEX,Technology
+FLUT,Consumer Cyclical
+FMS,Healthcare
+FMX,Consumer Defensive
+FN,Technology
+FNF,Financial Services
+FNV,Basic Materials
+FOX,Communication Services
+FOXA,Communication Services
+FRHC,Financial Services
+FRO,Energy
+FROG,Technology
+FSLR,Technology
+FTAI,Industrials
+FTI,Energy
+FTNT,Technology
+FTS,Utilities
+FTV,Technology
+FUTU,Financial Services
+FWONA,Communication Services
+FWONK,Communication Services
+GD,Industrials
+GDDY,Technology
+GE,Industrials
+GEHC,Healthcare
+GEN,Technology
+GEV,Industrials
+GFI,Basic Materials
+GFL,Industrials
+GFS,Technology
+GGG,Industrials
+GH,Healthcare
+GIB,Technology
+GILD,Healthcare
+GIS,Consumer Defensive
+GL,Financial Services
+GLPI,Real Estate
+GLW,Technology
+GM,Consumer Cyclical
+GMAB,Healthcare
+GME,Consumer Cyclical
+GMED,Healthcare
+GNRC,Industrials
+GOOG,Communication Services
+GOOGL,Communication Services
+GPC,Consumer Cyclical
+GPN,Industrials
+GRAB,Technology
+GRMN,Technology
+GS,Financial Services
+GSAT,Communication Services
+GSK,Healthcare
+GWRE,Technology
+GWW,Industrials
+H,Consumer Cyclical
+HAL,Energy
+HALO,Healthcare
+HAS,Consumer Cyclical
+HBAN,Financial Services
+HBM,Basic Materials
+HCA,Healthcare
+HD,Consumer Cyclical
+HDB,Financial Services
+HEI,Industrials
+HIG,Financial Services
+HII,Industrials
+HL,Basic Materials
+HLN,Healthcare
+HLT,Consumer Cyclical
+HMC,Consumer Cyclical
+HMY,Basic Materials
+HON,Industrials
+HONA,Industrials
+HOOD,Financial Services
+HPE,Technology
+HPQ,Technology
+HRL,Consumer Defensive
+HSBC,Financial Services
+HST,Real Estate
+HSY,Consumer Defensive
+HTHT,Consumer Cyclical
+HUBB,Industrials
+HUBS,Technology
+HUM,Healthcare
+HWM,Industrials
+IAG,Basic Materials
+IBKR,Financial Services
+IBM,Technology
+IBN,Financial Services
+ICE,Financial Services
+ICLR,Healthcare
+IDXX,Healthcare
+IESC,Industrials
+IEX,Industrials
+IFF,Basic Materials
+IHG,Consumer Cyclical
+ILMN,Healthcare
+IMO,Energy
+INCY,Healthcare
+INFY,Technology
+ING,Financial Services
+INIO,Industrials
+INSM,Healthcare
+INTC,Technology
+INTU,Technology
+INVH,Real Estate
+IONQ,Technology
+IOT,Technology
+IP,Consumer Cyclical
+IQV,Healthcare
+IR,Industrials
+IREN,Financial Services
+IRM,Real Estate
+ISRG,Healthcare
+IT,Technology
+ITT,Industrials
+ITW,Industrials
+IX,Financial Services
+J,Industrials
+JAZZ,Healthcare
+JBHT,Industrials
+JBL,Technology
+JBS,Consumer Defensive
+JCI,Industrials
+JD,Consumer Cyclical
+JEF,Financial Services
+JHX,Basic Materials
+JKHY,Technology
+JLL,Real Estate
+JNJ,Healthcare
+JPM,Financial Services
+KB,Financial Services
+KDP,Consumer Defensive
+KEP,Utilities
+KEY,Financial Services
+KEYS,Technology
+KGC,Basic Materials
+KHC,Consumer Defensive
+KIM,Real Estate
+KKR,Financial Services
+KLAC,Technology
+KMB,Consumer Defensive
+KMI,Energy
+KNX,Industrials
+KO,Consumer Defensive
+KR,Consumer Defensive
+KSPI,Technology
+KVUE,Consumer Defensive
+L,Financial Services
+LAMR,Real Estate
+LDOS,Technology
+LECO,Industrials
+LEN,Consumer Cyclical
+LH,Healthcare
+LHX,Industrials
+LI,Consumer Cyclical
+LII,Industrials
+LIN,Basic Materials
+LITE,Technology
+LLY,Healthcare
+LMT,Industrials
+LNG,Energy
+LNT,Utilities
+LOGI,Technology
+LOW,Consumer Cyclical
+LPLA,Financial Services
+LRCX,Technology
+LSCC,Technology
+LTM,Industrials
+LULU,Consumer Cyclical
+LUV,Industrials
+LVS,Consumer Cyclical
+LYB,Basic Materials
+LYG,Financial Services
+LYV,Communication Services
+MA,Financial Services
+MAIR,Industrials
+MANH,Technology
+MAR,Consumer Cyclical
+MAS,Industrials
+MCD,Consumer Cyclical
+MCHP,Technology
+MCK,Healthcare
+MCO,Financial Services
+MDB,Technology
+MDGL,Healthcare
+MDLN,Healthcare
+MDLZ,Consumer Defensive
+MDT,Healthcare
+MEDP,Healthcare
+MELI,Consumer Cyclical
+MET,Financial Services
+META,Communication Services
+MFC,Financial Services
+MFG,Financial Services
+MGA,Consumer Cyclical
+MICC,Consumer Defensive
+MKC,Consumer Defensive
+MKL,Financial Services
+MKSI,Technology
+MLI,Industrials
+MLM,Basic Materials
+MMM,Industrials
+MNST,Consumer Defensive
+MO,Consumer Defensive
+MOH,Healthcare
+MPC,Energy
+MPWR,Technology
+MRK,Healthcare
+MRNA,Healthcare
+MRSH,Financial Services
+MRVL,Technology
+MS,Financial Services
+MSCI,Financial Services
+MSFT,Technology
+MSI,Technology
+MSTR,Technology
+MT,Basic Materials
+MTB,Financial Services
+MTCH,Communication Services
+MTD,Healthcare
+MTSI,Technology
+MTZ,Industrials
+MU,Technology
+MUFG,Financial Services
+MUSA,Consumer Cyclical
+NBIS,Communication Services
+NBIX,Healthcare
+NDAQ,Financial Services
+NDSN,Industrials
+NEE,Utilities
+NEM,Basic Materials
+NET,Technology
+NGG,Utilities
+NI,Utilities
+NKE,Consumer Cyclical
+NLY,Real Estate
+NMR,Financial Services
+NOC,Industrials
+NOK,Technology
+NOW,Technology
+NRG,Utilities
+NSC,Industrials
+NTAP,Technology
+NTES,Communication Services
+NTNX,Technology
+NTR,Basic Materials
+NTRA,Healthcare
+NU,Financial Services
+NUE,Basic Materials
+NVDA,Technology
+NVMI,Technology
+NVO,Healthcare
+NVR,Consumer Cyclical
+NVS,Healthcare
+NVT,Industrials
+NWG,Financial Services
+NWS,Communication Services
+NWSA,Communication Services
+NXPI,Technology
+NXT,Technology
+NYT,Communication Services
+O,Real Estate
+ODFL,Industrials
+OHI,Real Estate
+OKE,Energy
+OKTA,Technology
+OMC,Communication Services
+ON,Technology
+ONC,Healthcare
+ONON,Consumer Cyclical
+ONTO,Technology
+ORCL,Technology
+ORLY,Consumer Cyclical
+OSCR,Healthcare
+OTIS,Industrials
+OVV,Energy
+OWL,Financial Services
+OXY,Energy
+P,Technology
+PAAS,Basic Materials
+PAC,Industrials
+PAG,Consumer Cyclical
+PANW,Technology
+PAYC,Technology
+PAYX,Technology
+PBA,Energy
+PBF,Energy
+PBR,Energy
+PCAR,Industrials
+PCG,Utilities
+PCVX,Healthcare
+PDD,Consumer Cyclical
+PEG,Utilities
+PEN,Healthcare
+PEP,Consumer Defensive
+PFE,Healthcare
+PFG,Financial Services
+PFGC,Consumer Defensive
+PG,Consumer Defensive
+PGR,Financial Services
+PH,Industrials
+PHG,Healthcare
+PHM,Consumer Cyclical
+PINS,Communication Services
+PKG,Consumer Cyclical
+PKX,Basic Materials
+PLD,Real Estate
+PLTR,Technology
+PM,Consumer Defensive
+PNC,Financial Services
+PNFP,Financial Services
+PNW,Utilities
+PPG,Basic Materials
+PPL,Utilities
+PR,Energy
+PRU,Financial Services
+PS,Financial Services
+PSA,Real Estate
+PSO,Communication Services
+PSX,Energy
+PTC,Technology
+PUK,Financial Services
+PWR,Industrials
+PYPL,Financial Services
+Q,Technology
+QCOM,Technology
+QSR,Consumer Cyclical
+QXO,Industrials
+RACE,Consumer Cyclical
+RBA,Industrials
+RBC,Industrials
+RBLX,Communication Services
+RBRK,Technology
+RCI,Communication Services
+RCL,Consumer Cyclical
+RDDT,Communication Services
+RDY,Healthcare
+REG,Real Estate
+REGN,Healthcare
+RELX,Industrials
+RF,Financial Services
+RGA,Financial Services
+RGLD,Basic Materials
+RIO,Basic Materials
+RIVN,Consumer Cyclical
+RJF,Financial Services
+RKLB,Industrials
+RKT,Financial Services
+RL,Consumer Cyclical
+RMBS,Technology
+RMD,Healthcare
+RNR,Financial Services
+ROIV,Healthcare
+ROK,Industrials
+ROKU,Communication Services
+ROL,Consumer Cyclical
+ROP,Technology
+ROST,Consumer Cyclical
+RPM,Basic Materials
+RPRX,Healthcare
+RRX,Industrials
+RS,Basic Materials
+RSG,Industrials
+RTO,Industrials
+RTX,Industrials
+RVMD,Healthcare
+RVTY,Healthcare
+RY,Financial Services
+RYAAY,Industrials
+RYAN,Financial Services
+SAIL,Technology
+SAN,Financial Services
+SANM,Technology
+SAP,Technology
+SBAC,Real Estate
+SBS,Utilities
+SBUX,Consumer Cyclical
+SCCO,Basic Materials
+SCHW,Financial Services
+SCI,Consumer Cyclical
+SE,Consumer Cyclical
+SEIC,Financial Services
+SF,Financial Services
+SGI,Consumer Cyclical
+SHEL,Energy
+SHG,Financial Services
+SHOP,Technology
+SHW,Basic Materials
+SITM,Technology
+SJM,Consumer Defensive
+SKHY,Technology
+SKM,Communication Services
+SKYD,Communication Services
+SLB,Energy
+SLF,Financial Services
+SMCI,Technology
+SMFG,Financial Services
+SMMT,Healthcare
+SMTC,Technology
+SN,Consumer Cyclical
+SNA,Industrials
+SNAP,Communication Services
+SNDK,Technology
+SNN,Healthcare
+SNOW,Technology
+SNPS,Technology
+SNX,Technology
+SNY,Healthcare
+SO,Utilities
+SOFI,Financial Services
+SOLV,Healthcare
+SONY,Technology
+SPCX,Industrials
+SPG,Real Estate
+SPGI,Financial Services
+SPOT,Communication Services
+SQM,Basic Materials
+SRE,Utilities
+SSL,Basic Materials
+SSNC,Technology
+STE,Healthcare
+STLA,Consumer Cyclical
+STLD,Basic Materials
+STM,Technology
+STRL,Industrials
+STT,Financial Services
+STX,Technology
+STZ,Consumer Defensive
+SU,Energy
+SUNB,Industrials
+SUZ,Basic Materials
+SW,Consumer Cyclical
+SWK,Industrials
+SWKS,Technology
+SYF,Financial Services
+SYK,Healthcare
+SYM,Industrials
+SYY,Consumer Defensive
+T,Communication Services
+TAK,Healthcare
+TCOM,Consumer Cyclical
+TD,Financial Services
+TDG,Industrials
+TDY,Technology
+TEAM,Technology
+TECH,Healthcare
+TECK,Basic Materials
+TEL,Technology
+TEM,Healthcare
+TER,Technology
+TEVA,Healthcare
+TFC,Financial Services
+TGT,Consumer Defensive
+THC,Healthcare
+TIGO,Communication Services
+TJX,Consumer Cyclical
+TKO,Communication Services
+TLK,Communication Services
+TLN,Utilities
+TM,Consumer Cyclical
+TME,Communication Services
+TMO,Healthcare
+TMUS,Communication Services
+TOL,Consumer Cyclical
+TOST,Technology
+TPG,Financial Services
+TPL,Energy
+TPR,Consumer Cyclical
+TRGP,Energy
+TRI,Industrials
+TRMB,Technology
+TROW,Financial Services
+TRP,Energy
+TRU,Financial Services
+TRV,Financial Services
+TS,Energy
+TSCO,Consumer Cyclical
+TSEM,Technology
+TSLA,Consumer Cyclical
+TSM,Technology
+TSN,Consumer Defensive
+TT,Industrials
+TTE,Energy
+TTMI,Technology
+TTWO,Communication Services
+TU,Communication Services
+TW,Financial Services
+TWLO,Technology
+TX,Basic Materials
+TXN,Technology
+TXRH,Consumer Cyclical
+TXT,Industrials
+TYL,Technology
+UBER,Technology
+UBS,Financial Services
+UDR,Real Estate
+UHAL,Industrials
+UHS,Healthcare
+UI,Technology
+UL,Consumer Defensive
+ULS,Industrials
+ULTA,Consumer Cyclical
+UMBF,Financial Services
+UNM,Financial Services
+UNP,Industrials
+USB,Financial Services
+USFD,Consumer Defensive
+V,Financial Services
+VALE,Basic Materials
+VEEV,Healthcare
+VG,Energy
+VICI,Real Estate
+VICR,Technology
+VIK,Consumer Cyclical
+VIV,Communication Services
+VLO,Energy
+VLTO,Industrials
+VMC,Basic Materials
+VMRK,Real Estate
+VNOM,Energy
+VOD,Communication Services
+VRSK,Industrials
+VRSN,Technology
+VRT,Industrials
+VRTX,Healthcare
+VST,Utilities
+VTR,Real Estate
+VTRS,Healthcare
+VYLR,Financial Services
+VZ,Communication Services
+W,Consumer Cyclical
+WAB,Industrials
+WAT,Healthcare
+WCC,Industrials
+WCN,Industrials
+WDAY,Technology
+WDC,Technology
+WDS,Energy
+WEC,Utilities
+WELL,Real Estate
+WF,Financial Services
+WFC,Financial Services
+WIT,Technology
+WM,Industrials
+WMB,Energy
+WMG,Communication Services
+WMT,Consumer Defensive
+WPC,Real Estate
+WPM,Basic Materials
+WRB,Financial Services
+WSE,Technology
+WSM,Consumer Cyclical
+WSO,Industrials
+WST,Healthcare
+WTRG,Utilities
+WTS,Industrials
+WTW,Financial Services
+WWD,Industrials
+WY,Real Estate
+XEL,Utilities
+XOM,Energy
+XP,Financial Services
+XPO,Industrials
+XYL,Industrials
+XYZ,Technology
+YPF,Energy
+YUM,Consumer Cyclical
+YUMC,Consumer Cyclical
+ZBH,Healthcare
+ZBRA,Technology
+ZM,Technology
+ZS,Technology
+ZTO,Industrials
+ZTS,Healthcare

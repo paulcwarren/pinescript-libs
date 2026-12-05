@@ -5,8 +5,7 @@ on:
       - main
     paths:
       - 'sectors/**'
-  workflow_dispatch:  # This allows you to also run it manually from the Actions tab
-
+      - '.github/workflows/generate-sectors-lib.yaml'
 jobs:
   build:
     runs-on: ubuntu-latest

@@ -5,8 +5,9 @@ on:
     branches:
       - main
     paths:
-      - 'scanners/run_scanner.py'      # Runs on push if you modify the python script itself
-  workflow_dispatch:
+      - 'scanners/run_scanner.py'
+      - 'min10B_listed.csv'
+      - '.github/workflows/stocks_scanner.yml'
   schedule:
     # Start at 20:15 UTC. The job waits until 1:15 PM
     # America/Los_Angeles, handling PST/PDT automatically.

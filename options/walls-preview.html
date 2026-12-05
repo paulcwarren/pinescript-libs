@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Options GEX Walls</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b10;
+      --panel: #0d1118;
+      --line: #242b36;
+      --text: #edf1f7;
+      --muted: #8791a2;
+      --green: #20c56b;
+      --red: #ef484c;
+      --blue: #3986ff;
+      --purple: #b24df2;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    .shell { width: min(1380px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 56px; }
+    .topline { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 18px; }
+    .brand { color: var(--green); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; margin-right: 12px; }
+    .top-metric { color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
+    .top-metric strong { color: var(--text); letter-spacing: 0; font-size: 18px; margin-left: 6px; }
+    .top-metric .positive { color: var(--green); }
+    .top-metric .negative { color: var(--red); }
+    .as-of { margin-left: auto; color: var(--muted); font-size: 13px; }
+    .layout { display: grid; grid-template-columns: minmax(260px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; }
+    .controls { padding: 20px; }
+    h1 { font-size: 21px; line-height: 1.2; margin: 0 0 7px; }
+    .subtle { color: var(--muted); font-size: 13px; }
+    .search { display: flex; gap: 8px; margin: 18px 0 18px; }
+    input { min-width: 0; width: 100%; border: 1px solid #323b49; border-radius: 8px; color: var(--text); background: #080b10; padding: 11px 12px; font: inherit; text-transform: uppercase; }
+    button { color: var(--text); font: inherit; cursor: pointer; border: 1px solid #323b49; border-radius: 8px; background: #151b25; padding: 10px 14px; font-weight: 650; }
+    button:hover { border-color: #5e6b7d; }
+    button:disabled { cursor: wait; opacity: .55; }
+    .search button { background: var(--green); border-color: var(--green); color: #07140d; }
+    .period-title { margin: 16px 0 8px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    .period-list { display: grid; gap: 8px; }
+    .period-button { text-align: left; display: flex; justify-content: space-between; align-items: center; min-height: 50px; }
+    .period-button.active { background: #251739; border-color: #8650bd; box-shadow: inset 3px 0 var(--purple); }
+    .period-button:disabled { opacity: .42; }
+    .period-button .date { color: var(--muted); font-size: 12px; font-weight: 500; }
+    .note { border: 1px solid var(--line); border-radius: 8px; margin-top: 18px; padding: 11px 12px; color: var(--muted); font-size: 12px; }
+    .main { min-width: 0; }
+    .summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .summary-card { padding: 13px 15px; }
+    .summary-card .label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
+    .summary-card .number { font-size: clamp(18px, 2vw, 25px); font-weight: 750; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    .summary-card .detail { color: var(--muted); font-size: 12px; }
+    .chart-panel { padding: 20px; }
+    .chart-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+    h2 { font-size: 20px; margin: 0; }
+    .legend { display: flex; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 12px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+    .strike-head, .strike-row { display: grid; grid-template-columns: minmax(0, 1fr) 66px minmax(0, 1fr); gap: 8px; align-items: center; }
+    .strike-head { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding: 6px 0; border-bottom: 1px solid var(--line); }
+    .strike-head span:first-child { text-align: right; }
+    .strike-head span:nth-child(2) { text-align: center; }
+    .strike-rows { max-height: 620px; overflow: auto; }
+    .strike-row { min-height: 29px; border-bottom: 1px solid #151a22; font-variant-numeric: tabular-nums; }
+    .strike { text-align: center; color: #cbd3df; font-size: 12px; }
+    .strike.call-wall { color: var(--green); font-weight: 800; }
+    .strike.put-wall { color: var(--red); font-weight: 800; }
+    .bar-side { height: 15px; display: flex; align-items: center; }
+    .bar-side.put { justify-content: flex-end; }
+    .bar-side.call { justify-content: flex-start; }
+    .bar { height: 8px; min-width: 1px; border-radius: 3px; opacity: .78; }
+    .bar.put { background: var(--red); }
+    .bar.call { background: var(--green); }
+    .bar-value { color: var(--muted); font-size: 10px; margin: 0 5px; white-space: nowrap; }
+    .empty { color: var(--muted); padding: 28px 8px; text-align: center; }
+    .status { min-height: 22px; color: var(--muted); margin: 0 0 8px; font-size: 13px; }
+    .status.error { color: #ff797d; }
+    .warning { color: #e6b35a; }
+    .footer { color: var(--muted); font-size: 11px; margin: 12px 2px 0; }
+    @media (max-width: 860px) {
+      .layout { grid-template-columns: 1fr; }
+      .summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .as-of { margin-left: 0; width: 100%; }
+    }
+    @media (max-width: 500px) {
+      .shell { width: min(100% - 20px, 1380px); padding-top: 16px; }
+      .controls, .chart-panel { padding: 15px; }
+      .chart-header { display: block; }
+      .legend { margin-top: 8px; }
+      .bar-value { display: none; }
+      .strike-head, .strike-row { grid-template-columns: minmax(0, 1fr) 54px minmax(0, 1fr); gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topline">
+      <span class="brand">GEX Levels</span>
+      <span class="top-metric">Spot<strong id="topSpot">--</strong></span>
+      <span class="top-metric">Call Wall<strong class="positive" id="topCall">--</strong></span>
+      <span class="top-metric">Put Wall<strong class="negative" id="topPut">--</strong></span>
+      <span class="top-metric">Gamma Flip<strong id="topFlip">--</strong></span>
+      <span class="top-metric">Net GEX<strong id="topNet">--</strong></span>
+      <span class="as-of" id="asOf">Loading snapshot…</span>
+    </header>
+
+    <div class="layout">
+      <aside class="panel controls">
+        <h1>Options wall lookup</h1>
+        <div class="subtle">Modeled gamma exposure by strike</div>
+        <form class="search" id="lookupForm">
+          <input id="tickerInput" list="tickerChoices" value="QQQ" autocomplete="off" aria-label="Ticker">
+          <datalist id="tickerChoices"></datalist>
+          <button id="analyzeButton" type="submit">Analyze</button>
+        </form>
+        <div class="status" id="status" role="status"></div>
+        <div class="period-title">Expiration view</div>
+        <div class="period-list">
+          <button class="period-button" data-period="eod" type="button"><span>EOD <span class="subtle">(expires today)</span></span><span class="date" id="dateEod">--</span></button>
+          <button class="period-button" data-period="eow" type="button"><span>EOW <span class="subtle">(this week)</span></span><span class="date" id="dateEow">--</span></button>
+          <button class="period-button" data-period="opex" type="button"><span>Next OPEX</span><span class="date" id="dateOpex">--</span></button>
+        </div>
+        <div class="note">Each view uses one expiration: today's expiry, the week's final listed expiry, or the next monthly OPEX. Open interest and option Greeks can update on different schedules.</div>
+      </aside>
+
+      <section class="main">
+        <div class="summary">
+          <div class="panel summary-card"><div class="label">Spot</div><div class="number" id="metricSpot">--</div><div class="detail" id="spotDetail">Underlying price</div></div>
+          <div class="panel summary-card"><div class="label">Call Wall</div><div class="number" style="color:var(--green)" id="metricCall">--</div><div class="detail" id="callDetail">Largest positive call GEX</div></div>
+          <div class="panel summary-card"><div class="label">Put Wall</div><div class="number" style="color:var(--red)" id="metricPut">--</div><div class="detail" id="putDetail">Largest negative put GEX</div></div>
+          <div class="panel summary-card"><div class="label">Gamma Flip</div><div class="number" id="metricFlip">--</div><div class="detail">Estimated zero crossing</div></div>
+          <div class="panel summary-card"><div class="label">Net GEX</div><div class="number" id="metricNet">--</div><div class="detail">Selected expiration</div></div>
+        </div>
+
+        <div class="panel chart-panel">
+          <div class="chart-header">
+            <div><h2 id="chartTitle">Gamma Exposure by Strike</h2><div class="subtle" id="chartSubtitle">Select a ticker and expiration view</div></div>
+            <div class="legend"><span><i class="swatch" style="background:var(--red)"></i>Put GEX</span><span><i class="swatch" style="background:var(--green)"></i>Call GEX</span></div>
+          </div>
+          <div class="strike-head"><span>Put GEX</span><span>Strike</span><span>Call GEX</span></div>
+          <div class="strike-rows" id="strikeRows"><div class="empty">Enter a ticker and select Analyze.</div></div>
+        </div>
+        <div class="footer" id="methodNote">GEX uses gamma × open interest × 100 × spot² × 1%, with calls positive and puts negative. Gamma flip is estimated with Black-Scholes repricing. This is a positioning model, not observed dealer inventory.</div>
+      </section>
+    </div>
+  </main>
+  <script src="walls-preview.js"></script>
+  <script src="walls-ui.js"></script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 import pandas as pd
 import argparse
 import requests
+import yfinance as yf
 
 
 def parse_market_cap(value):
@@ -23,12 +24,59 @@ def parse_market_cap(value):
         return 0
 
 
+def add_classification_data(df, include_sector, include_industry):
+    """Add Yahoo Finance sector and industry metadata to a stock universe."""
+    if not include_sector and not include_industry:
+        return df
+
+    classifications = {}
+    tickers = df['Ticker'].tolist()
+
+    print(
+        "Fetching Yahoo Finance sector and industry metadata for "
+        f"{len(tickers)} stocks..."
+    )
+
+    for ticker in tickers:
+        try:
+            info = yf.Ticker(ticker).info
+            classifications[ticker] = {
+                'Sector': info.get('sector'),
+                'Industry': info.get('industry'),
+            }
+        except Exception as exc:
+            print(f"Could not retrieve classification for {ticker}: {exc}")
+            classifications[ticker] = {}
+
+    if include_sector:
+        df['Sector'] = df['Ticker'].map(
+            lambda ticker: classifications[ticker].get('Sector')
+        )
+
+    if include_industry:
+        df['Industry'] = df['Ticker'].map(
+            lambda ticker: classifications[ticker].get('Industry')
+        )
+
+    return df
+
+
 def main():
     parser = argparse.ArgumentParser(description="Download and filter US stock tickers.")
     parser.add_argument('--top', type=int, help="Limit to the N most important stocks by Market Cap (e.g., 1000)")
     parser.add_argument('--min-market-cap', type=str, help="Minimum market cap (e.g., 10B, 500M, 2T)")
     parser.add_argument('--format', choices=['csv', 'line'], nargs='+', action='extend',
                         help="Output format(s): 'csv' and/or 'line'.")
+    parser.add_argument(
+        '--include-sector',
+        action='store_true',
+        help='Add Yahoo Finance Sector metadata to CSV output.'
+    )
+    parser.add_argument(
+        '--include-industry',
+        action='store_true',
+        help='Add Yahoo Finance Industry metadata to CSV output.'
+    )
     args = parser.parse_args()
 
     formats = args.format if args.format else ['csv']
@@ -104,6 +152,12 @@ def main():
         print(f"Selecting the top {args.top} stocks by Market Cap...")
         df = df.head(args.top)
 
+    df = add_classification_data(
+        df,
+        include_sector=args.include_sector,
+        include_industry=args.include_industry,
+    )
+
     clean_tickers = df['Ticker'].tolist()
 
     if not clean_tickers:
@@ -116,6 +170,12 @@ def main():
         if fmt == 'csv':
             output_df = df[['Ticker', 'Security Name', 'marketCap']].copy()
             output_df = output_df.rename(columns={'marketCap': 'Market Cap'})
+
+            if args.include_sector:
+                output_df['Sector'] = df['Sector']
+
+            if args.include_industry:
+                output_df['Industry'] = df['Industry']
 
             ext = ".csv"
             output_df.to_csv(

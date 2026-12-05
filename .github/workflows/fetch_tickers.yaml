@@ -1,11 +1,15 @@
 name: Fetch Tickers (Weekly)
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'stocks/get_stocks_csv.py'
+      - '.github/workflows/fetch_tickers.yaml'
   schedule:
     # Runs at 00:00 UTC every Sunday
     - cron: '0 0 * * 0'
-  workflow_dispatch:
-
 jobs:
   build-and-upload:
     runs-on: ubuntu-latest

@@ -1,0 +1,160 @@
+//@version=5
+indicator("Overnight Range Reversal", shorttitle = "ON Reversal", overlay = true, max_labels_count = 500)
+
+string regularSession = input.session("0930-1600", "Regular session", group = "Sessions")
+string overnightSession = input.session("1800-0930", "Overnight session", group = "Sessions")
+string sessionTimezone = input.string("America/New_York", "Session timezone", group = "Sessions", tooltip = "Use the timezone that defines the regular-session open and close for your market.")
+
+string confirmationTimeframe = input.timeframe("5", "VWAP confirmation timeframe", group = "Confirmation")
+bool requireVwapConfirmation = input.bool(true, "Require RTH anchored VWAP confirmation", group = "Confirmation", tooltip = "A long requires the selected-timeframe close above the RTH anchored VWAP; a short requires it below.")
+bool useReferenceZone = input.bool(false, "Use reference-zone acceptance", group = "Reference Zone")
+float referenceZoneLow = input.float(0.0, "Zone low", group = "Reference Zone", step = 0.25)
+float referenceZoneHigh = input.float(0.0, "Zone high", group = "Reference Zone", step = 0.25)
+int acceptanceBars = input.int(1, "Consecutive closes for acceptance", minval = 1, group = "Reference Zone")
+
+bool showOvernightLevels = input.bool(true, "Show overnight high and low", group = "Display")
+bool showRthVwap = input.bool(true, "Show RTH anchored VWAP", group = "Display")
+bool showTargets = input.bool(true, "Show active opposite-range target", group = "Display")
+bool showStatusTable = input.bool(true, "Show status table", group = "Display")
+
+f_rth_vwap() =>
+    bool inAnchorSession = not na(time(timeframe.period, regularSession, sessionTimezone))
+    bool newAnchorSession = inAnchorSession and not inAnchorSession[1]
+    var float cumulativePriceVolume = na
+    var float cumulativeVolume = na
+    if newAnchorSession
+        cumulativePriceVolume := hlc3 * volume
+        cumulativeVolume := volume
+    else if inAnchorSession
+        cumulativePriceVolume += hlc3 * volume
+        cumulativeVolume += volume
+    inAnchorSession and cumulativeVolume > 0 ? cumulativePriceVolume / cumulativeVolume : na
+
+bool inRegularSession = not na(time(timeframe.period, regularSession, sessionTimezone))
+bool inOvernightSession = not na(time(timeframe.period, overnightSession, sessionTimezone))
+bool newRegularSession = inRegularSession and not inRegularSession[1]
+bool newOvernightSession = inOvernightSession and not inOvernightSession[1]
+bool overnightEnded = not inOvernightSession and inOvernightSession[1]
+
+var float previousRegularClose = na
+var float overnightHigh = na
+var float overnightLow = na
+var bool overnightComplete = false
+var bool brokeBelowOvernightLow = false
+var bool brokeAboveOvernightHigh = false
+var bool longSetupActive = false
+var bool shortSetupActive = false
+var bool longSignalPlaced = false
+var bool shortSignalPlaced = false
+var int closesAboveZone = 0
+var int closesBelowZone = 0
+
+if inRegularSession[1] and not inRegularSession
+    previousRegularClose := close[1]
+
+if newOvernightSession
+    overnightHigh := high
+    overnightLow := low
+    overnightComplete := false
+    brokeBelowOvernightLow := false
+    brokeAboveOvernightHigh := false
+    longSetupActive := false
+    shortSetupActive := false
+    longSignalPlaced := false
+    shortSignalPlaced := false
+else if inOvernightSession
+    overnightHigh := math.max(overnightHigh, high)
+    overnightLow := math.min(overnightLow, low)
+
+if overnightEnded
+    overnightComplete := true
+
+if newRegularSession
+    closesAboveZone := 0
+    closesBelowZone := 0
+else if inRegularSession
+    closesAboveZone := useReferenceZone and close > referenceZoneHigh ? closesAboveZone + 1 : 0
+    closesBelowZone := useReferenceZone and close < referenceZoneLow ? closesBelowZone + 1 : 0
+
+float rthAnchoredVwap = f_rth_vwap()
+float confirmationClose = request.security(syminfo.tickerid, confirmationTimeframe, close, gaps = barmerge.gaps_off, lookahead = barmerge.lookahead_off)
+float confirmationVwap = request.security(syminfo.tickerid, confirmationTimeframe, f_rth_vwap(), gaps = barmerge.gaps_off, lookahead = barmerge.lookahead_off)
+
+bool overnightReady = overnightComplete and not na(overnightHigh) and not na(overnightLow)
+bool longInventory = overnightReady and not na(previousRegularClose) and overnightLow > previousRegularClose
+bool shortInventory = overnightReady and not na(previousRegularClose) and overnightHigh < previousRegularClose
+bool mixedInventory = overnightReady and not longInventory and not shortInventory
+bool longInventoryHypothesis = newRegularSession and longInventory
+bool shortInventoryHypothesis = newRegularSession and shortInventory
+
+if inRegularSession and overnightReady
+    if low < overnightLow
+        brokeBelowOvernightLow := true
+    if high > overnightHigh
+        brokeAboveOvernightHigh := true
+
+bool failedBreakBelow = inRegularSession and overnightReady and not longSetupActive and not longSignalPlaced and brokeBelowOvernightLow and ((low < overnightLow and close > overnightLow) or ta.crossover(close, overnightLow))
+bool failedBreakAbove = inRegularSession and overnightReady and not shortSetupActive and not shortSignalPlaced and brokeAboveOvernightHigh and ((high > overnightHigh and close < overnightHigh) or ta.crossunder(close, overnightHigh))
+
+if failedBreakBelow
+    longSetupActive := true
+if failedBreakAbove
+    shortSetupActive := true
+
+bool longVwapConfirmed = not requireVwapConfirmation or (not na(confirmationVwap) and confirmationClose > confirmationVwap)
+bool shortVwapConfirmed = not requireVwapConfirmation or (not na(confirmationVwap) and confirmationClose < confirmationVwap)
+bool longZoneConfirmed = not useReferenceZone or closesAboveZone >= acceptanceBars
+bool shortZoneConfirmed = not useReferenceZone or closesBelowZone >= acceptanceBars
+bool longConfirmed = longSetupActive and longVwapConfirmed and longZoneConfirmed
+bool shortConfirmed = shortSetupActive and shortVwapConfirmed and shortZoneConfirmed
+
+bool longEntry = false
+bool shortEntry = false
+if longConfirmed
+    longEntry := true
+    longSignalPlaced := true
+    longSetupActive := false
+if shortConfirmed
+    shortEntry := true
+    shortSignalPlaced := true
+    shortSetupActive := false
+
+float activeLongTarget = longSignalPlaced ? overnightHigh : na
+float activeShortTarget = shortSignalPlaced ? overnightLow : na
+string inventoryState = not overnightReady ? "Building overnight range" : longInventory ? "Long: sell hypothesis" : shortInventory ? "Short: buy hypothesis" : "Mixed / balanced"
+color inventoryColor = longInventory ? color.orange : shortInventory ? color.aqua : color.silver
+
+plot(showOvernightLevels and overnightReady ? overnightHigh : na, "Overnight high", color = color.new(color.red, 0), linewidth = 2, style = plot.style_linebr)
+plot(showOvernightLevels and overnightReady ? overnightLow : na, "Overnight low", color = color.new(color.lime, 0), linewidth = 2, style = plot.style_linebr)
+plot(showRthVwap ? rthAnchoredVwap : na, "RTH anchored VWAP", color = color.new(color.blue, 0), linewidth = 2)
+plot(showTargets ? activeLongTarget : na, "Long target: overnight high", color = color.new(color.lime, 50), linewidth = 2, style = plot.style_linebr)
+plot(showTargets ? activeShortTarget : na, "Short target: overnight low", color = color.new(color.red, 50), linewidth = 2, style = plot.style_linebr)
+plot(useReferenceZone ? referenceZoneHigh : na, "Reference-zone high", color = color.new(color.fuchsia, 25), linewidth = 1, style = plot.style_linebr)
+plot(useReferenceZone ? referenceZoneLow : na, "Reference-zone low", color = color.new(color.fuchsia, 25), linewidth = 1, style = plot.style_linebr)
+
+plotshape(longInventoryHypothesis, "Long overnight inventory", shape.labeldown, location.abovebar, color = color.orange, text = "ON long\nSell bias", textcolor = color.black, size = size.tiny)
+plotshape(shortInventoryHypothesis, "Short overnight inventory", shape.labelup, location.belowbar, color = color.aqua, text = "ON short\nBuy bias", textcolor = color.black, size = size.tiny)
+plotshape(failedBreakBelow, "Failed break below overnight low", shape.triangleup, location.belowbar, color = color.yellow, text = "Failed\nON low", textcolor = color.black, size = size.small)
+plotshape(failedBreakAbove, "Failed break above overnight high", shape.triangledown, location.abovebar, color = color.yellow, text = "Failed\nON high", textcolor = color.black, size = size.small)
+plotshape(longEntry, "Confirmed long", shape.labelup, location.belowbar, color = color.lime, text = "LONG\nTarget ONH", textcolor = color.black, size = size.small)
+plotshape(shortEntry, "Confirmed short", shape.labeldown, location.abovebar, color = color.red, text = "SHORT\nTarget ONL", textcolor = color.white, size = size.small)
+
+alertcondition(longInventoryHypothesis, "Long overnight inventory", "Overnight range is entirely above the previous regular-session close. Watch for a failed break of the overnight high or downside rejection.")
+alertcondition(shortInventoryHypothesis, "Short overnight inventory", "Overnight range is entirely below the previous regular-session close. Watch for a failed break of the overnight low or upside rejection.")
+alertcondition(failedBreakBelow, "Failed break below overnight low", "Price broke below and reclaimed the overnight low. Await or use configured confirmation for a long setup.")
+alertcondition(failedBreakAbove, "Failed break above overnight high", "Price broke above and fell back below the overnight high. Await or use configured confirmation for a short setup.")
+alertcondition(longEntry, "Confirmed overnight-low reversal long", "Overnight-low failed-break long confirmed. Opposite-range target: overnight high.")
+alertcondition(shortEntry, "Confirmed overnight-high reversal short", "Overnight-high failed-break short confirmed. Opposite-range target: overnight low.")
+
+var table statusTable = table.new(position.top_right, 2, 5, border_width = 1)
+if barstate.islast and showStatusTable
+    table.cell(statusTable, 0, 0, "ON Reversal", text_color = color.white, bgcolor = color.rgb(40, 40, 40))
+    table.cell(statusTable, 1, 0, inventoryState, text_color = color.black, bgcolor = inventoryColor)
+    table.cell(statusTable, 0, 1, "Previous RTH close", text_color = color.white, bgcolor = color.rgb(40, 40, 40))
+    table.cell(statusTable, 1, 1, str.tostring(previousRegularClose, format.mintick))
+    table.cell(statusTable, 0, 2, "Overnight range", text_color = color.white, bgcolor = color.rgb(40, 40, 40))
+    table.cell(statusTable, 1, 2, str.tostring(overnightLow, format.mintick) + " - " + str.tostring(overnightHigh, format.mintick))
+    table.cell(statusTable, 0, 3, "VWAP confirmation", text_color = color.white, bgcolor = color.rgb(40, 40, 40))
+    table.cell(statusTable, 1, 3, not requireVwapConfirmation ? "Disabled" : confirmationClose > confirmationVwap ? "Bullish" : confirmationClose < confirmationVwap ? "Bearish" : "Waiting")
+    table.cell(statusTable, 0, 4, "Active setup", text_color = color.white, bgcolor = color.rgb(40, 40, 40))
+    table.cell(statusTable, 1, 4, longSetupActive ? "Long: wait confirmation" : shortSetupActive ? "Short: wait confirmation" : longSignalPlaced ? "Long target: ON high" : shortSignalPlaced ? "Short target: ON low" : "None")

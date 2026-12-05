@@ -1,0 +1,320 @@
+//@version=5
+indicator("Right-to-Left TPO Profile", shorttitle = "RTL TPO", overlay = true, max_labels_count = 500, max_lines_count = 20)
+
+string sessionMode = input.string("All Sessions", "Session mode", options = ["All Sessions", "Custom Session"], group = "Profile")
+string customSession = input.session("0930-1600", "Custom session", group = "Profile")
+string timezoneMode = input.string("Exchange", "Custom session timezone", options = ["Exchange", "UTC", "America/New_York", "Europe/London", "Asia/Tokyo", "Custom"], group = "Profile")
+string customTimezone = input.string("America/New_York", "Custom IANA timezone", group = "Profile", tooltip = "Used only when Custom is selected. Examples: America/Chicago, Europe/Berlin, Asia/Singapore.")
+int rowTicks = input.int(4, "Price row size (ticks)", minval = 1, group = "Profile")
+float valueAreaPercent = input.float(70.0, "Value area (%)", minval = 50.0, maxval = 99.0, step = 0.5, group = "Profile")
+int maxRows = input.int(150, "Maximum price rows", minval = 20, maxval = 450, group = "Profile", tooltip = "Increase row size or this limit if the profile is truncated.")
+int rightOffsetBars = input.int(5, "Right-edge offset (bars)", minval = 0, group = "Layout", tooltip = "Place the right edge next to the left-to-right session volume profile.")
+int columnSpacing = input.int(1, "Column spacing (bars)", minval = 1, maxval = 20, group = "Layout")
+string textSizeInput = input.string("Tiny", "Text size", options = ["Tiny", "Small", "Normal"], group = "Layout")
+bool showInitialBalance = input.bool(true, "Show initial balance", group = "Levels")
+int initialBalancePeriods = input.int(2, "Initial balance periods", minval = 1, maxval = 10, group = "Levels")
+bool showWarnings = input.bool(true, "Show warnings", group = "Display")
+bool showSessionDebug = input.bool(false, "Show session debug lines", group = "Debug", tooltip = "Draws the detected session start and the first bar used for TPO data.")
+color sessionDebugColor = input.color(color.orange, "Session start line", group = "Debug")
+color tpoDebugColor = input.color(color.aqua, "TPO data start line", group = "Debug")
+color normalColor = input.color(color.gray, "Normal TPO", group = "Colors")
+color singlePrintColor = input.color(color.red, "Single print", group = "Colors")
+color pocColor = input.color(color.yellow, "POC", group = "Colors")
+color valueAreaColor = input.color(color.white, "Value area", group = "Colors")
+color levelColor = input.color(color.new(color.aqua, 20), "Level lines", group = "Colors")
+
+string alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+var int activeRowTicks = rowTicks
+float rowSize = syminfo.mintick * activeRowTicks
+labelSize = switch textSizeInput
+    "Tiny" => size.tiny
+    "Small" => size.small
+    => size.normal
+
+periodToken(int periodIndex) =>
+    int letterIndex = periodIndex % 52
+    str.substring(alphabet, letterIndex, letterIndex + 1)
+
+string sessionTimezone = switch timezoneMode
+    "Exchange" => syminfo.timezone
+    "UTC" => "UTC"
+    "America/New_York" => "America/New_York"
+    "Europe/London" => "Europe/London"
+    "Asia/Tokyo" => "Asia/Tokyo"
+    => customTimezone
+int customSessionTime = time(timeframe.period, customSession, sessionTimezone)
+bool allSessions = session.ismarket or session.ispremarket or session.ispostmarket
+bool inSession = sessionMode == "All Sessions" ? allSessions : not na(customSessionTime)
+bool newAllSessionDay = not na(time_tradingday[1]) and time_tradingday != time_tradingday[1]
+bool newSession = inSession and (not inSession[1] or (sessionMode == "All Sessions" and newAllSessionDay))
+
+var int[] rowBuckets = array.new_int()
+var int[] rowCounts = array.new_int()
+var int[] rowLastPeriods = array.new_int()
+var string[] rowTexts = array.new_string()
+var label[] rowLabels = array.new_label()
+var float[] periodHighs = array.new_float()
+var float[] periodLows = array.new_float()
+
+var int firstBucket = na
+var int currentPeriod = 0
+var float sessionHigh = na
+var float sessionLow = na
+var float initialBalanceHigh = na
+var float initialBalanceLow = na
+var bool truncated = false
+var line pocLine = na
+var line vahLine = na
+var line valLine = na
+var line ibHighLine = na
+var line ibLowLine = na
+var line sessionDebugLine = na
+var line tpoDebugLine = na
+var bool tpoDataStarted = false
+var table warningTable = table.new(position.top_right, 1, 1)
+
+if newSession
+    if array.size(rowLabels) > 0
+        for i = 0 to array.size(rowLabels) - 1
+            label.delete(array.get(rowLabels, i))
+    array.clear(rowBuckets)
+    array.clear(rowCounts)
+    array.clear(rowLastPeriods)
+    array.clear(rowTexts)
+    array.clear(rowLabels)
+    array.clear(periodHighs)
+    array.clear(periodLows)
+    if not na(pocLine)
+        line.delete(pocLine)
+    if not na(vahLine)
+        line.delete(vahLine)
+    if not na(valLine)
+        line.delete(valLine)
+    if not na(ibHighLine)
+        line.delete(ibHighLine)
+    if not na(ibLowLine)
+        line.delete(ibLowLine)
+    pocLine := na
+    vahLine := na
+    valLine := na
+    ibHighLine := na
+    ibLowLine := na
+    firstBucket := na
+    currentPeriod := 0
+    tpoDataStarted := false
+    activeRowTicks := rowTicks
+    array.push(periodHighs, high)
+    array.push(periodLows, low)
+    sessionHigh := high
+    sessionLow := low
+    initialBalanceHigh := na
+    initialBalanceLow := na
+    truncated := false
+    if showSessionDebug
+        if not na(sessionDebugLine)
+            line.delete(sessionDebugLine)
+        if not na(tpoDebugLine)
+            line.delete(tpoDebugLine)
+        sessionDebugLine := line.new(bar_index, low, bar_index, high, xloc = xloc.bar_index, extend = extend.both, color = sessionDebugColor, style = line.style_solid, width = 2)
+        tpoDebugLine := na
+
+if inSession and not newSession
+    currentPeriod += 1
+    array.push(periodHighs, high)
+    array.push(periodLows, low)
+    sessionHigh := math.max(sessionHigh, high)
+    sessionLow := math.min(sessionLow, low)
+
+if inSession
+    if not tpoDataStarted
+        tpoDataStarted := true
+        if showSessionDebug
+            tpoDebugLine := line.new(bar_index, low, bar_index, high, xloc = xloc.bar_index, extend = extend.both, color = tpoDebugColor, style = line.style_dashed, width = 2)
+    int rangeTicks = int(math.ceil((sessionHigh - sessionLow) / syminfo.mintick))
+    int requiredRowTicks = int(math.ceil(rangeTicks / math.max(maxRows - 1, 1)))
+    int nextRowTicks = math.max(rowTicks, requiredRowTicks)
+    bool rowSizeChanged = nextRowTicks > activeRowTicks
+    if rowSizeChanged
+        activeRowTicks := nextRowTicks
+        rowSize := syminfo.mintick * activeRowTicks
+        if array.size(rowLabels) > 0
+            for i = 0 to array.size(rowLabels) - 1
+                label.delete(array.get(rowLabels, i))
+        array.clear(rowBuckets)
+        array.clear(rowCounts)
+        array.clear(rowLastPeriods)
+        array.clear(rowTexts)
+        array.clear(rowLabels)
+        firstBucket := int(math.floor(sessionLow / rowSize))
+        int rebuildLastBucket = int(math.floor(sessionHigh / rowSize))
+        int rebuildRows = int(math.min(rebuildLastBucket - firstBucket + 1, maxRows))
+        for i = 0 to rebuildRows - 1
+            array.push(rowBuckets, firstBucket + i)
+            array.push(rowCounts, 0)
+            array.push(rowLastPeriods, -1)
+            array.push(rowTexts, "")
+            array.push(rowLabels, na)
+        for period = 0 to array.size(periodHighs) - 1
+            int periodLowBucket = int(math.floor(array.get(periodLows, period) / rowSize))
+            int periodHighBucket = int(math.floor(array.get(periodHighs, period) / rowSize))
+            int rebuildLow = math.max(periodLowBucket, firstBucket)
+            int rebuildHigh = math.min(periodHighBucket, firstBucket + rebuildRows - 1)
+            string rebuildToken = periodToken(period)
+            if rebuildLow <= rebuildHigh
+                for bucket = rebuildLow to rebuildHigh
+                    int rowIndex = bucket - firstBucket
+                    array.set(rowCounts, rowIndex, array.get(rowCounts, rowIndex) + 1)
+                    array.set(rowLastPeriods, rowIndex, period)
+                    string previousText = array.get(rowTexts, rowIndex)
+                    string updatedText = str.length(previousText) == 0 ? rebuildToken : rebuildToken + " " + previousText
+                    array.set(rowTexts, rowIndex, updatedText)
+
+    int lowerBucket = int(math.floor(low / rowSize))
+    int upperBucket = int(math.floor(high / rowSize))
+
+    if na(firstBucket)
+        firstBucket := lowerBucket
+        int initialRows = int(math.min(upperBucket - lowerBucket + 1, maxRows))
+        if upperBucket - lowerBucket + 1 > maxRows
+            truncated := true
+        for i = 0 to initialRows - 1
+            array.push(rowBuckets, firstBucket + i)
+            array.push(rowCounts, 0)
+            array.push(rowLastPeriods, -1)
+            array.push(rowTexts, "")
+            array.push(rowLabels, na)
+    else
+        if lowerBucket < firstBucket
+            int requestedRows = firstBucket - lowerBucket
+            int availableRows = maxRows - array.size(rowBuckets)
+            int rowsToAdd = int(math.min(requestedRows, availableRows))
+            for i = 0 to rowsToAdd - 1
+                array.unshift(rowBuckets, firstBucket - i - 1)
+                array.unshift(rowCounts, 0)
+                array.unshift(rowLastPeriods, -1)
+                array.unshift(rowTexts, "")
+                array.unshift(rowLabels, na)
+            firstBucket -= rowsToAdd
+            if rowsToAdd < requestedRows
+                truncated := true
+
+        int lastBucket = firstBucket + array.size(rowBuckets) - 1
+        if upperBucket > lastBucket
+            int requestedRows = upperBucket - lastBucket
+            int availableRows = maxRows - array.size(rowBuckets)
+            int rowsToAdd = int(math.min(requestedRows, availableRows))
+            for i = 0 to rowsToAdd - 1
+                array.push(rowBuckets, lastBucket + i + 1)
+                array.push(rowCounts, 0)
+                array.push(rowLastPeriods, -1)
+                array.push(rowTexts, "")
+                array.push(rowLabels, na)
+            if rowsToAdd < requestedRows
+                truncated := true
+
+    int firstAvailableBucket = firstBucket
+    int lastAvailableBucket = firstBucket + array.size(rowBuckets) - 1
+    int touchedLow = math.max(lowerBucket, firstAvailableBucket)
+    int touchedHigh = math.min(upperBucket, lastAvailableBucket)
+    string token = periodToken(currentPeriod)
+
+    if currentPeriod < initialBalancePeriods
+        initialBalanceHigh := na(initialBalanceHigh) ? high : math.max(initialBalanceHigh, high)
+        initialBalanceLow := na(initialBalanceLow) ? low : math.min(initialBalanceLow, low)
+
+    if touchedLow <= touchedHigh and not rowSizeChanged
+        for bucket = touchedLow to touchedHigh
+            int rowIndex = bucket - firstBucket
+            if array.get(rowLastPeriods, rowIndex) != currentPeriod
+                array.set(rowLastPeriods, rowIndex, currentPeriod)
+                array.set(rowCounts, rowIndex, array.get(rowCounts, rowIndex) + 1)
+                string previousText = array.get(rowTexts, rowIndex)
+                string updatedText = str.length(previousText) == 0 ? token : token + " " + previousText
+                array.set(rowTexts, rowIndex, updatedText)
+
+    int rowCount = array.size(rowBuckets)
+    if rowCount > 0
+        int pocIndex = 0
+        int maxTpoCount = array.get(rowCounts, 0)
+        int totalTpos = 0
+        for row = 0 to rowCount - 1
+            int count = array.get(rowCounts, row)
+            totalTpos += count
+            if count > maxTpoCount
+                maxTpoCount := count
+                pocIndex := row
+
+        int valueAreaLowIndex = pocIndex
+        int valueAreaHighIndex = pocIndex
+        float accumulatedTpos = array.get(rowCounts, pocIndex)
+        float targetTpos = totalTpos * valueAreaPercent / 100.0
+        for step = 0 to rowCount - 2
+            if accumulatedTpos >= targetTpos
+                break
+            int lowerIndex = valueAreaLowIndex - 1
+            int upperIndex = valueAreaHighIndex + 1
+            int lowerCount = lowerIndex >= 0 ? array.get(rowCounts, lowerIndex) : -1
+            int upperCount = upperIndex < rowCount ? array.get(rowCounts, upperIndex) : -1
+            if lowerCount < 0 and upperCount < 0
+                break
+            if upperCount > lowerCount
+                valueAreaHighIndex := upperIndex
+                accumulatedTpos += upperCount
+            else
+                valueAreaLowIndex := lowerIndex
+                accumulatedTpos += lowerCount
+
+        int rightEdge = bar_index + rightOffsetBars
+        int leftEdge = rightEdge - math.max(currentPeriod, 1) * columnSpacing
+        float pocPrice = (firstBucket + pocIndex + 0.5) * rowSize
+        float vahPrice = (firstBucket + valueAreaHighIndex + 0.5) * rowSize
+        float valPrice = (firstBucket + valueAreaLowIndex + 0.5) * rowSize
+
+        if na(pocLine)
+            pocLine := line.new(leftEdge, pocPrice, rightEdge, pocPrice, xloc = xloc.bar_index, color = color.new(pocColor, 20), width = 2)
+            vahLine := line.new(leftEdge, vahPrice, rightEdge, vahPrice, xloc = xloc.bar_index, color = color.new(valueAreaColor, 25), width = 1)
+            valLine := line.new(leftEdge, valPrice, rightEdge, valPrice, xloc = xloc.bar_index, color = color.new(valueAreaColor, 25), width = 1)
+        else
+            line.set_xy1(pocLine, leftEdge, pocPrice)
+            line.set_xy2(pocLine, rightEdge, pocPrice)
+            line.set_xy1(vahLine, leftEdge, vahPrice)
+            line.set_xy2(vahLine, rightEdge, vahPrice)
+            line.set_xy1(valLine, leftEdge, valPrice)
+            line.set_xy2(valLine, rightEdge, valPrice)
+
+        if showInitialBalance and not na(initialBalanceHigh) and not na(initialBalanceLow)
+            if na(ibHighLine)
+                ibHighLine := line.new(leftEdge, initialBalanceHigh, rightEdge, initialBalanceHigh, xloc = xloc.bar_index, color = color.new(levelColor, 35), style = line.style_dashed)
+                ibLowLine := line.new(leftEdge, initialBalanceLow, rightEdge, initialBalanceLow, xloc = xloc.bar_index, color = color.new(levelColor, 35), style = line.style_dashed)
+            else
+                line.set_xy1(ibHighLine, leftEdge, initialBalanceHigh)
+                line.set_xy2(ibHighLine, rightEdge, initialBalanceHigh)
+                line.set_xy1(ibLowLine, leftEdge, initialBalanceLow)
+                line.set_xy2(ibLowLine, rightEdge, initialBalanceLow)
+
+        for row = 0 to rowCount - 1
+            float rowPrice = (firstBucket + row + 0.5) * rowSize
+            label rowLabel = array.get(rowLabels, row)
+            if na(rowLabel)
+                rowLabel := label.new(rightEdge, rowPrice, "", xloc = xloc.bar_index, yloc = yloc.price, style = label.style_label_right, size = labelSize, color = color.new(color.black, 100))
+                array.set(rowLabels, row, rowLabel)
+            label.set_x(rowLabel, rightEdge)
+            label.set_y(rowLabel, rowPrice)
+            label.set_text(rowLabel, array.get(rowTexts, row))
+            label.set_size(rowLabel, labelSize)
+            label.set_textalign(rowLabel, text.align_right)
+            int count = array.get(rowCounts, row)
+            color rowColor = normalColor
+            if row == pocIndex
+                rowColor := pocColor
+            else if count == 1
+                rowColor := singlePrintColor
+            else if row >= valueAreaLowIndex and row <= valueAreaHighIndex
+                rowColor := valueAreaColor
+            label.set_textcolor(rowLabel, rowColor)
+
+if showWarnings and barstate.islast
+    bool lettersRepeat = currentPeriod >= 52
+    string warningText = truncated ? "TPO truncated: increase row size or maximum price rows." : lettersRepeat ? "TPO letters repeat after z; use a larger chart timeframe." : ""
+    color warningColor = truncated or lettersRepeat ? color.new(color.red, 25) : color.new(color.black, 100)
+    table.cell(warningTable, 0, 0, warningText, text_color = color.white, bgcolor = warningColor, text_size = size.small)

@@ -5,3 +5,4 @@ mum/
 data/
 scanners/triggers.html
 scanners/stock_data.pkl
+options/__pycache__/
