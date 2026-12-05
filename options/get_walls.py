@@ -11,6 +11,7 @@ import json
 import logging
 import math
 import os
+import re
 import time
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -54,9 +55,12 @@ _active_trading_base = TRADING_BASE
 
 
 class AlpacaError(RuntimeError):
-    def __init__(self, message: str, status: int | None = None):
+    def __init__(
+        self, message: str, status: int | None = None, detail: str | None = None
+    ):
         super().__init__(message)
         self.status = status
+        self.detail = detail
 
 
 def require_credentials() -> tuple[str, str]:
@@ -108,7 +112,9 @@ def api_get(base: str, path: str, params: dict[str, Any]) -> dict[str, Any]:
             except Exception:
                 detail = str(exc)
             raise AlpacaError(
-                f"Alpaca returned HTTP {exc.code}: {detail}", status=exc.code
+                f"Alpaca returned HTTP {exc.code}: {detail}",
+                status=exc.code,
+                detail=detail,
             ) from exc
         except (URLError, TimeoutError) as exc:
             if attempt == 4:
@@ -138,27 +144,67 @@ def api_get_contracts(params: dict[str, Any]) -> dict[str, Any]:
         return api_get(_active_trading_base, "/v2/options/contracts", params)
 
 
+def invalid_underlying_symbols(exc: AlpacaError) -> set[str]:
+    """Extract symbols Alpaca explicitly rejects from a 422 response."""
+    if exc.status != 422 or not exc.detail:
+        return set()
+    try:
+        message = json.loads(exc.detail).get("message", "")
+    except (json.JSONDecodeError, AttributeError):
+        return set()
+
+    prefix = "invalid underlying symbols:"
+    if not message.lower().startswith(prefix):
+        return set()
+    return {
+        symbol.strip().upper()
+        for symbol in re.split(r"[,\s]+", message[len(prefix) :])
+        if symbol.strip()
+    }
+
+
 def fetch_all_contracts(
     symbols: list[str], start_date: date, end_date: date
 ) -> list[dict[str, Any]]:
     contracts: list[dict[str, Any]] = []
     for symbol_batch in chunks(symbols, CONTRACT_BATCH_SIZE):
-        page_token = None
-        while True:
-            payload = api_get_contracts(
-                {
-                    "underlying_symbols": ",".join(symbol_batch),
-                    "expiration_date_gte": start_date.isoformat(),
-                    "expiration_date_lte": end_date.isoformat(),
-                    "status": "active",
-                    "limit": 10000,
-                    "page_token": page_token,
-                },
-            )
-            contracts.extend(payload.get("option_contracts", []))
-            page_token = payload.get("next_page_token") or payload.get("page_token")
-            if not page_token:
-                break
+        pending_symbols = list(symbol_batch)
+        while pending_symbols:
+            page_token = None
+            batch_contracts: list[dict[str, Any]] = []
+            try:
+                while True:
+                    payload = api_get_contracts(
+                        {
+                            "underlying_symbols": ",".join(pending_symbols),
+                            "expiration_date_gte": start_date.isoformat(),
+                            "expiration_date_lte": end_date.isoformat(),
+                            "status": "active",
+                            "limit": 10000,
+                            "page_token": page_token,
+                        },
+                    )
+                    batch_contracts.extend(payload.get("option_contracts", []))
+                    page_token = payload.get("next_page_token") or payload.get("page_token")
+                    if not page_token:
+                        break
+            except AlpacaError as exc:
+                rejected = invalid_underlying_symbols(exc) & {
+                    symbol.upper() for symbol in pending_symbols
+                }
+                if not rejected:
+                    raise
+                logging.warning(
+                    "Skipping Alpaca-invalid underlying symbol(s): %s",
+                    ", ".join(sorted(rejected)),
+                )
+                pending_symbols = [
+                    symbol for symbol in pending_symbols if symbol.upper() not in rejected
+                ]
+                continue
+
+            contracts.extend(batch_contracts)
+            break
     return contracts
 
 
