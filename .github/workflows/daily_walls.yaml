@@ -1,6 +1,7 @@
 name: Daily Option Walls Update
 
 on:
+  workflow_dispatch: {}
   push:
     branches:
       - main
