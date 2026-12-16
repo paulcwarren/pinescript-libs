@@ -258,8 +258,8 @@ def third_friday(year: int, month: int) -> date:
 
 
 def period_dates(expirations: set[date], today: date) -> dict[str, date | None]:
-    """Resolve the page's EOD, EOW and next monthly OPEX labels."""
-    eod = today if today in expirations else None
+    """Resolve the page's short-term, EOW and next monthly OPEX expirations."""
+    short_term = min((expiry for expiry in expirations if expiry > today), default=None)
 
     days_to_friday = (4 - today.weekday()) % 7
     friday = today + timedelta(days=days_to_friday)
@@ -282,7 +282,7 @@ def period_dates(expirations: set[date], today: date) -> dict[str, date | None]:
         else:
             month_cursor = date(month_cursor.year, month_cursor.month + 1, 1)
 
-    return {"eod": eod, "eow": eow, "opex": opex}
+    return {"shortTerm": short_term, "eow": eow, "opex": opex}
 
 
 def finite_number(value: Any) -> float | None:
@@ -549,7 +549,7 @@ def process_ticker(
             periods[label]["feed"] = feed
 
     if not any(periods.values()):
-        logging.warning("%s: no usable option exposure for EOD/EOW/OPEX", ticker)
+        logging.warning("%s: no usable option exposure for S/T, EOW, or OPEX", ticker)
         return None
     return {
         "spot": round(spot, 2),
@@ -569,7 +569,7 @@ def generate(ticker_filter: str | None = None) -> dict[str, Any]:
     end_date = today + timedelta(days=120)
 
     # Batch the contract and spot lookups; option Greeks are fetched only for
-    # each ticker's resolved EOD, EOW, and next OPEX expirations.
+    # each ticker's resolved short-term, EOW, and next OPEX expirations.
     logging.info("Loading Alpaca contract metadata for %d tickers", len(tickers))
     contracts = fetch_all_contracts(tickers, today, end_date)
     contracts_by_ticker: dict[str, list[dict[str, Any]]] = {}
@@ -639,10 +639,10 @@ def generate(ticker_filter: str | None = None) -> dict[str, Any]:
                         if period:
                             feed_used.add(period.get("feed", OPTIONS_FEED))
                     logging.info(
-                        "%s spot=%.2f EOD=%s EOW=%s OPEX=%s",
+                        "%s spot=%.2f S/T=%s EOW=%s OPEX=%s",
                         ticker,
                         result["spot"],
-                        (result["periods"].get("eod") or {}).get("expiration", "--"),
+                        (result["periods"].get("shortTerm") or {}).get("expiration", "--"),
                         (result["periods"].get("eow") or {}).get("expiration", "--"),
                         (result["periods"].get("opex") or {}).get("expiration", "--"),
                     )

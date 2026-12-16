@@ -4,10 +4,10 @@
   const status = document.getElementById("status");
   const strikeRows = document.getElementById("strikeRows");
   const periodButtons = [...document.querySelectorAll(".period-button")];
-  const periodLabels = { eod: "EOD", eow: "EOW", opex: "Next OPEX" };
-  const periodDateIds = { eod: "dateEod", eow: "dateEow", opex: "dateOpex" };
+  const periodLabels = { shortTerm: "S/T", eow: "EOW", opex: "Next OPEX" };
+  const periodDateIds = { shortTerm: "dateShortTerm", eow: "dateEow", opex: "dateOpex" };
   let activeTicker = "";
-  let activePeriod = "eod";
+  let activePeriod = "shortTerm";
 
   const isNewData = typeof wallsData !== "undefined" && wallsData.schemaVersion === 2;
   const tickerData = isNewData ? wallsData.tickers || {} : (typeof wallsData !== "undefined" ? wallsData : {});
@@ -140,11 +140,11 @@
     }
 
     updatePeriodButtons(data);
-    const available = ["eod", "eow", "opex"].filter((name) => data.periods[name]);
-    if (!data.periods[activePeriod]) activePeriod = available[0] || "eod";
+    const available = ["shortTerm", "eow", "opex"].filter((name) => data.periods[name]);
+    if (!data.periods[activePeriod]) activePeriod = available[0] || "shortTerm";
     const period = data.periods[activePeriod];
     if (!period) {
-      setStatus(`${ticker} has no usable options for EOD, EOW, or next OPEX.`, true);
+      setStatus(`${ticker} has no usable options for S/T, EOW, or next OPEX.`, true);
       strikeRows.innerHTML = '<div class="empty">No exposure profile is available.</div>';
       return;
     }
@@ -183,7 +183,7 @@
       tickerInput.select();
       return;
     }
-    activePeriod = "eod";
+    activePeriod = "shortTerm";
     displayTicker(ticker);
     tickerInput.value = "";
     focusTickerInput();

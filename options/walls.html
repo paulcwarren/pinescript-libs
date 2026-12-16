@@ -117,11 +117,11 @@
         <div class="status" id="status" role="status"></div>
         <div class="period-title">Expiration view</div>
         <div class="period-list">
-          <button class="period-button" data-period="eod" type="button"><span>EOD <span class="subtle">(expires today)</span></span><span class="date" id="dateEod">--</span></button>
+          <button class="period-button" data-period="shortTerm" type="button"><span>S/T <span class="subtle">(short term)</span></span><span class="date" id="dateShortTerm">--</span></button>
           <button class="period-button" data-period="eow" type="button"><span>EOW <span class="subtle">(this week)</span></span><span class="date" id="dateEow">--</span></button>
           <button class="period-button" data-period="opex" type="button"><span>Next OPEX</span><span class="date" id="dateOpex">--</span></button>
         </div>
-        <div class="note">Each view uses one expiration: today's expiry, the week's final listed expiry, or the next monthly OPEX. Open interest and option Greeks can update on different schedules.</div>
+        <div class="note">S/T uses the next listed expiration after today; EOW uses the week's final listed expiration; Next OPEX uses the next monthly expiration. Open interest and option Greeks can update on different schedules.</div>
       </aside>
 
       <section class="main">
